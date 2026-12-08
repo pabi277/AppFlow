@@ -56,4 +56,4 @@ Full 40-character SHAs, safe to pin in a new app's bootstrap.
 |---|---|---|
 | 2026-10-11 | `c8856022ca57cdf23ae78b9491481543db89438d` | Pinned by PaisaCalc (`Test-app`) and Day Ledger (`Personal-ueses-app`) |
 | 2026-11-16 | `1da317a446ffa36d347eba7fb3dd009b0c864bd3` | `main` at the base of the v1.2 work |
-| _pending_ | _(v1.2 landing SHA — recorded by the follow-up commit to this file)_ | v1.2 website + plugin system |
+| 2026-12-08 | `5282cf315fe46f21c16bcbd63a765539eaef5a7e` | v1.2: website + plugin system + bundled community plugins |
