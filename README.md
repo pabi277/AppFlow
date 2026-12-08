@@ -16,6 +16,11 @@ runtime, plus community plugins vendored from GitHub in `plugins/vendor/`
 (pinned, licensed, attributed). Released bootstrap SHAs live in
 [CHANGELOG.md](CHANGELOG.md); see [SECURITY.md](SECURITY.md) for reporting and
 [CONTRIBUTING.md](CONTRIBUTING.md) for how changes land.
+Building a **website** instead of an app? The companion
+[webplaybook/](webplaybook/README.md) takes a site from nothing to live:
+plan chat → gate → bootstrap → one phase per chat, each ending with a
+deployed preview URL, with free hosting, quality gates, and a launch
+checklist.
 After the app idea is selected, compare 2–3 India Play Store listings and have
 the owner use a free official-listing comparator. Its screenshots are temporary
 private context: never commit them. Keep only clean-room notes in GitHub and
@@ -33,6 +38,6 @@ comparator handoff: [knowledge/ui-reference-site.md](knowledge/ui-reference-site
 (workflow + approval gate) with stacks from
 [knowledge/web-ui-references.md](knowledge/web-ui-references.md). Verify live
 Play and AdMob requirements before each release; policies change.
-Prose outside `templates/`: CC BY 4.0; `templates/`, `website/` code, and
-AppFlow-native plugins: MIT (see [LICENSE](LICENSE)).
+Prose outside `templates/`: CC BY 4.0; `templates/`, `webplaybook/templates/`,
+`website/` code, and AppFlow-native plugins: MIT (see [LICENSE](LICENSE)).
 Review quarterly; see [MAINTENANCE.md](MAINTENANCE.md) for upkeep.

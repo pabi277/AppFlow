@@ -4,7 +4,7 @@
 
   var SITE = new URL('.', document.baseURI);            // .../website/
   var ROOT = new URL('../', SITE);                      // repository root
-  var GROUP_ORDER = ['Start here', 'Knowledge', 'Templates', 'Plugins', 'Website', 'Other'];
+  var GROUP_ORDER = ['Start here', 'Web playbook', 'Knowledge', 'Templates', 'Plugins', 'Website', 'Other'];
 
   var els = {
     sidebar: document.getElementById('sidebar'),

@@ -265,86 +265,200 @@
  },
  {
   "path": "templates/admob-checklist.md",
-  "title": "admob-checklist",
+  "title": "AdMob setup checklist",
   "group": "Templates",
   "nav": true
  },
  {
   "path": "templates/docs-system/DECISIONS.md",
-  "title": "DECISIONS",
+  "title": "Decisions — [APP]",
   "group": "Templates",
   "nav": true
  },
  {
   "path": "templates/docs-system/PHASE_RECORD.md",
-  "title": "PHASE_RECORD",
+  "title": "Phase <NN> — <slug>",
   "group": "Templates",
   "nav": true
  },
  {
   "path": "templates/docs-system/RESEARCH.md",
-  "title": "RESEARCH",
+  "title": "Research — [APP]",
   "group": "Templates",
   "nav": true
  },
  {
   "path": "templates/docs-system/ROADMAP.md",
-  "title": "ROADMAP",
+  "title": "Roadmap — [APP]",
   "group": "Templates",
   "nav": true
  },
  {
   "path": "templates/docs-system/UI_REFERENCE.md",
-  "title": "UI_REFERENCE",
+  "title": "UI reference — [APP]",
   "group": "Templates",
   "nav": true
  },
  {
   "path": "templates/next-chat-prompt.md",
-  "title": "next-chat-prompt",
+  "title": "Next-chat prompt — printed IN CHAT at every phase end",
   "group": "Templates",
   "nav": true
  },
  {
   "path": "templates/play-checklist.md",
-  "title": "play-checklist",
+  "title": "Google Play release checklist",
   "group": "Templates",
   "nav": true
  },
  {
   "path": "templates/privacy-policy.md",
-  "title": "privacy-policy",
+  "title": "Privacy policy — [YOUR_APP_NAME]",
   "group": "Templates",
   "nav": true
  },
  {
   "path": "templates/proguard-note.md",
-  "title": "proguard-note",
+  "title": "R8 / ProGuard keep-rules starter",
   "group": "Templates",
   "nav": true
  },
  {
   "path": "templates/prompt-app.md",
-  "title": "prompt-app",
+  "title": "[APP] — continuation prompt",
   "group": "Templates",
   "nav": true
  },
  {
   "path": "templates/readme-app.md",
-  "title": "readme-app",
+  "title": "[YOUR_APP_NAME]",
   "group": "Templates",
   "nav": true
  },
  {
   "path": "templates/rule-app.md",
-  "title": "rule-app",
+  "title": "[APP] — rules",
   "group": "Templates",
   "nav": true
  },
  {
   "path": "templates/testers-plan.md",
-  "title": "testers-plan",
+  "title": "25-person opt-in tester plan",
   "group": "Templates",
+  "nav": true
+ },
+ {
+  "path": "webplaybook/MAINTENANCE.md",
+  "title": "Maintenance — web playbook",
+  "group": "Web playbook",
+  "nav": true
+ },
+ {
+  "path": "webplaybook/PLAN.md",
+  "title": "Plan first — one plan chat, then one phase per chat",
+  "group": "Web playbook",
+  "nav": true
+ },
+ {
+  "path": "webplaybook/PROMPTS.md",
+  "title": "Copy-paste prompt library — web playbook",
+  "group": "Web playbook",
+  "nav": true
+ },
+ {
+  "path": "webplaybook/PURPOSE.md",
+  "title": "Purpose — web playbook",
+  "group": "Web playbook",
+  "nav": true
+ },
+ {
+  "path": "webplaybook/README.md",
+  "title": "Web playbook — build a website from scratch",
+  "group": "Web playbook",
+  "nav": true
+ },
+ {
+  "path": "webplaybook/RULES.md",
+  "title": "Rules — web playbook",
+  "group": "Web playbook",
+  "nav": true
+ },
+ {
+  "path": "webplaybook/START.md",
+  "title": "Start a new site",
+  "group": "Web playbook",
+  "nav": true
+ },
+ {
+  "path": "webplaybook/common-prompt.md",
+  "title": "common-prompt.md — start a new site (used ONCE per site)",
+  "group": "Web playbook",
+  "nav": true
+ },
+ {
+  "path": "webplaybook/knowledge/content-structure.md",
+  "title": "Content structure — pages, sitemap, and honest words",
+  "group": "Web playbook",
+  "nav": true
+ },
+ {
+  "path": "webplaybook/knowledge/discoverability.md",
+  "title": "Discoverability — SEO, share cards, honest measurement",
+  "group": "Web playbook",
+  "nav": true
+ },
+ {
+  "path": "webplaybook/knowledge/hosting-deploy.md",
+  "title": "Hosting and deploy — ₹0 by default, previews every phase",
+  "group": "Web playbook",
+  "nav": true
+ },
+ {
+  "path": "webplaybook/knowledge/quality-gates.md",
+  "title": "Quality gates — what CI must prove on every push",
+  "group": "Web playbook",
+  "nav": true
+ },
+ {
+  "path": "webplaybook/knowledge/reuse-web.md",
+  "title": "Reuse first — research before you build (web edition)",
+  "group": "Web playbook",
+  "nav": true
+ },
+ {
+  "path": "webplaybook/knowledge/security-privacy.md",
+  "title": "Security and privacy — for sites that ship static files",
+  "group": "Web playbook",
+  "nav": true
+ },
+ {
+  "path": "webplaybook/knowledge/stack-choice.md",
+  "title": "Stack choice — zero-build first, graduate only under pressure",
+  "group": "Web playbook",
+  "nav": true
+ },
+ {
+  "path": "webplaybook/templates/launch-checklist.md",
+  "title": "Launch checklist — the gate before the production domain points here",
+  "group": "Web playbook",
+  "nav": true
+ },
+ {
+  "path": "webplaybook/templates/site-prompt.md",
+  "title": "[SITE] — continuation prompt",
+  "group": "Web playbook",
+  "nav": true
+ },
+ {
+  "path": "webplaybook/templates/site-readme.md",
+  "title": "[SITE_NAME]",
+  "group": "Web playbook",
+  "nav": true
+ },
+ {
+  "path": "webplaybook/templates/site-rule.md",
+  "title": "[SITE] — rules",
+  "group": "Web playbook",
   "nav": true
  },
  {

@@ -9,6 +9,25 @@ their own pin in the app's README provenance line; this table is the
 playbook-side ledger. Tag names (when the owner creates releases) follow
 `bootstrap-YYYY-MM-DD`.
 
+## v1.3 — 2026-12-08
+
+- **Web playbook** (`webplaybook/`): a complete companion playbook for
+  building a website from scratch — same discipline as AppFlow: plan-only
+  first chat → gate → bootstrap → one phase per chat, each ending with a
+  **deployed preview URL**; 14 web-shaped laws; GATE/DECIDE-ONCE/DEFAULT
+  question policy; ₹0 free-hosting default with money gates for domains.
+- `webplaybook/knowledge/`: stack choice (zero-build first, graduate only
+  under pressure), reuse-first for the web, hosting/deploy, quality gates
+  (CI-proven links/validity/budgets), discoverability (SEO + honest
+  analytics), security/privacy for static sites, content structure.
+- `webplaybook/templates/`: site rule/prompt/README skeletons, a tested
+  checks+deploy workflow (`deploy-pages.yml` — link check and
+  html-validate verified against the starter page), launch checklist,
+  self-contained starter page, robots.txt, sitemap.xml; plan-doc
+  skeletons reused from `templates/docs-system/` (no duplication).
+- Site nav, hero cards, README, MAINTENANCE, and LICENSE updated for the
+  new section.
+
 ## v1.2 — 2026-12-08
 
 - **Website section** (`website/`): zero-build documentation site — hash
@@ -57,3 +76,4 @@ Full 40-character SHAs, safe to pin in a new app's bootstrap.
 | 2026-10-11 | `c8856022ca57cdf23ae78b9491481543db89438d` | Pinned by PaisaCalc (`Test-app`) and Day Ledger (`Personal-ueses-app`) |
 | 2026-11-16 | `1da317a446ffa36d347eba7fb3dd009b0c864bd3` | `main` at the base of the v1.2 work |
 | 2026-12-08 | `5282cf315fe46f21c16bcbd63a765539eaef5a7e` | v1.2: website + plugin system + bundled community plugins |
+| 2026-12-08 | _(v1.3 landing SHA — recorded by the follow-up commit to this file)_ | v1.3: web playbook |

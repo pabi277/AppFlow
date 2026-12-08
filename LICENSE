@@ -16,19 +16,20 @@ Files under `templates/` are licensed under the **MIT License**. Each template
 has an `SPDX-License-Identifier: MIT` header. The MIT terms for those files are
 reproduced below.
 
-## `website/` code and AppFlow-native plugins
+## `website/` code, AppFlow-native plugins, and `webplaybook/templates/`
 
-Code files under `website/` (HTML, CSS, JavaScript, and the Pages workflow)
-and AppFlow-native plugin content under `plugins/` — excluding
-`plugins/vendor/`, which keeps its upstream licences — are licensed under the
-**MIT License**, reproduced below. Site code files carry an
+Code files under `website/` (HTML, CSS, JavaScript, and the Pages workflow),
+AppFlow-native plugin content under `plugins/` — excluding
+`plugins/vendor/`, which keeps its upstream licences — and files under
+`webplaybook/templates/` are licensed under the **MIT License**,
+reproduced below. Site code files and `webplaybook/templates/` carry an
 `SPDX-License-Identifier: MIT` header; each native plugin declares
 `"license": "MIT"` in its `plugin.json`. `website/pages.json` is data
 derived from this repository's prose and follows the prose licence.
 Vendored plugins record their upstream licence and provenance in their own
 `SOURCE.md` and `LICENSE.txt`.
 
-## MIT License (templates/, website/, native plugins)
+## MIT License (templates/, website/, native plugins, webplaybook/templates/)
 
 Copyright (c) 2026 Phone-First Indie Playbook contributors
 

@@ -37,6 +37,11 @@ app templates or a new app repository.
   resolving; refresh a vendored snapshot only as a deliberate re-pin, never
   an in-place edit; re-check the external recommendations before promoting
   anything from them.
+- Review `webplaybook/` per its own
+  [webplaybook/MAINTENANCE.md](webplaybook/MAINTENANCE.md): dated claims in
+  its `knowledge/` files (hosting terms, tooling, policy links), internal
+  links including `templates/docs-system/` targets, the START.md snapshot
+  script paths, and the deploy template's action/pin versions.
 - Check `APP_LIST.md` against Play Console/live listings; names, package IDs,
   URLs, statuses, and verification dates must be exact and current.
 - Read `RULES.md` for contradictions and keep each law unchanged unless the
