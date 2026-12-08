@@ -55,7 +55,31 @@ not a device-lab; this playbook never claims devices are unnecessary,
 only that they are rarely necessary (AppFlow's `fast-quality-no-device`
 spirit, in the playbook's root `knowledge/`).
 
-## 4. What "good enough" means (so nobody moves it)
+## 4. Community alternatives (verified 2026-12-08 — swap in per the reuse scorecard)
+
+The defaults above are chosen for zero-config CI. If a phase's numbers say
+otherwise, these are the vetted substitutes (all active, licence noted):
+
+- **Links:** [lychee](https://github.com/lycheeverse/lychee)
+  (Apache-2.0, fast async checker) ·
+  [linkinator](https://github.com/JustinBeckwith/linkinator) (MIT, also
+  crawls live sites/Markdown)
+- **Accessibility:** [pa11y](https://github.com/pa11y/pa11y) (LGPL-3.0 —
+  run as a tool, don't vendor) alongside the axe default
+- **Performance at scale:** [Lighthouse](https://github.com/GoogleChrome/lighthouse)
+  (Apache-2.0, the engine behind the budget default) ·
+  [Lighthouse CI](https://github.com/GoogleChrome/lighthouse-ci)
+  (Apache-2.0, CI runner) ·
+  [unlighthouse](https://github.com/harlan-zw/unlighthouse) (MIT, whole-site
+  crawl + one dashboard — good for the launch gate look)
+- **Browser look in CI (optional, launch phase):**
+  [Playwright MCP](https://github.com/microsoft/playwright-mcp) and
+  [chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
+  (both Apache-2.0) let an MCP-capable agent screenshot pages and read
+  console/network errors — a supplement to the hands-on pass, never a
+  replacement for it, and never a per-phase gate (cost/flakiness)
+
+## 5. What "good enough" means (so nobody moves it)
 
 - 0 broken internal links · 0 serious/critical axe violations ·
   Lighthouse ≥ 90 performance on key pages · budgets green ·

@@ -55,6 +55,30 @@
   tests. No production submission while a Critical/High finding remains open.
   If something cannot be checked, state the exact owner action that would verify it.
 
+## Optional deeper testing — owner-authorized, owned targets only
+
+The four-step review above stays read-only and first-pass. If the owner
+wants more depth, these open-source tools and AI pentest agents may be
+**offered** (never run unprompted) against systems the owner owns, with
+explicit confirmation of the target and scope:
+
+- **Secrets/dependency:** TruffleHog (AGPL-3.0) on the repo history;
+  dependency audit in CI.
+- **SAST:** Semgrep (LGPL-2.1) with a ruleset matching the stack.
+- **DAST:** OWASP ZAP (Apache-2.0) against a local/staging build only —
+  never the live production service against real users.
+- **AI pentest agents** (e.g. the verified directory at
+  [skyvanguard/awesome-ai-pentesting](https://github.com/skyvanguard/awesome-ai-pentesting),
+  checked 2026-12-08): treat as untrusted automation — read what it will
+  do first, constrain it to owned targets, and keep its output inside the
+  private `SECURITY-AUDIT.md` rules above. No agent may target
+  third-party systems, ever.
+
+Tool licences above are for running the tool, not for shipping it inside
+an app; shipped code still follows the reuse licence rules. This section
+does not change the law that findings, fixes, and production submission
+stay owner-gated.
+
 ## Code and build checks — run those that apply
 
 ### 1. Secrets and release artifact

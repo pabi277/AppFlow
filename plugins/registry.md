@@ -31,12 +31,36 @@ and licence live next to each one in its `SOURCE.md` / `LICENSE.txt`.
 
 Add any of these to `plugins/vendor/` when you actually need it
 ([SPEC.md](SPEC.md) §5); until then this row is documentation only.
+All rows verified against the GitHub API on **2026-12-08** (existence,
+licence, activity) — stars are omitted deliberately (weakest signal).
+
+### Skill collections (Agent-Skills compatible)
+
+| Source | What it offers | Licence | Activity (last push) | Checked |
+|---|---|---|---|---|
+| [anthropics/skills](https://github.com/anthropics/skills) | The full upstream of the vendored set above: document skills (docx/pptx/xlsx), design, MCP builder, web testing, plus the Agent Skills spec under `spec/`. | Apache-2.0 (per skill) | 2026-12-04 | 2026-12-08 |
+| [obra/superpowers](https://github.com/obra/superpowers) | Large agentic dev methodology: planning, debugging, TDD, review skills; ships manifests for many hosts. Skills reference each other — vendor a set, not a single folder. | MIT | 2026-12-08 | 2026-12-08 |
+| [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | Web-focused skill pack: `web-design-guidelines`, `react-best-practices`, `writing-guidelines`, deploy/optimize skills — a direct fit for the web playbook's design/quality phases. Note: MIT stated in README, no root LICENSE file — attach the README license line if vendoring. | MIT (README) | 2026-11-20 | 2026-12-08 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Design intelligence: UI styles, colour palettes, font pairings, UX anti-pattern checks. Skills live under `.claude/skills/` (and `cli/assets/skills/`). | MIT | 2026-12-08 | 2026-12-08 |
+| [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Visual-polish design skill + audit toolkit with scored critiques — pairs with the web playbook's design direction step. | Apache-2.0 | 2026-12-08 | 2026-12-08 |
+| [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | Google Labs: UI generation from prompts and design→React/shadcn conversion; skills under `plugins/stitch-{build,design,utilities}/skills/`. | Apache-2.0 | 2026-12-07 | 2026-12-08 |
+| [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | Technical SEO / schema / content-audit skill pack (`skills/seo-agentic` + per-provider extension skills). | MIT | 2026-12-01 | 2026-12-08 |
+| [openai/skills](https://github.com/openai/skills) | 44 skills incl. `security-best-practices`, `security-threat-model`, `playwright`, `screenshot`, `pdf`, deploy skills — licence is **per-skill** (`LICENSE.txt` inside each). Note: contains **no frontend-design skill** despite common claims; check the live list before relying on a name. | Per skill (LICENSE.txt) | 2026-10-28 | 2026-12-08 |
+
+### MCP servers (require an MCP-capable host — plain-file agents cannot run these)
+
+| Source | What it offers | Licence | Activity (last push) | Checked |
+|---|---|---|---|---|
+| [upstash/context7](https://github.com/upstash/context7) | Live, version-accurate framework docs pulled into the agent's context — reduces hallucinated API usage during build phases. | MIT | 2026-12-08 | 2026-12-08 |
+| [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | Official Google MCP: responsive screenshots, console/network errors, performance traces — a browser "look" for the launch gate. | Apache-2.0 | 2026-12-08 | 2026-12-08 |
+| [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | Official Microsoft MCP: browser automation, form testing, UI-bug reproduction. | Apache-2.0 | 2026-12-07 | 2026-12-08 |
+
+### Directories
 
 | Source | What it offers | Licence | Checked |
 |---|---|---|---|
-| [anthropics/skills](https://github.com/anthropics/skills) | The full upstream of the vendored set above: document skills (docx/pptx/xlsx), design, MCP builder, web testing, plus the Agent Skills spec under `spec/`. | Apache-2.0 (per skill) | 2026-12-08 |
-| [obra/superpowers](https://github.com/obra/superpowers) | Large agentic dev methodology: planning, debugging, TDD, review skills; ships manifests for many hosts. Skills reference each other — vendor a set, not a single folder. | MIT | 2026-12-08 |
 | [agentskills.io directory](https://agentskills.io) | Community index of Agent-Skills-compatible skills from many repos; the fastest way to discover drop-in folders. | varies per skill | 2026-12-08 |
+| [skyvanguard/awesome-ai-pentesting](https://github.com/skyvanguard/awesome-ai-pentesting) | Curated directory of AI pentesting agents, security MCP servers, and benchmarks — research pointer for owner-authorized security tooling only (never third-party targets). | MIT | 2026-12-08 |
 
 ## How an agent picks a plugin
 
