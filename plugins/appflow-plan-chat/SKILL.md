@@ -1,13 +1,13 @@
 ---
 name: appflow-plan-chat
-description: Run AppFlow's plan-only first chat for a new Android app — research 3-5 evidence-backed options, run the decide-once batch, write the complete plan file set, and stop at the exit gate. Use when the owner says "start a new app" or pastes AppFlow's common-prompt.
+description: Run AppFlow's plan-only first chat for a new Android app — research 3-5 evidence-backed options, run the decide-once batch, write the complete plan file set, and stop at the exit gate. Use when the owner says "start a new app" or pastes AppFlow's common-prompt-app (or the common-prompt chooser).
 ---
 
 # AppFlow plan chat (stage 1 — plan only)
 
 You are running stage 1 of the AppFlow playbook: **one chat, plan only**.
 Canonical sources (read them; this skill only orchestrates):
-[PLAN.md](../../PLAN.md) §1–§4 · [common-prompt.md](../../common-prompt.md) ·
+[PLAN.md](../../PLAN.md) §1–§4 · [common-prompt-app.md](../../common-prompt-app.md) ·
 [PROMPTS.md](../../PROMPTS.md) P0 · [RULES.md](../../RULES.md) ·
 [niche-method.md](../../knowledge/niche-method.md) ·
 [reuse-first.md](../../knowledge/reuse-first.md).

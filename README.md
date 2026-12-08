@@ -2,10 +2,26 @@
 One source of truth for a phone-first Indian indie developer shipping Android apps.
 Build on a phone with CodeC and an AI agent; use GitHub Actions as the build machine.
 Keep apps small, offline-first, distinct, respectful, and time-boxed to four weeks.
-Every new app starts from a pinned playbook commit—not from app code.
-Bootstrap: start each new app with [common-prompt.md](common-prompt.md) (once
-per app), then use [START.md](START.md); log official Play names in
-[APP_LIST.md](APP_LIST.md).
+Every new project starts from a pinned playbook commit—not from code.
+Bootstrap: pick your path in the [common-prompt.md](common-prompt.md)
+chooser — **direct app** [common-prompt-app.md](common-prompt-app.md) ·
+**direct web** [common-prompt-web.md](common-prompt-web.md) ·
+**web → app** [common-prompt-web-to-app.md](common-prompt-web-to-app.md)
+(PWA or native, asked with evidence; works with an existing site) — paste
+the chosen file once per project; then use [START.md](START.md) (app) or
+[webplaybook/START.md](webplaybook/START.md) (web); log official Play
+names in [APP_LIST.md](APP_LIST.md).
+
+## Three ways to start
+
+| Path | Paste once | Ends with |
+|---|---|---|
+| **Direct app** — native Android from scratch | [common-prompt-app.md](common-prompt-app.md) | Kotlin + Compose starter → an APK every phase → Play (gated) |
+| **Direct web** — a website from scratch | [common-prompt-web.md](common-prompt-web.md) | live site → preview URL every phase → launch checklist |
+| **Web → app** — your existing site (or one you build next) becomes an installable app — **PWA or native, asked with evidence** | [common-prompt-web-to-app.md](common-prompt-web-to-app.md) | site assessment → mode pick → installable result; store stays your gate |
+
+All three are plan-only first chats: research + plan files + one exit
+gate — nothing is created until you answer the gate.
 Read [PURPOSE](PURPOSE.md), [RULES](RULES.md) (approval/identity), [PLAN](PLAN.md)
 (plan-only first chat; ask less, gate always), and [PROMPTS](PROMPTS.md).
 Browse everything as a website: [website/](website/README.md) is a zero-build

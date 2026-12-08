@@ -66,8 +66,26 @@
   "nav": true
  },
  {
+  "path": "common-prompt-app.md",
+  "title": "common-prompt-app.md — start a NEW native Android app (used ONCE per app)",
+  "group": "Start here",
+  "nav": true
+ },
+ {
+  "path": "common-prompt-web-to-app.md",
+  "title": "common-prompt-web-to-app.md — turn a WEBSITE into an APP (used ONCE per conversion)",
+  "group": "Start here",
+  "nav": true
+ },
+ {
+  "path": "common-prompt-web.md",
+  "title": "common-prompt-web.md — start a NEW website (used ONCE per site)",
+  "group": "Start here",
+  "nav": true
+ },
+ {
   "path": "common-prompt.md",
-  "title": "common-prompt.md — start a new app (used ONCE per app)",
+  "title": "common-prompt.md — pick your path (start here)",
   "group": "Start here",
   "nav": true
  },

@@ -1,120 +1,24 @@
-# common-prompt.md — start a new app (used ONCE per app)
+# common-prompt.md — pick your path (start here)
 
-Paste the block below as the **first message of a brand-new chat** — one
-fresh chat per app, once. It launches the plan-only first chat
-([PLAN.md](PLAN.md) stage 1): all research, the selection, and the complete
-self-contained plan file set — then it stops at the exit gate. No repository
-and no code exist at this point.
+Three products, three prompts. Choose the file for what you want to build,
+then paste **that file** as the first message of a brand-new chat — once per
+project.
 
-Before pasting:
+| I want to… | Paste this | You get |
+|---|---|---|
+| 📱 Build a **native Android app** from scratch | [common-prompt-app.md](common-prompt-app.md) | Plan chat → gate → repo → Kotlin + Compose starter (`templates/native-android/`) → one APK per phase |
+| 🌐 Build a **website** from scratch | [common-prompt-web.md](common-prompt-web.md) | Plan chat → gate → repo → live site, preview URL every phase, launch checklist |
+| 🔁 Turn a **website into an app** — yours already exists, or you'll build it next | [common-prompt-web-to-app.md](common-prompt-web-to-app.md) | Site assessment → **you pick PWA or native with evidence** → conversion plan → installable result (store gates stay yours) |
 
-1. Replace `<SHA>` with this playbook's pinned full commit SHA (40 chars).
-2. Fill `[MY CONTEXT]` with your interests, experience, target users,
-   languages, time, and anything already decided. Better context = better
-   research = fewer questions.
-3. Replace `[AREA, IF ANY]` with a domain (e.g. "mess bills, hostels,
-   students") — or delete that sentence to let research roam free.
+Prepare once, for all three:
 
-After the exit gate is answered, the app gets its own repo with `rule.md`,
-`prompt.md`, and `docs/` — and **never needs this file again**. Every later
-chat starts from that repo's own `prompt.md`.
+1. Replace `<SHA>` with this playbook's pinned full commit SHA (40 chars) —
+   released SHAs live in [CHANGELOG.md](CHANGELOG.md).
+2. Fill `[MY CONTEXT]` — interests, experience, audience, time, anything
+   already decided. Better context = better research = fewer questions.
+3. The path-specific placeholder (`[AREA, IF ANY]`, `[SITE IDEA, IF ANY]`,
+   or `[SITE URL]`) is explained at the top of each file.
 
-```text
-Plan-only session — creates NO repository, branch, commit, or app code.
-Everything happens in chat and as plan files in this workspace. Never paste
-secrets, account IDs, tester contacts, or real ad IDs.
-
-Before anything else, read the public playbook
-https://github.com/pabi277/AppFlow at commit <SHA> — PLAN.md, START.md,
-RULES.md, PROMPTS.md (P0), templates/rule-app.md, templates/prompt-app.md,
-knowledge/niche-method.md, knowledge/reuse-first.md,
-knowledge/open-source-references.md, knowledge/app-engineering.md,
-knowledge/ui-reference-site.md, knowledge/pre-launch-security-audit.md,
-and knowledge/web-ui-references.md — and follow PLAN.md stage 1 exactly. That
-commit is the pinned playbook for this app.
-
-Goal of this ONE chat: all research and a complete, self-contained plan for a
-new Android app — then stop at the exit gate.
-
-MY CONTEXT (already filled above): [MY CONTEXT]. Preferred area, if any:
-[AREA, IF ANY].
-
-1. Research 3–5 differentiated Android app opportunities for Indian users
-using current Play Store evidence and knowledge/niche-method.md. For every
-option report: the target user and their painful job, the exact search phrase,
-country/date, linked Play listings, market crowding, and any verified review
-signals. Deep-dive the leading one or two: their top five relevant listings
-and ten recent one-star reviews each. Separate observed facts from inference
-and state uncertainty. Include my real advantage, a distinct offline-first
-v1, privacy/licensing/policy risks, plausible monetization (no revenue
-promises), and a measurable kill test written before results.
-
-After I select the app direction, research the 2–3 closest Play Store apps
-for that exact idea (dated, linked listings; evidence limits; observed review
-signals, no guessed rank). Recommend one for me to install and use. Pause for
-my screenshots and observations before finalizing the UI brief; this is a
-handoff, not an extra DECIDE-ONCE question batch. Keep screenshots private,
-temporary, and never in GitHub (even private). Keep only clean-room notes in
-GitHub; retain ignored local copies through all UI implementation phases, then
-delete them after final UI approval. Never copy code, text, icons, assets, or
-distinctive screen composition.
-
-2. Question policy — ask less, gate always (PLAN.md §3): record every answer
-with its date the moment it is given (it belongs in docs/DECISIONS.md) and
-NEVER re-ask a recorded answer — that is a defect, not caution. Researchable
-facts are researched and cited, not asked. Reversible choices are your
-agent-decisions, logged as reversible on objection. Exactly TWO question
-batches exist in this whole chat:
-   (A) with the comparison table: my direction pick (combine/refine allowed)
-       plus at most 4 DECIDE-ONCE items (languages/locales, monetization
-       model, scope cuts, time budget — a budget beyond four weeks is a
-       RULES.md law-3 waiver and is recorded as such);
-   (B) the exit gate in step 5.
-If an answer would not change the plan or the code, it is not a question.
-
-3. Present the comparison table and recommend the strongest one or two — do
-not choose for me.
-
-4. After my pick, write the COMPLETE self-contained file set as copyable
-markdown (PLAN.md §2) — the future app repo must work with no other repo
-reachable:
-   - docs/RESEARCH.md — options + evidence with check dates, rejected options
-     with reasons, the niche verdict line, the pre-written kill test, and the
-     REUSE MAP (knowledge/reuse-first.md §2 scan, whole app: architecture
-     base, ONE UI base sample, data/offline, ads/billing — per capability a
-     verified candidate with licence + activity checked today, and a
-     DEPEND / ADAPT / STUDY / BUILD / REJECT verdict; rejected candidates
-     stay listed with reasons). Price the roadmap on reuse, not on writing
-     everything from scratch;
-   - docs/UI-REFERENCE.md — from templates/docs-system/UI_REFERENCE.md:
-     the chosen UI reference stack (knowledge/web-ui-references.md §7,
-     default A; DECIDE-ONCE with the design direction), every screen +
-     state listed, token placeholders, empty mapping table. Do NOT build
-     the site in this plan chat — Phase 0 builds it, I approve it in chat,
-     and tokens freeze before any app UI code (knowledge/ui-reference-site.md);
-   - docs/ROADMAP.md — numbered PHASES (2–4 parts each; v1 ≈ 5–8 phases;
-     phase 0 = bootstrap incl. row 0-D the UI reference site + tokens
-     freeze; merge anything smaller than half a day of work into
-     a neighbour), every "Done means" cell including the downloadable APK
-     that shows the phase's increment; include release-readiness security
-     checks from knowledge/pre-launch-security-audit.md before production;
-   - docs/DECISIONS.md — every answer so far, dated; law waivers in their own
-     section;
-   - rule.md — from templates/rule-app.md, filled with identity, time budget,
-     and any waivers;
-   - prompt.md — from templates/prompt-app.md, filled with identity and the
-     next phase;
-   - README.md — from templates/readme-app.md, filled.
-   Record the Play comparator research and clean-room UI observations in
-   docs/RESEARCH.md and docs/UI-REFERENCE.md, never the screenshots/assets.
-   Make the app's own rule.md explain the temporary-reference and pre-launch
-   security-audit rules; include the applicable security-review milestone in
-   the roadmap and final Play checklist.
-Sketch screens and the asset/data schema inside phase records — never as code.
-
-5. Exit gate — ONE Summary batch and nothing else, then STOP (no repo, no
-code until I answer): plan approve / revise / hold? · authorize creating the
-app repository (public or private · MIT or GPL-3.0)? · which git author
-identity is designated for the new repo? · working name + package ID
-(package ID is permanent once published)?
-```
+Every path is plan-only first: research, the plan file set, one exit gate —
+**nothing is created until you answer the gate.** After bootstrap each
+project lives from its own repo files and never needs these prompts again.

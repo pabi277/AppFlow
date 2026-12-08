@@ -1,5 +1,10 @@
 # common-prompt.md — start a new site (used ONCE per site)
 
+> Entry point: the repo-root [common-prompt-web.md](../common-prompt-web.md)
+> is the canonical copy for new starts (chosen via the root
+> [common-prompt.md](../common-prompt.md) chooser). This webplaybook-local
+> copy stays for the playbook's own docs — keep the two blocks in sync.
+
 Paste the block below as the **first message of a brand-new chat** — one
 fresh chat per site, once. It launches the plan-only first chat
 ([PLAN.md](PLAN.md) stage 1): all research, the selection, and the

@@ -9,6 +9,24 @@ their own pin in the app's README provenance line; this table is the
 playbook-side ledger. Tag names (when the owner creates releases) follow
 `bootstrap-YYYY-MM-DD`.
 
+## v1.7 — 2026-12-08
+
+- **Productized into three entry paths, three separate common prompts**
+  (chosen via the root `common-prompt.md` chooser):
+  - **Direct app** → `common-prompt-app.md` (plan chat → gate → Compose
+    starter → APK phases);
+  - **Direct web** → `common-prompt-web.md` (plan chat → gate → live
+    site, preview per phase);
+  - **Web → app** → `common-prompt-web-to-app.md` — new flow that works
+    with an **existing site URL** (or "plan both"), fetches and scores
+    it against checklist §A, then **asks the owner PWA vs native**
+    (PWA / TWA-Play / Capacitor / native rewrite) as its evidence-backed
+    first batch, and plans the conversion to the web-to-app checklist
+    gates with store submission always an owner command.
+- Website homepage updated: three product cards + chooser card on the
+  hero; `webplaybook/common-prompt.md` marked sync-locked to the root
+  copy; START.md and the plan-chat skill point at the app prompt.
+
 ## v1.6 — 2026-12-08
 
 - **Native from-scratch starter** (`templates/native-android/`): a
@@ -131,3 +149,4 @@ Full 40-character SHAs, safe to pin in a new app's bootstrap.
 | 2026-12-08 | `f1328fdd941ad5a202d136c29c6e88a8a1c7628e` | v1.4: trending-repo research + 5 vendored plugins |
 | 2026-12-08 | `d9908335bfae0e7d469f19368b8060194f276a60` | v1.5: web → app ladder + PWA/TWA templates |
 | 2026-12-08 | `47b948d174a4f87af69b4e8d91f8167e0fa7218e` | v1.6: native Android starter + toolchain knowledge |
+| 2026-12-08 | _(v1.7 landing SHA — recorded by the follow-up commit to this file)_ | v1.7: three product paths + three common prompts |
