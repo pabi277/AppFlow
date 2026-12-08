@@ -1,0 +1,22 @@
+{
+  "id": "anthropics-pdf",
+  "name": "PDF (Anthropic)",
+  "version": "1.0.0",
+  "description": "Create, read, merge, split, fill, and inspect PDFs with Python (pypdf, reportlab). Vendored from anthropics/skills.",
+  "entry": "SKILL.md",
+  "license": "Apache-2.0",
+  "author": "Anthropic (vendored by AppFlow)",
+  "source": {
+    "type": "vendored",
+    "repo": "https://github.com/anthropics/skills",
+    "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "path": "skills/pdf"
+  },
+  "requires": {
+    "files": [],
+    "commands": [],
+    "network": false
+  },
+  "tags": ["pdf","documents","vendor"],
+  "checked": "2026-12-08"
+}

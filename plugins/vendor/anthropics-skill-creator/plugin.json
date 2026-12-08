@@ -1,0 +1,22 @@
+{
+  "id": "anthropics-skill-creator",
+  "name": "Skill Creator (Anthropic)",
+  "version": "1.0.0",
+  "description": "Author, validate, and evaluate new skills — the meta-tool for growing the AppFlow plugin registry. Vendored from anthropics/skills.",
+  "entry": "SKILL.md",
+  "license": "Apache-2.0",
+  "author": "Anthropic (vendored by AppFlow)",
+  "source": {
+    "type": "vendored",
+    "repo": "https://github.com/anthropics/skills",
+    "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "path": "skills/skill-creator"
+  },
+  "requires": {
+    "files": [],
+    "commands": [],
+    "network": false
+  },
+  "tags": ["skills","meta","authoring","vendor"],
+  "checked": "2026-12-08"
+}

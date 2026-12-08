@@ -1,0 +1,22 @@
+{
+  "id": "appflow-plan-chat",
+  "name": "AppFlow Plan Chat",
+  "version": "1.0.0",
+  "description": "Run AppFlow's plan-only first chat: research 3-5 evidence-backed app options, the comparison and decide-once batch, the complete self-contained plan file set, and the exit gate — with no repository and no code.",
+  "entry": "SKILL.md",
+  "license": "MIT",
+  "author": "AppFlow",
+  "source": {
+    "type": "bundled",
+    "repo": "https://github.com/pabi277/AppFlow",
+    "commit": null,
+    "path": "plugins/appflow-plan-chat"
+  },
+  "requires": {
+    "files": [],
+    "commands": [],
+    "network": true
+  },
+  "tags": ["appflow", "plan", "research", "stage-1"],
+  "checked": "2026-12-08"
+}

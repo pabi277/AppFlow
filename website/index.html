@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="AppFlow — Phone-First Indie Playbook: one source of truth for shipping small, offline-first Android apps from a phone.">
+<title>AppFlow — Phone-First Indie Playbook</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <button id="menu-btn" class="menu-btn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+  <a class="brand" href="#/">AppFlow<span class="brand-sub">playbook</span></a>
+  <div class="search-wrap">
+    <input id="search" type="search" placeholder="Search docs…" autocomplete="off" aria-label="Search documentation">
+    <ul id="search-results" class="search-results" hidden></ul>
+  </div>
+</header>
+
+<div class="layout">
+  <nav id="sidebar" class="sidebar" aria-label="Documentation"></nav>
+
+  <main class="content">
+    <section id="hero" class="hero" hidden>
+      <h1>Phone-First Indie Playbook</h1>
+      <p class="tagline">One source of truth for a phone-first Indian indie developer shipping
+      Android apps. Build on a phone with an AI agent; use GitHub Actions as the
+      build machine. Keep apps small, offline-first, distinct, respectful, and
+      time-boxed to four weeks.</p>
+      <div class="cards">
+        <a class="card" href="#/README.md"><strong>Read the playbook</strong><span>What this repo is and how it fits together</span></a>
+        <a class="card" href="#/START.md"><strong>Start a new app</strong><span>Plan chat → gate → bootstrap → one phase per chat</span></a>
+        <a class="card" href="#/common-prompt.md"><strong>Plan-chat prompt</strong><span>The once-per-app launcher block</span></a>
+        <a class="card" href="#/plugins/README.md"><strong>Plugins</strong><span>Extend the playbook for any AI — plain-file mode included</span></a>
+        <a class="card" href="#/plugins/registry.md"><strong>Plugin registry</strong><span>Bundled + community plugins with pinned sources</span></a>
+        <a class="card" href="#/website/README.md"><strong>About this site</strong><span>Zero-build, runs from the repo, deploys to Pages</span></a>
+      </div>
+      <p class="hero-note">Every page is a markdown file in the repository — what you read here
+      is exactly what an agent reads. No build step, no separate source of truth.</p>
+    </section>
+
+    <article id="doc" class="doc" hidden></article>
+
+    <section id="notfound" class="notfound" hidden>
+      <h2>Page not found</h2>
+      <p>No markdown file at <code id="missing-path"></code>.</p>
+      <p><a href="#/">Back to the home page</a></p>
+    </section>
+  </main>
+</div>
+
+<script src="vendor/marked.umd.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

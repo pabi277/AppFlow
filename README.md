@@ -8,6 +8,14 @@ per app), then use [START.md](START.md); log official Play names in
 [APP_LIST.md](APP_LIST.md).
 Read [PURPOSE](PURPOSE.md), [RULES](RULES.md) (approval/identity), [PLAN](PLAN.md)
 (plan-only first chat; ask less, gate always), and [PROMPTS](PROMPTS.md).
+Browse everything as a website: [website/](website/README.md) is a zero-build
+docs site over this repo's own markdown (deployable to GitHub Pages).
+Extend the playbook with [plugins/](plugins/README.md) — a plain-folder plugin
+system any AI can use, with a plain-file mode for agents without a plugin
+runtime, plus community plugins vendored from GitHub in `plugins/vendor/`
+(pinned, licensed, attributed). Released bootstrap SHAs live in
+[CHANGELOG.md](CHANGELOG.md); see [SECURITY.md](SECURITY.md) for reporting and
+[CONTRIBUTING.md](CONTRIBUTING.md) for how changes land.
 After the app idea is selected, compare 2–3 India Play Store listings and have
 the owner use a free official-listing comparator. Its screenshots are temporary
 private context: never commit them. Keep only clean-room notes in GitHub and
@@ -25,5 +33,6 @@ comparator handoff: [knowledge/ui-reference-site.md](knowledge/ui-reference-site
 (workflow + approval gate) with stacks from
 [knowledge/web-ui-references.md](knowledge/web-ui-references.md). Verify live
 Play and AdMob requirements before each release; policies change.
-Prose outside `templates/`: CC BY 4.0; `templates/`: MIT (see [LICENSE](LICENSE)).
+Prose outside `templates/`: CC BY 4.0; `templates/`, `website/` code, and
+AppFlow-native plugins: MIT (see [LICENSE](LICENSE)).
 Review quarterly; see [MAINTENANCE.md](MAINTENANCE.md) for upkeep.

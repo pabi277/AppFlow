@@ -1,0 +1,22 @@
+{
+  "id": "anthropics-brand-guidelines",
+  "name": "Brand Guidelines (Anthropic)",
+  "version": "1.0.0",
+  "description": "Enforce a consistent visual and voice brand across surfaces — useful for store listings and app identity. Vendored from anthropics/skills.",
+  "entry": "SKILL.md",
+  "license": "Apache-2.0",
+  "author": "Anthropic (vendored by AppFlow)",
+  "source": {
+    "type": "vendored",
+    "repo": "https://github.com/anthropics/skills",
+    "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+    "path": "skills/brand-guidelines"
+  },
+  "requires": {
+    "files": [],
+    "commands": [],
+    "network": false
+  },
+  "tags": ["brand","writing","vendor"],
+  "checked": "2026-12-08"
+}

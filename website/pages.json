@@ -1,0 +1,356 @@
+[
+ {
+  "path": "APP_LIST.md",
+  "title": "App portfolio: official Play Store names",
+  "group": "Start here",
+  "nav": true
+ },
+ {
+  "path": "CHANGELOG.md",
+  "title": "Changelog",
+  "group": "Start here",
+  "nav": true
+ },
+ {
+  "path": "CONTRIBUTING.md",
+  "title": "Contributing",
+  "group": "Start here",
+  "nav": true
+ },
+ {
+  "path": "MAINTENANCE.md",
+  "title": "Maintenance",
+  "group": "Start here",
+  "nav": true
+ },
+ {
+  "path": "PLAN.md",
+  "title": "Plan first — one plan chat, then one phase per chat",
+  "group": "Start here",
+  "nav": true
+ },
+ {
+  "path": "PROMPTS.md",
+  "title": "Copy-paste prompt library",
+  "group": "Start here",
+  "nav": true
+ },
+ {
+  "path": "PURPOSE.md",
+  "title": "Purpose",
+  "group": "Start here",
+  "nav": true
+ },
+ {
+  "path": "README.md",
+  "title": "Phone-First Indie Playbook",
+  "group": "Start here",
+  "nav": true
+ },
+ {
+  "path": "RULES.md",
+  "title": "Rules",
+  "group": "Start here",
+  "nav": true
+ },
+ {
+  "path": "SECURITY.md",
+  "title": "Security",
+  "group": "Start here",
+  "nav": true
+ },
+ {
+  "path": "START.md",
+  "title": "Start a new app",
+  "group": "Start here",
+  "nav": true
+ },
+ {
+  "path": "common-prompt.md",
+  "title": "common-prompt.md — start a new app (used ONCE per app)",
+  "group": "Start here",
+  "nav": true
+ },
+ {
+  "path": "knowledge/app-engineering.md",
+  "title": "App engineering — the best-way build reference",
+  "group": "Knowledge",
+  "nav": true
+ },
+ {
+  "path": "knowledge/ecpm-geo.md",
+  "title": "Geography, eCPM, and search",
+  "group": "Knowledge",
+  "nav": true
+ },
+ {
+  "path": "knowledge/fast-quality-no-device.md",
+  "title": "Fast and good — quality without device tests, builds without waiting",
+  "group": "Knowledge",
+  "nav": true
+ },
+ {
+  "path": "knowledge/maintenance-cadence.md",
+  "title": "Per-app maintenance cadence",
+  "group": "Knowledge",
+  "nav": true
+ },
+ {
+  "path": "knowledge/monetization.md",
+  "title": "Monetization that respects the user",
+  "group": "Knowledge",
+  "nav": true
+ },
+ {
+  "path": "knowledge/niche-method.md",
+  "title": "Niche validation method",
+  "group": "Knowledge",
+  "nav": true
+ },
+ {
+  "path": "knowledge/open-source-references.md",
+  "title": "Open-source references — the verified catalogue",
+  "group": "Knowledge",
+  "nav": true
+ },
+ {
+  "path": "knowledge/pre-launch-security-audit.md",
+  "title": "Pre-launch security review — Android-first AppFlow apps",
+  "group": "Knowledge",
+  "nav": true
+ },
+ {
+  "path": "knowledge/rejection-causes.md",
+  "title": "Common Play rejection risks and prevention",
+  "group": "Knowledge",
+  "nav": true
+ },
+ {
+  "path": "knowledge/reuse-first.md",
+  "title": "Reuse first — research open source before building anything",
+  "group": "Knowledge",
+  "nav": true
+ },
+ {
+  "path": "knowledge/ui-reference-site.md",
+  "title": "UI reference site — design it on the web, build it in the app",
+  "group": "Knowledge",
+  "nav": true
+ },
+ {
+  "path": "knowledge/web-ui-references.md",
+  "title": "Web UI references — free open source for the UI reference site",
+  "group": "Knowledge",
+  "nav": true
+ },
+ {
+  "path": "plugins/README.md",
+  "title": "AppFlow plugins — extend the playbook for any AI",
+  "group": "Plugins",
+  "nav": true
+ },
+ {
+  "path": "plugins/SPEC.md",
+  "title": "Plugin format specification — v1.0",
+  "group": "Plugins",
+  "nav": true
+ },
+ {
+  "path": "plugins/appflow-phase-runner/SKILL.md",
+  "title": "AppFlow phase runner (stage 2 — one phase per chat)",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/appflow-plan-chat/SKILL.md",
+  "title": "AppFlow plan chat (stage 1 — plan only)",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/appflow-release-gate/SKILL.md",
+  "title": "AppFlow release gate",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/registry.md",
+  "title": "Plugin registry",
+  "group": "Plugins",
+  "nav": true
+ },
+ {
+  "path": "plugins/vendor/anthropics-brand-guidelines/SKILL.md",
+  "title": "Anthropic Brand Styling",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/anthropics-brand-guidelines/SOURCE.md",
+  "title": "Source",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/anthropics-frontend-design/SKILL.md",
+  "title": "Frontend Design",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/anthropics-frontend-design/SOURCE.md",
+  "title": "Source",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/anthropics-pdf/FORMS.md",
+  "title": "FORMS",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/anthropics-pdf/REFERENCE.md",
+  "title": "PDF Processing Advanced Reference",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/anthropics-pdf/SKILL.md",
+  "title": "PDF Processing Guide",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/anthropics-pdf/SOURCE.md",
+  "title": "Source",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/anthropics-skill-creator/SKILL.md",
+  "title": "Skill Creator",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/anthropics-skill-creator/SOURCE.md",
+  "title": "Source",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/anthropics-skill-creator/agents/analyzer.md",
+  "title": "Post-hoc Analyzer Agent",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/anthropics-skill-creator/agents/comparator.md",
+  "title": "Blind Comparator Agent",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/anthropics-skill-creator/agents/grader.md",
+  "title": "Grader Agent",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/anthropics-skill-creator/references/schemas.md",
+  "title": "JSON Schemas",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "templates/admob-checklist.md",
+  "title": "admob-checklist",
+  "group": "Templates",
+  "nav": true
+ },
+ {
+  "path": "templates/docs-system/DECISIONS.md",
+  "title": "DECISIONS",
+  "group": "Templates",
+  "nav": true
+ },
+ {
+  "path": "templates/docs-system/PHASE_RECORD.md",
+  "title": "PHASE_RECORD",
+  "group": "Templates",
+  "nav": true
+ },
+ {
+  "path": "templates/docs-system/RESEARCH.md",
+  "title": "RESEARCH",
+  "group": "Templates",
+  "nav": true
+ },
+ {
+  "path": "templates/docs-system/ROADMAP.md",
+  "title": "ROADMAP",
+  "group": "Templates",
+  "nav": true
+ },
+ {
+  "path": "templates/docs-system/UI_REFERENCE.md",
+  "title": "UI_REFERENCE",
+  "group": "Templates",
+  "nav": true
+ },
+ {
+  "path": "templates/next-chat-prompt.md",
+  "title": "next-chat-prompt",
+  "group": "Templates",
+  "nav": true
+ },
+ {
+  "path": "templates/play-checklist.md",
+  "title": "play-checklist",
+  "group": "Templates",
+  "nav": true
+ },
+ {
+  "path": "templates/privacy-policy.md",
+  "title": "privacy-policy",
+  "group": "Templates",
+  "nav": true
+ },
+ {
+  "path": "templates/proguard-note.md",
+  "title": "proguard-note",
+  "group": "Templates",
+  "nav": true
+ },
+ {
+  "path": "templates/prompt-app.md",
+  "title": "prompt-app",
+  "group": "Templates",
+  "nav": true
+ },
+ {
+  "path": "templates/readme-app.md",
+  "title": "readme-app",
+  "group": "Templates",
+  "nav": true
+ },
+ {
+  "path": "templates/rule-app.md",
+  "title": "rule-app",
+  "group": "Templates",
+  "nav": true
+ },
+ {
+  "path": "templates/testers-plan.md",
+  "title": "testers-plan",
+  "group": "Templates",
+  "nav": true
+ },
+ {
+  "path": "website/README.md",
+  "title": "website/ — the playbook as a website",
+  "group": "Website",
+  "nav": true
+ }
+]

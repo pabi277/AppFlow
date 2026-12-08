@@ -1,0 +1,59 @@
+# Changelog
+
+Notable changes to the AppFlow playbook. Newest first.
+
+This file is also the **bootstrap SHA registry**: the playbook's whole model
+starts from a pinned commit (`START.md`, `common-prompt.md`), so the exact
+full SHAs that apps may pin are recorded here. App bootstraps still record
+their own pin in the app's README provenance line; this table is the
+playbook-side ledger. Tag names (when the owner creates releases) follow
+`bootstrap-YYYY-MM-DD`.
+
+## v1.2 — 2026-12-08
+
+- **Website section** (`website/`): zero-build documentation site — hash
+  router over the repo's own markdown, sidebar + search from `pages.json`,
+  vendored marked (MIT), light/dark, mobile-first; GitHub Pages deploy
+  instructions plus a manual-only `pages.yml` workflow.
+- **Plugin system** (`plugins/`): plain-folder plugins any AI can use —
+  `SPEC.md` (manifest + SKILL.md, aligned with the Agent Skills spec at
+  agentskills.io), `registry.md` (bundled + external catalogue), and a
+  documented **plain-file mode** for agents with no plugin runtime.
+- **AppFlow-native plugins:** `appflow-plan-chat`, `appflow-phase-runner`,
+  `appflow-release-gate` — thin orchestrators over the canonical docs
+  (single source of truth kept in PLAN/PROMPTS/START).
+- **Vendored community plugins** from `anthropics/skills` @
+  `c82f95bc9d46711013adb11f692bcd915f559ce0` (Apache-2.0, unmodified,
+  per-plugin `SOURCE.md`): `anthropics-pdf`,
+  `anthropics-skill-creator`, `anthropics-brand-guidelines`,
+  `anthropics-frontend-design`.
+- **New root sections:** `CHANGELOG.md` (this file + bootstrap SHA
+  registry), `SECURITY.md`, `CONTRIBUTING.md`.
+- `README.md`, `MAINTENANCE.md`, and `LICENSE` updated to cover the new
+  sections, plugin upkeep, and MIT-licensed site/plugin code.
+
+## v1.1 — 2026-11-16
+
+- Planning and pre-launch security playbook update (PR #5): expanded
+  `PLAN.md` docs system, `knowledge/pre-launch-security-audit.md`,
+  UI reference-site workflow, no-device quality gate, clean-room
+  competitor-screenshot rules.
+- Pinned by app bootstraps: `c8856022ca57cdf23ae78b9491481543db89438d`
+  (2026-10-11) is the SHA both existing app repos froze — see registry
+  below.
+
+## v1.0 — 2026-10-10
+
+- Initial playbook: 14 laws (`RULES.md`), plan-first two-stage process
+  (`PLAN.md`, `START.md`), prompt library (`PROMPTS.md`,
+  `common-prompt.md`), knowledge base, templates, maintenance cadence.
+
+## Bootstrap SHA registry
+
+Full 40-character SHAs, safe to pin in a new app's bootstrap.
+
+| Date (UTC) | Full commit SHA | Note |
+|---|---|---|
+| 2026-10-11 | `c8856022ca57cdf23ae78b9491481543db89438d` | Pinned by PaisaCalc (`Test-app`) and Day Ledger (`Personal-ueses-app`) |
+| 2026-11-16 | `1da317a446ffa36d347eba7fb3dd009b0c864bd3` | `main` at the base of the v1.2 work |
+| _pending_ | _(v1.2 landing SHA — recorded by the follow-up commit to this file)_ | v1.2 website + plugin system |

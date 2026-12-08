@@ -1,0 +1,22 @@
+{
+  "id": "appflow-release-gate",
+  "name": "AppFlow Release Gate",
+  "version": "1.0.0",
+  "description": "Walk an AppFlow app through release readiness: play-checklist, applicable pre-launch security review with safe-summary handling, tester-gate facts, target-API re-check — and stop before any Play submission.",
+  "entry": "SKILL.md",
+  "license": "MIT",
+  "author": "AppFlow",
+  "source": {
+    "type": "bundled",
+    "repo": "https://github.com/pabi277/AppFlow",
+    "commit": null,
+    "path": "plugins/appflow-release-gate"
+  },
+  "requires": {
+    "files": [],
+    "commands": ["git"],
+    "network": true
+  },
+  "tags": ["appflow", "release", "security", "play-checklist", "stage-2"],
+  "checked": "2026-12-08"
+}
