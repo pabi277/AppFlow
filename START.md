@@ -7,8 +7,9 @@ copied files are a frozen snapshot, not a submodule.
 
 ## Stage 1 — the plan chat (no repo, no code)
 
-One chat per app — paste [common-prompt.md](common-prompt.md) (the once-per-app
-launcher; `PROMPTS.md` P0 is its inline equivalent). It does all research
+One chat per app — paste [common-prompt-app.md](common-prompt-app.md) (the
+once-per-app launcher, chosen via the [common-prompt.md](common-prompt.md)
+path chooser; `PROMPTS.md` P0 is its inline equivalent). It does all research
 (P1's work included), presents 3–5 evidence-backed options, asks the
 DECIDE-ONCE batch ([PLAN.md](PLAN.md) §3), drafts the complete self-contained
 file set (`rule.md`, `prompt.md`, `docs/`, README — `templates/` skeletons),

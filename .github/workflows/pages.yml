@@ -1,0 +1,39 @@
+# SPDX-License-Identifier: MIT
+# Deploy the docs site to GitHub Pages — MANUAL ONLY (workflow_dispatch).
+# The Pages artifact is the repository ROOT, because website/ fetches the
+# playbook's markdown files (../README.md, ../knowledge/…, ../plugins/…).
+# Enable Settings → Pages → Source: "GitHub Actions" before first run.
+# Never auto-deploy: releasing/publishing is an owner gate (RULES.md).
+name: Deploy docs site (manual)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: appflow-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Upload repository root as the site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

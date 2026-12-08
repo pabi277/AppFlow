@@ -1,0 +1,22 @@
+{
+  "id": "appflow-phase-runner",
+  "name": "AppFlow Phase Runner",
+  "version": "1.0.0",
+  "description": "Run exactly one AppFlow execution phase in a chat: implement only that phase's parts, prove quality in CI without device tests, ship the downloadable app-progress-apk, update the docs set, print the next-chat prompt, and stop at the merge gate.",
+  "entry": "SKILL.md",
+  "license": "MIT",
+  "author": "AppFlow",
+  "source": {
+    "type": "bundled",
+    "repo": "https://github.com/pabi277/AppFlow",
+    "commit": null,
+    "path": "plugins/appflow-phase-runner"
+  },
+  "requires": {
+    "files": [],
+    "commands": ["git"],
+    "network": true
+  },
+  "tags": ["appflow", "phase", "execute", "ci", "apk"],
+  "checked": "2026-12-08"
+}

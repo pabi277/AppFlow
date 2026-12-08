@@ -1,0 +1,22 @@
+{
+  "id": "plugins/vendor/cloudflare-security-audit",
+  "name": "Security Audit (Cloudflare)",
+  "version": "1.0.0",
+  "description": "Defensive, source-first multi-phase security audit workflow for codebases — guidance by default, full audit only on explicit request. Pairs with AppFlow's pre-launch security review.",
+  "entry": "SKILL.md",
+  "license": "MIT",
+  "author": "upstream authors (vendored by AppFlow)",
+  "source": {
+    "type": "vendored",
+    "repo": "https://github.com/cloudflare/security-audit-skill",
+    "commit": "c1c8a8c1471069fb0e188eeaff69b8e8db6564a8",
+    "path": "skills/security-audit"
+  },
+  "requires": {
+    "files": [],
+    "commands": [],
+    "network": false
+  },
+  "tags": ["security","audit","vendor"],
+  "checked": "2026-12-08"
+}

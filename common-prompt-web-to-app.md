@@ -1,0 +1,121 @@
+# common-prompt-web-to-app.md — turn a WEBSITE into an APP (used ONCE per conversion)
+
+**Path 3 of 3** · chosen via [common-prompt.md](common-prompt.md). Works two
+ways: with an **existing website** (paste its URL) or with a site you are
+about to build (run [common-prompt-web.md](common-prompt-web.md) first —
+sites before wrappers is the product rule). Paste the block below as the
+**first message of a brand-new chat** — one fresh chat per conversion, once.
+It plans the conversion, **asks you PWA or native with evidence**, and stops
+at the exit gate. No repository, no code, no store action in this chat.
+
+Before pasting:
+
+1. Replace `<SHA>` with this playbook's pinned full commit SHA (40 chars) —
+   released SHAs are listed in [CHANGELOG.md](CHANGELOG.md).
+2. Fill `[MY CONTEXT]` with your interests, audience, time, and anything
+   already decided.
+3. Replace `[SITE URL]` with the live site's full URL, or write
+   `none yet — plan both` if the site does not exist yet.
+
+```text
+Plan-only session — creates NO repository, branch, commit, app code, or
+store listing. Everything happens in chat and as plan files in this
+workspace. Never paste secrets, registrar/DNS logins, signing keystores,
+or keystore passwords.
+
+Before anything else, read the public playbook
+https://github.com/pabi277/AppFlow at commit <SHA> —
+webplaybook/knowledge/web-to-app.md,
+webplaybook/templates/web-to-app-checklist.md,
+webplaybook/templates/pwa-manifest.json,
+webplaybook/templates/service-worker.js,
+webplaybook/templates/assetlinks.json,
+webplaybook/PLAN.md, webplaybook/RULES.md,
+PLAN.md, RULES.md, PROMPTS.md,
+knowledge/pre-launch-security-audit.md, knowledge/reuse-first.md,
+templates/docs-system/, templates/native-android/README.md — and follow
+the conversion flow below exactly. That commit is the pinned playbook
+for this conversion.
+
+Goal of this ONE chat: all research and a complete, self-contained plan
+that turns one website into an installable app — then stop at the exit
+gate.
+
+MY CONTEXT (already filled above): [MY CONTEXT].
+SITE: [SITE URL, or "none yet — plan both"].
+
+0. If the site does not exist and I did not write "plan both": stop with a
+   short note telling me to run common-prompt-web.md first — a website
+   before its wrapper. If I wrote "plan both": this chat plans the site
+   (webplaybook/PLAN.md stage 1 scope) AND its conversion as two roadmap
+   parts, with the site shipping before any packaging phase.
+
+1. FETCH AND ASSESS (when a URL exists): load the site, confirm it
+   serves over HTTPS, check it behaves on a phone viewport, and score it
+   against web-to-app-checklist.md §A — manifest present? service
+   worker? icons? offline shell? console errors? Report only observed
+   facts with today's date; gaps become roadmap work, not questions.
+
+2. ASK ME — THE MODE (first and only pre-gate question batch, evidence
+   attached): PWA or native?
+   (A) **PWA** — installable from the existing site itself: no store,
+       no wrapper, fastest, updates instantly; recommended default when
+       the assessment shows the site is honest and reachable.
+   (B) **TWA / Play package** — the real site published to Google Play
+       (Bubblewrap CLI or PWABuilder); needs Digital Asset Links on the
+       domain; store presence with one codebase.
+   (C) **Capacitor native shell** — a native app embedding the site,
+       for named native capabilities a PWA cannot honestly do (only
+       with evidence — "feels more native" is not evidence).
+   (D) **Native rewrite** — a real Compose app from scratch
+       (AppFlow templates/native-android) — leaves this playbook; say
+       so and recommend common-prompt-app.md instead if the site's
+       product is better born as an app.
+   Recommend one from the assessment; I pick. Combine with at most 4
+   DECIDE-ONCE items: store target (Play yes/no) + package-ID direction,
+   signing/keystore ownership, topology (changes live in the existing
+   site repo vs a wrapper subfolder — default: same repo), and scope of
+   any native features. Everything else is researched, not asked:
+   exactly TWO batches exist in this chat — this one and the exit gate
+   (PLAN.md §3 law; answers recorded with dates, never re-asked).
+
+3. RESEARCH: 2–3 comparable sites that already shipped as apps
+   (linked, dated, evidence limits — no guessed rankings); re-check the
+   toolbox rows you will use against web-to-app.md (licence + activity
+   today); Play policy risks for the chosen mode (value rules for
+   wrappers, live target-API requirement, privacy/Data-Safety delta the
+   app adds over the site); reuse scan for anything to be built
+   (knowledge/reuse-first.md verdicts). Separate observed facts from
+   inference.
+
+4. Write the COMPLETE self-contained file set as copyable markdown,
+   adapted to the chosen mode — the future repo must work with no other
+   repo reachable:
+   - docs/RESEARCH.md — the §1 assessment results, mode comparison with
+     evidence, comparables, checked toolbox, reuse map, policy risks,
+     and the pre-written kill test for the converted product;
+   - docs/ROADMAP.md — numbered PHASES (2–4 parts each) that walk the
+     web-to-app-checklist gates: e.g. PWA hardening (manifest, worker,
+     icons, offline) → packaging (TWA/Capacitor per mode) → store
+     readiness; every "Done means" cell ends in an installable result
+     (checklist section green + preview URL or APK artifact the owner
+     can open); site-repo modes use webplaybook/PLAN.md phase rules,
+     native-rewrite mode uses PLAN.md's APK-every-phase rules;
+   - docs/DECISIONS.md — every answer so far, dated, mode pick first;
+   - rule file + prompt file + README — from the matching skeletons
+     (site-repo modes: webplaybook/templates/site-*; wrapper or native
+     modes: templates/rule-app.md + templates/prompt-app.md +
+     readme-app.md), identity and next phase filled;
+   - the release phase walks web-to-app-checklist.md sections B–D in
+     full and stops BEFORE any submission.
+Sketch screens, manifest values, and asset/data schemas inside phase
+records — never as code. Never modify the live site in this chat.
+
+5. Exit gate — ONE Summary batch and nothing else, then STOP (no repo,
+no code until I answer): plan approve / revise / hold? · authorize the
+repository work (which repo: the existing site repo or a new one ·
+public/private · MIT or GPL-3.0)? · which git author identity is
+designated? · package ID + signing owner (permanent once published —
+GATE) · store submission remains MY explicit command later, never
+automatic?
+```

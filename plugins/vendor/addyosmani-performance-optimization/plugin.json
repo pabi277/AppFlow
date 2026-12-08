@@ -1,0 +1,22 @@
+{
+  "id": "plugins/vendor/addyosmani-performance-optimization",
+  "name": "Performance Optimization (Addy Osmani)",
+  "version": "1.0.0",
+  "description": "Web performance engineering skill — profiling, Core-Web-Vitals-style budgets, and targeted fixes; supports quality-gate budgets.",
+  "entry": "SKILL.md",
+  "license": "MIT",
+  "author": "upstream authors (vendored by AppFlow)",
+  "source": {
+    "type": "vendored",
+    "repo": "https://github.com/addyosmani/agent-skills",
+    "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+    "path": "skills/performance-optimization"
+  },
+  "requires": {
+    "files": [],
+    "commands": [],
+    "network": false
+  },
+  "tags": ["performance","quality","vendor"],
+  "checked": "2026-12-08"
+}

@@ -29,18 +29,36 @@ app templates or a new app repository.
   decide). Re-check the watch list (e.g. agent-driven reverse-engineering
   tools) before promoting anything from it.
 - Verify every internal link and confirm the required files still exist.
+- Update `website/pages.json` for any added, renamed, or retitled document,
+  and preview the site locally (`python3 -m http.server` from the repo root,
+  open `/website/`) — navigation, search, and cross-links must work.
+- Re-verify `plugins/registry.md`: every bundled plugin's `plugin.json`
+  `checked` date, licence, and (for vendored ones) upstream commit still
+  resolving; refresh a vendored snapshot only as a deliberate re-pin, never
+  an in-place edit; re-check the external recommendations before promoting
+  anything from them.
+- Review `webplaybook/` per its own
+  [webplaybook/MAINTENANCE.md](webplaybook/MAINTENANCE.md): dated claims in
+  its `knowledge/` files (hosting terms, tooling, policy links), internal
+  links including `templates/docs-system/` targets, the START.md snapshot
+  script paths, and the deploy template's action/pin versions.
 - Check `APP_LIST.md` against Play Console/live listings; names, package IDs,
   URLs, statuses, and verification dates must be exact and current.
 - Read `RULES.md` for contradictions and keep each law unchanged unless the
   owner deliberately decides otherwise.
 - Re-read `PLAN.md` §3: GATE items must still be asked; nothing recorded in a
   `DECISIONS.md` may be re-asked; keep the class lists accurate.
-- Record a new full commit SHA for future app bootstraps. Existing app repos
-  stay pinned to their frozen snapshot until explicitly refreshed.
+- Record a new full commit SHA in `CHANGELOG.md`'s bootstrap registry for
+  future app bootstraps. Existing app repos stay pinned to their frozen
+  snapshot until explicitly refreshed.
 
 ## Annual full audit
 
 - Re-run the phone-first bootstrap dry run described in `START.md`.
+- Preview `website/` locally and click through every sidebar page; confirm
+  internal links resolve and `website/pages.json` matches the files on disk.
+  Confirm `.github/workflows/pages.yml` is still `workflow_dispatch`-only —
+  site deployment stays an owner-gated action.
 - Review license boundaries: prose outside `templates/` is CC BY 4.0;
   template files carry the MIT header.
 - Inspect every workflow for permission scope, secret handling, action versions,
