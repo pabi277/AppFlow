@@ -78,6 +78,12 @@ otherwise, these are the vetted substitutes (all active, licence noted):
   (both Apache-2.0) let an MCP-capable agent screenshot pages and read
   console/network errors — a supplement to the hands-on pass, never a
   replacement for it, and never a per-phase gate (cost/flakiness)
+- **Bundled AppFlow plugins** (plain-file ready, verified 2026-12-08):
+  the playbook's `plugins/vendor/` ships `addyosmani-accessibility-engineering`,
+  `addyosmani-performance-optimization`, and
+  `addyosmani-browser-testing-with-devtools` as agent instructions for the
+  a11y, budget, and browser-look rows above — see `plugins/registry.md` in
+  the playbook.
 
 ## 5. What "good enough" means (so nobody moves it)
 

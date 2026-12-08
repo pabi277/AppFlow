@@ -1,0 +1,22 @@
+{
+  "id": "plugins/vendor/addyosmani-accessibility-engineering",
+  "name": "Accessibility Engineering (Addy Osmani)",
+  "version": "1.0.0",
+  "description": "Production accessibility engineering skill — WCAG-oriented checks and fixes for UI work; supports the quality gate's a11y row.",
+  "entry": "SKILL.md",
+  "license": "MIT",
+  "author": "upstream authors (vendored by AppFlow)",
+  "source": {
+    "type": "vendored",
+    "repo": "https://github.com/addyosmani/agent-skills",
+    "commit": "57d90c8b288b6d87787e6451f24af6e095ef4488",
+    "path": "skills/accessibility-engineering"
+  },
+  "requires": {
+    "files": [],
+    "commands": [],
+    "network": false
+  },
+  "tags": ["a11y","quality","vendor"],
+  "checked": "2026-12-08"
+}

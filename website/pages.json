@@ -180,6 +180,60 @@
   "nav": true
  },
  {
+  "path": "plugins/vendor/addyosmani-accessibility-engineering/SKILL.md",
+  "title": "Accessibility Engineering",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/addyosmani-accessibility-engineering/SOURCE.md",
+  "title": "Source",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/addyosmani-accessibility-engineering/references/shared/accessibility-checklist.md",
+  "title": "Accessibility Checklist",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/addyosmani-browser-testing-with-devtools/SKILL.md",
+  "title": "Browser Testing with DevTools",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/addyosmani-browser-testing-with-devtools/SOURCE.md",
+  "title": "Source",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/addyosmani-performance-optimization/SKILL.md",
+  "title": "Performance Optimization",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/addyosmani-performance-optimization/SOURCE.md",
+  "title": "Source",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/addyosmani-performance-optimization/references/optimization-patterns.md",
+  "title": "Optimization Patterns",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/addyosmani-performance-optimization/references/shared/performance-checklist.md",
+  "title": "Performance Checklist",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
   "path": "plugins/vendor/anthropics-brand-guidelines/SKILL.md",
   "title": "Anthropic Brand Styling",
   "group": "Plugins",
@@ -260,6 +314,114 @@
  {
   "path": "plugins/vendor/anthropics-skill-creator/references/schemas.md",
   "title": "JSON Schemas",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/cloudflare-security-audit/AI-AND-LLM.md",
+  "title": "AI, LLM, and Agent Hunting",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/cloudflare-security-audit/ATTACK-CLASSES.md",
+  "title": "Attack Classes",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/cloudflare-security-audit/CLIENT-SIDE.md",
+  "title": "Client-Side and Browser Hunting",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/cloudflare-security-audit/CLOUD-AND-DEPLOYMENT.md",
+  "title": "Cloud and Deployment Hunting",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/cloudflare-security-audit/DATA-ISOLATION-AND-LIFECYCLE.md",
+  "title": "Data Isolation and Lifecycle Hunting",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/cloudflare-security-audit/DESKTOP-MOBILE-AND-LOCAL-IPC.md",
+  "title": "Desktop, Mobile, and Local IPC Hunting",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/cloudflare-security-audit/HUNTING.md",
+  "title": "Vulnerability Hunting",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/cloudflare-security-audit/MEMORY-SAFETY-AND-BINARY.md",
+  "title": "Memory Safety, Binary, and Kernel Hunting",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/cloudflare-security-audit/PROTOCOLS-RPC-AND-MESSAGING.md",
+  "title": "Protocols, RPC, and Messaging Hunting",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/cloudflare-security-audit/RECONNAISSANCE.md",
+  "title": "Reconnaissance",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/cloudflare-security-audit/RESOURCE-EXHAUSTION-AND-AVAILABILITY.md",
+  "title": "Resource Exhaustion and Availability Hunting",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/cloudflare-security-audit/SKILL.md",
+  "title": "Security Audit",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/cloudflare-security-audit/SOURCE.md",
+  "title": "Source",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/cloudflare-security-audit/SUPPLY-CHAIN-AND-RELEASE.md",
+  "title": "Supply Chain and Release Hunting",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/cloudflare-security-audit/VALIDATION-AND-REPORTING.md",
+  "title": "Validation, Structured Output, Verification, and Reporting",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/cloudflare-security-audit/WEB-PROTOCOL-AND-AUTH.md",
+  "title": "HTTP-Protocol and Authentication Hunting",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/ryze-seo-audit/SKILL.md",
+  "title": "SEO Audit",
+  "group": "Plugins",
+  "nav": false
+ },
+ {
+  "path": "plugins/vendor/ryze-seo-audit/SOURCE.md",
+  "title": "Source",
   "group": "Plugins",
   "nav": false
  },

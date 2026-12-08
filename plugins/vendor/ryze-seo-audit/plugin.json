@@ -1,0 +1,22 @@
+{
+  "id": "plugins/vendor/ryze-seo-audit",
+  "name": "SEO Audit (open-seo-mcp)",
+  "version": "1.0.0",
+  "description": "Technical SEO audit skill — crawl/index/meta/schema findings for the web playbook's discoverability phase (7 more SEO skills remain external).",
+  "entry": "SKILL.md",
+  "license": "MIT",
+  "author": "upstream authors (vendored by AppFlow)",
+  "source": {
+    "type": "vendored",
+    "repo": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+    "commit": "8a417253da24e8378b609f71fd68411e42d7da7f",
+    "path": "skills/seo-audit"
+  },
+  "requires": {
+    "files": [],
+    "commands": [],
+    "network": false
+  },
+  "tags": ["seo","discoverability","vendor"],
+  "checked": "2026-12-08"
+}

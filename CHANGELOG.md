@@ -9,6 +9,24 @@ their own pin in the app's README provenance line; this table is the
 playbook-side ledger. Tag names (when the owner creates releases) follow
 `bootstrap-YYYY-MM-DD`.
 
+## v1.4 — 2026-12-08
+
+- **Trending-repo research round** (34+15 candidates verified against the
+  GitHub API, 2026-12-08): five more community plugins vendored —
+  `cloudflare-security-audit` (defensive multi-phase audit, guidance by
+  default), `addyosmani-accessibility-engineering`,
+  `addyosmani-performance-optimization`,
+  `addyosmani-browser-testing-with-devtools`, `ryze-seo-audit` — all MIT,
+  pinned, byte-identical, with `SOURCE.md` provenance.
+- Registry external tables grew to 17 verified rows across skill
+  collections, MCP servers, and directories (mattpocock/skills,
+  emilkowalski/skills, taste-skill with size warning, last30days-skill,
+  ponytail, vercel-labs/skills installer, awesome-openclaw-skills, …),
+  plus corrections carried from the pentest round.
+- Cross-links: `webplaybook/knowledge/quality-gates.md` (bundled a11y/
+  perf/browser skills) and `knowledge/pre-launch-security-audit.md`
+  (bundled Cloudflare audit skill).
+
 ## v1.3 — 2026-12-08
 
 - **Web playbook** (`webplaybook/`): a complete companion playbook for
@@ -77,3 +95,4 @@ Full 40-character SHAs, safe to pin in a new app's bootstrap.
 | 2026-11-16 | `1da317a446ffa36d347eba7fb3dd009b0c864bd3` | `main` at the base of the v1.2 work |
 | 2026-12-08 | `5282cf315fe46f21c16bcbd63a765539eaef5a7e` | v1.2: website + plugin system + bundled community plugins |
 | 2026-12-08 | `c7b8ddf5fec41db8df7b66eb477ac3b7f893d82d` | v1.3: web playbook |
+| 2026-12-08 | _(v1.4 landing SHA — recorded by the follow-up commit to this file)_ | v1.4: trending-repo research + 5 vendored plugins |

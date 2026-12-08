@@ -73,6 +73,11 @@ explicit confirmation of the target and scope:
   do first, constrain it to owned targets, and keep its output inside the
   private `SECURITY-AUDIT.md` rules above. No agent may target
   third-party systems, ever.
+- **Structured guidance:** the playbook bundles the Cloudflare
+  `security-audit` skill as a plain-file plugin
+  (`plugins/vendor/cloudflare-security-audit` in AppFlow; guidance mode
+  by default, full workflow only on explicit request) — use it to
+  structure step 2's code pass; its findings obey every rule above.
 
 Tool licences above are for running the tool, not for shipping it inside
 an app; shipped code still follows the reuse licence rules. This section
