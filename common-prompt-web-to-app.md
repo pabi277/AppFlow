@@ -1,9 +1,18 @@
 # common-prompt-web-to-app.md — turn a WEBSITE into an APP (used ONCE per conversion)
 
-**Path 3 of 3** · chosen via [common-prompt.md](common-prompt.md). Works two
-ways: with an **existing website** (paste its URL) or with a site you are
-about to build (run [common-prompt-web.md](common-prompt-web.md) first —
-sites before wrappers is the product rule). Paste the block below as the
+**Path 3 of 3** · chosen via [common-prompt.md](common-prompt.md). Works
+with **any input**: a deployed site (**URL**), a **connected repository**
+(any repo that holds — or will hold — the site), or nothing yet (**NEW**:
+a one-line idea; sites before wrappers is the product rule). Nothing is
+hard-coded to a specific project name — the agent derives the name and
+scope from your input.
+
+**Default layout (recorded, not asked):** the site lives in a **`web/`
+folder** — deployed and reachable by **URL from phase 1 onward** — while
+the **app layer is built in parallel** in `app/` (PWA mode: the install
+layer lives in `web/` itself). One repo, one source of truth; the app
+always consumes the same `web/` build
+(webplaybook/knowledge/web-to-app.md §2). Paste the block below as the
 **first message of a brand-new chat** — one fresh chat per conversion, once.
 It plans the conversion, **asks you PWA or native with evidence**, and stops
 at the exit gate. No repository, no code, no store action in this chat.
@@ -14,8 +23,10 @@ Before pasting:
    released SHAs are listed in [CHANGELOG.md](CHANGELOG.md).
 2. Fill `[MY CONTEXT]` with your interests, audience, time, and anything
    already decided.
-3. Replace `[SITE URL]` with the live site's full URL, or write
-   `none yet — plan both` if the site does not exist yet.
+3. Fill `SITE:` with **one** of — `URL: https://…` (deployed site) ·
+   `REPO: owner/name` or the connected workspace (site lives in a repo) ·
+   `NEW: one-line idea` (nothing exists yet) · or
+   `none yet — plan both`.
 
 ```text
 Plan-only session — creates NO repository, branch, commit, app code, or
@@ -42,19 +53,27 @@ that turns one website into an installable app — then stop at the exit
 gate.
 
 MY CONTEXT (already filled above): [MY CONTEXT].
-SITE: [SITE URL, or "none yet — plan both"].
+SITE (one of): [URL: … | REPO: owner/name or connected workspace |
+NEW: one-line idea | "none yet — plan both"].
 
-0. If the site does not exist and I did not write "plan both": stop with a
-   short note telling me to run common-prompt-web.md first — a website
-   before its wrapper. If I wrote "plan both": this chat plans the site
+0. Nothing is pre-named: derive the project name and scope from my input —
+   never assume a fixed name. If input is NEW: keep it to one page, tier 0,
+   free hosting, and confirm the direction in batch A. If REPO: inspect the
+   repository first (tree, whether it already serves a site, static vs
+   framework) and treat that repo as the project's home. If the site does
+   not exist and I did not write "plan both": stop with a short note
+   telling me to run common-prompt-web.md first — a website before its
+   wrapper. If I wrote "plan both": this chat plans the site
    (webplaybook/PLAN.md stage 1 scope) AND its conversion as two roadmap
    parts, with the site shipping before any packaging phase.
 
-1. FETCH AND ASSESS (when a URL exists): load the site, confirm it
-   serves over HTTPS, check it behaves on a phone viewport, and score it
-   against web-to-app-checklist.md §A — manifest present? service
-   worker? icons? offline shell? console errors? Report only observed
-   facts with today's date; gaps become roadmap work, not questions.
+1. FETCH AND ASSESS (when a URL or REPO exists): load the site (or read
+   the repo's files when it is not deployed), confirm it serves over
+   HTTPS where applicable, check it behaves on a phone viewport, and
+   score it against web-to-app-checklist.md §A — manifest present?
+   service worker? icons? offline shell? console errors? Report only
+   observed facts with today's date; gaps become roadmap work, not
+   questions.
 
 2. ASK ME — THE MODE (first and only pre-gate question batch, evidence
    attached): PWA or native?
@@ -73,11 +92,14 @@ SITE: [SITE URL, or "none yet — plan both"].
        product is better born as an app.
    Recommend one from the assessment; I pick. Combine with at most 4
    DECIDE-ONCE items: store target (Play yes/no) + package-ID direction,
-   signing/keystore ownership, topology (changes live in the existing
-   site repo vs a wrapper subfolder — default: same repo), and scope of
-   any native features. Everything else is researched, not asked:
-   exactly TWO batches exist in this chat — this one and the exit gate
-   (PLAN.md §3 law; answers recorded with dates, never re-asked).
+   signing/keystore ownership, and scope of any native features.
+   Topology is the recorded DEFAULT, not a question: site in `web/`
+   (deployed, URL-accessible from phase 1) + app built in parallel in
+   `app/` — one repo, one source of truth, the app consuming the same
+   `web/` build (knowledge §2). Everything else is researched, not
+   asked: exactly TWO batches exist in this chat — this one and the
+   exit gate (PLAN.md §3 law; answers recorded with dates, never
+   re-asked).
 
 3. RESEARCH: 2–3 comparable sites that already shipped as apps
    (linked, dated, evidence limits — no guessed rankings); re-check the
@@ -95,12 +117,16 @@ SITE: [SITE URL, or "none yet — plan both"].
      evidence, comparables, checked toolbox, reuse map, policy risks,
      and the pre-written kill test for the converted product;
    - docs/ROADMAP.md — numbered PHASES (2–4 parts each) that walk the
-     web-to-app-checklist gates: e.g. PWA hardening (manifest, worker,
-     icons, offline) → packaging (TWA/Capacitor per mode) → store
-     readiness; every "Done means" cell ends in an installable result
-     (checklist section green + preview URL or APK artifact the owner
-     can open); site-repo modes use webplaybook/PLAN.md phase rules,
-     native-rewrite mode uses PLAN.md's APK-every-phase rules;
+     web-to-app-checklist gates, running TWO PARALLEL TRACKS:
+     **WEB** — the site in `web/`, every phase ends with the
+     preview/production URL (the URL exists from phase 1 and never
+     goes down), and **APP** — the install/packaging layer (`app/`
+     for TWA/Capacitor; inside `web/` for PWA), every phase ending in
+     checklist-green plus an installable result (preview URL or APK
+     artifact the owner can open); interleave the tracks so the app
+     builds while web work continues; site-repo modes use
+     webplaybook/PLAN.md phase rules, native-rewrite mode uses
+     PLAN.md's APK-every-phase rules;
    - docs/DECISIONS.md — every answer so far, dated, mode pick first;
    - rule file + prompt file + README — from the matching skeletons
      (site-repo modes: webplaybook/templates/site-*; wrapper or native
