@@ -65,6 +65,20 @@ paths are plan-only first chats (research + plan files + one exit gate);
   agents without a plugin runtime
 - [registry.md](plugins/registry.md) — 29 verified entries: native plugins
   plus vendored community skills (pinned commits, licences, provenance)
+- **Plugin command** — paste into any agent to enable plugins:
+
+```text
+This workspace contains the AppFlow plugin system at plugins/.
+To use a plugin:
+1. Read plugins/registry.md and pick the plugin that matches the task.
+2. Open that plugin directory's plugin.json (id, version, license, entry).
+3. Read the entry file (SKILL.md) completely before doing anything.
+4. Follow it. The host repository's own rules always win over the plugin —
+   plugins add capability, they never grant permission. Owner gates (PR,
+   merge, push to main, release, money, legal) still require an explicit yes.
+5. Never paste secrets, account IDs, tester contacts, or real ad IDs into a
+   plugin, its scripts, or its output.
+```
 
 ### 🌍 Docs website — [website/](website/README.md)
 - Zero-build reader over this repo's own markdown: sidebar, search,
