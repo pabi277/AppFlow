@@ -1,9 +1,11 @@
 # common-prompt-web-to-app.md — turn a WEBSITE into an APP (used ONCE per conversion)
 
-**Path 3 of 3** · chosen via [common-prompt.md](common-prompt.md). Works two
-ways: with an **existing website** (paste its URL) or with a site you are
-about to build (run [common-prompt-web.md](common-prompt-web.md) first —
-sites before wrappers is the product rule). Paste the block below as the
+**Path 3 of 3** · chosen via [common-prompt.md](common-prompt.md). Works
+with **any input**: a deployed site (**URL**), a **connected repository**
+(any repo that holds — or will hold — the site), or nothing yet (**NEW**:
+a one-line idea; sites before wrappers is the product rule). Nothing is
+hard-coded to a specific project name — the agent derives the name and
+scope from your input. Paste the block below as the
 **first message of a brand-new chat** — one fresh chat per conversion, once.
 It plans the conversion, **asks you PWA or native with evidence**, and stops
 at the exit gate. No repository, no code, no store action in this chat.
@@ -14,8 +16,10 @@ Before pasting:
    released SHAs are listed in [CHANGELOG.md](CHANGELOG.md).
 2. Fill `[MY CONTEXT]` with your interests, audience, time, and anything
    already decided.
-3. Replace `[SITE URL]` with the live site's full URL, or write
-   `none yet — plan both` if the site does not exist yet.
+3. Fill `SITE:` with **one** of — `URL: https://…` (deployed site) ·
+   `REPO: owner/name` or the connected workspace (site lives in a repo) ·
+   `NEW: one-line idea` (nothing exists yet) · or
+   `none yet — plan both`.
 
 ```text
 Plan-only session — creates NO repository, branch, commit, app code, or
@@ -42,19 +46,27 @@ that turns one website into an installable app — then stop at the exit
 gate.
 
 MY CONTEXT (already filled above): [MY CONTEXT].
-SITE: [SITE URL, or "none yet — plan both"].
+SITE (one of): [URL: … | REPO: owner/name or connected workspace |
+NEW: one-line idea | "none yet — plan both"].
 
-0. If the site does not exist and I did not write "plan both": stop with a
-   short note telling me to run common-prompt-web.md first — a website
-   before its wrapper. If I wrote "plan both": this chat plans the site
+0. Nothing is pre-named: derive the project name and scope from my input —
+   never assume a fixed name. If input is NEW: keep it to one page, tier 0,
+   free hosting, and confirm the direction in batch A. If REPO: inspect the
+   repository first (tree, whether it already serves a site, static vs
+   framework) and treat that repo as the project's home. If the site does
+   not exist and I did not write "plan both": stop with a short note
+   telling me to run common-prompt-web.md first — a website before its
+   wrapper. If I wrote "plan both": this chat plans the site
    (webplaybook/PLAN.md stage 1 scope) AND its conversion as two roadmap
    parts, with the site shipping before any packaging phase.
 
-1. FETCH AND ASSESS (when a URL exists): load the site, confirm it
-   serves over HTTPS, check it behaves on a phone viewport, and score it
-   against web-to-app-checklist.md §A — manifest present? service
-   worker? icons? offline shell? console errors? Report only observed
-   facts with today's date; gaps become roadmap work, not questions.
+1. FETCH AND ASSESS (when a URL or REPO exists): load the site (or read
+   the repo's files when it is not deployed), confirm it serves over
+   HTTPS where applicable, check it behaves on a phone viewport, and
+   score it against web-to-app-checklist.md §A — manifest present?
+   service worker? icons? offline shell? console errors? Report only
+   observed facts with today's date; gaps become roadmap work, not
+   questions.
 
 2. ASK ME — THE MODE (first and only pre-gate question batch, evidence
    attached): PWA or native?
