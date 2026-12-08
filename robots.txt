@@ -1,0 +1,5 @@
+# AppFlow docs site — published from the repository root by GitHub Pages
+User-agent: *
+Allow: /
+
+Sitemap: https://pabi277.github.io/AppFlow/sitemap.xml
