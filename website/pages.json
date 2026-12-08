@@ -600,6 +600,12 @@
   "nav": true
  },
  {
+  "path": "webplaybook/knowledge/web-to-app.md",
+  "title": "Web → app — turn the live site into an installable app",
+  "group": "Web playbook",
+  "nav": true
+ },
+ {
   "path": "webplaybook/templates/launch-checklist.md",
   "title": "Launch checklist — the gate before the production domain points here",
   "group": "Web playbook",
@@ -620,6 +626,12 @@
  {
   "path": "webplaybook/templates/site-rule.md",
   "title": "[SITE] — rules",
+  "group": "Web playbook",
+  "nav": true
+ },
+ {
+  "path": "webplaybook/templates/web-to-app-checklist.md",
+  "title": "Web → app checklist — the gate before anything is packaged or submitted",
   "group": "Web playbook",
   "nav": true
  },

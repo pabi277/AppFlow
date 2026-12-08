@@ -131,7 +131,12 @@ and the playbook is provenance only.
 5. Get CI green (checks run on the push — `knowledge/quality-gates.md`).
    Confirm the **preview/first deployment URL loads** — every later phase
    ends with an updated one.
-6. From here, run **one phase per chat** ([PLAN.md](PLAN.md) §5): the
+6. **Later, if the site should become an installable app** (home screen,
+   Play listing, native shell): follow `knowledge/web-to-app.md` — PWA
+   first with `templates/pwa-manifest.json` + `templates/service-worker.js`,
+   then TWA/Capacitor only with evidence; package ID and submission stay
+   owner GATEs.
+7. From here, run **one phase per chat** ([PLAN.md](PLAN.md) §5): the
    first chat starts from the repo's `site-prompt.md`; every later chat
    starts from the **next-chat prompt the previous chat printed in the
    chat itself**. Each chat ends with green checks, the preview URL, the

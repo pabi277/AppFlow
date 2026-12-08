@@ -38,6 +38,10 @@ reachable.
   model: secrets in JS, scripts, forms, CSP, privacy triggers
 - [content-structure.md](knowledge/content-structure.md) — information
   architecture, page types, honest copy, accessibility-first writing
+- [web-to-app.md](knowledge/web-to-app.md) — turn the live site into an
+  installable app: PWA → TWA/Play → Capacitor ladder with the verified
+  GitHub toolbox (PWABuilder, Bubblewrap, Capacitor, Tauri, phone-first
+  on-device builders)
 
 ## Templates (frozen into the site repo at bootstrap)
 
@@ -53,6 +57,10 @@ reachable.
 - [starter-index.html](templates/starter-index.html) — the zero-build hello
   page (responsive, dark mode, correct meta)
 - [robots.txt](templates/robots.txt) · [sitemap.xml](templates/sitemap.xml)
+- Web → app: [pwa-manifest.json](templates/pwa-manifest.json) ·
+  [service-worker.js](templates/service-worker.js) ·
+  [assetlinks.json](templates/assetlinks.json) ·
+  [web-to-app-checklist.md](templates/web-to-app-checklist.md)
 
 Plan-doc skeletons (`RESEARCH`, `ROADMAP`, `DECISIONS`, `PHASE_RECORD`) are
 reused from AppFlow's [`templates/docs-system/`](../templates/docs-system/)

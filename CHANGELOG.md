@@ -9,6 +9,22 @@ their own pin in the app's README provenance line; this table is the
 playbook-side ledger. Tag names (when the owner creates releases) follow
 `bootstrap-YYYY-MM-DD`.
 
+## v1.5 — 2026-12-08
+
+- **Web → app section** (`webplaybook/knowledge/web-to-app.md`): the
+  PWA → TWA/Play → Capacitor → Tauri → native ladder with a verified
+  toolbox (10 GitHub repos read from the API on 2026-12-08: PWABuilder,
+  Bubblewrap, android-browser-helper, Capacitor, Tauri, Cordova,
+  vite-plugin-pwa, Serwist, pwa-play-billing sample, and the phone-first
+  `shiaho777/web-to-app` on-device APK workshop — licence/activity notes
+  and rejected candidates recorded).
+- **Four new templates:** `pwa-manifest.json`, `service-worker.js`
+  (minimal honest offline layer, tested syntax), `assetlinks.json`
+  (Digital Asset Links for TWA), and `web-to-app-checklist.md` (gates
+  A–D: PWA-ready, TWA/Play, Capacitor, final).
+- START.md gained the opt-in packaging step; README lists the new
+  knowledge and templates.
+
 ## v1.4 — 2026-12-08
 
 - **Trending-repo research round** (34+15 candidates verified against the
@@ -96,3 +112,4 @@ Full 40-character SHAs, safe to pin in a new app's bootstrap.
 | 2026-12-08 | `5282cf315fe46f21c16bcbd63a765539eaef5a7e` | v1.2: website + plugin system + bundled community plugins |
 | 2026-12-08 | `c7b8ddf5fec41db8df7b66eb477ac3b7f893d82d` | v1.3: web playbook |
 | 2026-12-08 | `f1328fdd941ad5a202d136c29c6e88a8a1c7628e` | v1.4: trending-repo research + 5 vendored plugins |
+| 2026-12-08 | _(v1.5 landing SHA — recorded by the follow-up commit to this file)_ | v1.5: web → app ladder + PWA/TWA templates |
