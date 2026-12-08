@@ -9,6 +9,23 @@ their own pin in the app's README provenance line; this table is the
 playbook-side ledger. Tag names (when the owner creates releases) follow
 `bootstrap-YYYY-MM-DD`.
 
+## v1.6 — 2026-12-08
+
+- **Native from-scratch starter** (`templates/native-android/`): a
+  complete Kotlin + Jetpack Compose app — Gradle wrapper jar+scripts
+  (from `gradle/gradle`), Gradle 9.7.1 with SHA-256 pin, version
+  catalog, zero-permission manifest, Material 3 theme with dynamic
+  color, adaptive launcher icon with API 24–25 fallback, release minify
+  + desugaring on. Versions pinned from `android/nowinandroid`
+  (Apache-2.0) read from the API on 2026-12-08: AGP 9.3.2, Kotlin
+  2.3.0, Compose BOM 2025.09.01, compileSdk 37, minSdk 24.
+- **`knowledge/native-android.md`** — toolchain table, file anatomy,
+  first-run trap order (JDK/SDK/wrapper/repos/Kotlin-Compose twins/R8),
+  and the honest note that the sandbox cannot compile Android (first CI
+  run is the compile test).
+- Wiring: PLAN.md §2 bootstrap now points app code at the starter;
+  README + web-to-app ladder row updated.
+
 ## v1.5 — 2026-12-08
 
 - **Web → app section** (`webplaybook/knowledge/web-to-app.md`): the
@@ -113,3 +130,4 @@ Full 40-character SHAs, safe to pin in a new app's bootstrap.
 | 2026-12-08 | `c7b8ddf5fec41db8df7b66eb477ac3b7f893d82d` | v1.3: web playbook |
 | 2026-12-08 | `f1328fdd941ad5a202d136c29c6e88a8a1c7628e` | v1.4: trending-repo research + 5 vendored plugins |
 | 2026-12-08 | `d9908335bfae0e7d469f19368b8060194f276a60` | v1.5: web → app ladder + PWA/TWA templates |
+| 2026-12-08 | _(v1.6 landing SHA — recorded by the follow-up commit to this file)_ | v1.6: native Android starter + toolchain knowledge |

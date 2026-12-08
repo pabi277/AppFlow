@@ -16,7 +16,7 @@
 | **1 · TWA / Play package** | Your PWA published to Google Play as a real listing, running in Chrome via Trusted Web Activity | `assetlinks.json` + Bubblewrap (or PWABuilder) + the usual Play gates | Store presence **without** maintaining a second codebase — the site stays the app |
 | **2 · Capacitor wrapper** | A native shell app embedding your site, with a plugin bridge for camera/files/notifications/push | A small Android project + CI build + plugin licences | You need native APIs a PWA cannot honestly get |
 | **3 · Tauri v2** | Same web frontend → desktop **and** mobile binaries, Rust core | Build toolchain; different store paths | Desktop is the actual goal, mobile secondary |
-| **4 · Native rewrite** | A real Android app (Compose) — leaves this playbook | The AppFlow app playbook, ~4 weeks | The web experience itself is the wrong product — see AppFlow `PLAN.md` |
+| **4 · Native rewrite** | A real Android app (Compose) — leaves this playbook | The AppFlow app playbook + its `templates/native-android` starter, ~4 weeks | The web experience itself is the wrong product — see AppFlow `PLAN.md` |
 
 Steps 1–2 keep **one source of truth**: the website. Never fork the
 content into a wrapper copy — update once, ship everywhere.

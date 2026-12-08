@@ -102,6 +102,12 @@
   "nav": true
  },
  {
+  "path": "knowledge/native-android.md",
+  "title": "Native Android from scratch — the toolchain, the anatomy, the traps",
+  "group": "Knowledge",
+  "nav": true
+ },
+ {
   "path": "knowledge/niche-method.md",
   "title": "Niche validation method",
   "group": "Knowledge",
@@ -458,6 +464,12 @@
  {
   "path": "templates/docs-system/UI_REFERENCE.md",
   "title": "UI reference — [APP]",
+  "group": "Templates",
+  "nav": true
+ },
+ {
+  "path": "templates/native-android/README.md",
+  "title": "native-android — the from-scratch Android starter",
   "group": "Templates",
   "nav": true
  },

@@ -16,6 +16,12 @@ runtime, plus community plugins vendored from GitHub in `plugins/vendor/`
 (pinned, licensed, attributed). Released bootstrap SHAs live in
 [CHANGELOG.md](CHANGELOG.md); see [SECURITY.md](SECURITY.md) for reporting and
 [CONTRIBUTING.md](CONTRIBUTING.md) for how changes land.
+App code starts from
+[templates/native-android/](templates/native-android/README.md) — a
+complete Kotlin + Jetpack Compose starter (Gradle wrapper included,
+versions pinned from Google's canonical sample) — with the toolchain and
+first-run traps explained in
+[knowledge/native-android.md](knowledge/native-android.md).
 Building a **website** instead of an app? The companion
 [webplaybook/](webplaybook/README.md) takes a site from nothing to live:
 plan chat → gate → bootstrap → one phase per chat, each ending with a

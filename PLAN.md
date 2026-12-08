@@ -57,7 +57,11 @@
 These files, drafted in the plan chat and committed to the app repo **before
 any app code**, make the repo workable **without any other repo**. Skeletons
 live in `templates/` (`docs-system/`, `rule-app.md`, `prompt-app.md`,
-`readme-app.md`) and are frozen into the repo at bootstrap:
+`readme-app.md`) and are frozen into the repo at bootstrap. App **code**
+starts from `templates/native-android/` — a complete Kotlin + Jetpack
+Compose starter (wrapper, CI-ready build, zero-permission hello screen,
+current pinned versions — anatomy and first-run traps in
+`knowledge/native-android.md`) — instead of an empty directory:
 
 | File | Holds |
 |---|---|
