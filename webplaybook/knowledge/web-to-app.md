@@ -21,7 +21,43 @@
 Steps 1–2 keep **one source of truth**: the website. Never fork the
 content into a wrapper copy — update once, ship everywhere.
 
-## 2. The verified toolbox
+## 2. Repo layout — web in a folder, app in parallel
+
+The default topology for any conversion (decide-once, override only with
+evidence). **One repo, two folders, one source of truth:**
+
+```
+repo/
+├── web/                  ← THE site: lives here, deployed, reachable
+│   └── index.html …      ← by URL from phase 1 onward and forever
+├── app/                  ← the app layer, built IN PARALLEL:
+│   ├── (TWA)  bubblewrap project pointing at the web/ URL
+│   └── (Capacitor) shell with webDir → ../web build output
+├── docs/                 ← plan file set (RESEARCH/ROADMAP/DECISIONS)
+└── site-rule.md · site-prompt.md · README.md
+```
+
+Rules that make the layout work:
+
+- **The URL is live early and stays live.** Web phases (content, UI,
+  quality) always end with a preview/production URL; nothing in the app
+  track may take it down or fork it.
+- **The app consumes `web/` — never a copy.** Packaging points at the
+  same folder/build (TWA wraps the deployed URL; Capacitor's `webDir`
+  reads `../web`). A second copy of content is a fork — rejected.
+- **Parallel phases, one rhythm.** Web phases and app phases interleave
+  in any order the roadmap sets; each phase ends with its artifact
+  (preview URL for web, checklist-green + APK/installable for app).
+  A typical start: `web/` skeleton → URL live → PWA hardening (also the
+  app's step 0) → packaging in `app/` while web phases continue.
+- **Hosting serves `web/` directly** — GitHub Pages: Settings → Pages →
+  source branch → `/web` (or a deploy workflow publishing that folder);
+  any static host: publish directory = `web/`.
+- The mode choice (PWA/TWA/Capacitor) decides what `app/` contains; PWA
+  mode needs no `app/` folder at all — the install layer lives in
+  `web/` itself.
+
+## 3. The verified toolbox
 
 | Tool | Licence | Last push | Role |
 |---|---|---|---|
@@ -41,7 +77,7 @@ one-click converters that lock your package behind their account (your
 package ID and signing keys are yours — `site-rule.md` §5), and any
 wrapper that copies the site into an abandoned template.
 
-## 3. Path 1 — PWA (step 0, do this first)
+## 4. Path 1 — PWA (step 0, do this first)
 
 1. Copy [templates/pwa-manifest.json](../templates/pwa-manifest.json) →
    `manifest.webmanifest` at the site root; fill every `[PLACEHOLDER]`
@@ -60,7 +96,7 @@ wrapper that copies the site into an abandoned template.
 
 No store, no package ID, no signing: the PWA **is** the ease path.
 
-## 4. Path 2 — Play Store via TWA (step 1)
+## 5. Path 2 — Play Store via TWA (step 1)
 
 1. Complete Path 1 first — a TWA is your PWA, verified.
 2. Pick the package ID (GATE — permanent once published) and signing
@@ -81,7 +117,7 @@ No store, no package ID, no signing: the PWA **is** the ease path.
    (law 6), privacy policy, and Data Safety all still apply exactly as
    for any app.
 
-## 5. Path 2 — Capacitor wrapper (step 2, native APIs needed)
+## 6. Path 2 — Capacitor wrapper (step 2, native APIs needed)
 
 1. Decide which native capability a PWA genuinely cannot do (push
    notifications with your requirements? file system? widgets?) — record
@@ -98,7 +134,7 @@ No store, no package ID, no signing: the PWA **is** the ease path.
    still works, back button behaves, no duplicate content), plus every
    Play item a normal app has.
 
-## 6. Policy and honesty notes (all paths)
+## 7. Policy and honesty notes (all paths)
 
 - **One truth, one update path:** the wrapper serves the same origin
   content you already ship; don't run a divergent copy.
@@ -114,7 +150,7 @@ No store, no package ID, no signing: the PWA **is** the ease path.
   wants (`docs/RESEARCH.md`'s pre-written test decides, not the packaging
   excitement).
 
-## 7. Sources
+## 8. Sources
 
 Toolbox rows read from the GitHub API on **2026-12-08** (licence, last
 push, activity); PWABuilder's hosted workflow and Google's TWA/Digital

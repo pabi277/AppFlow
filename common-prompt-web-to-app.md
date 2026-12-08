@@ -5,7 +5,14 @@ with **any input**: a deployed site (**URL**), a **connected repository**
 (any repo that holds — or will hold — the site), or nothing yet (**NEW**:
 a one-line idea; sites before wrappers is the product rule). Nothing is
 hard-coded to a specific project name — the agent derives the name and
-scope from your input. Paste the block below as the
+scope from your input.
+
+**Default layout (recorded, not asked):** the site lives in a **`web/`
+folder** — deployed and reachable by **URL from phase 1 onward** — while
+the **app layer is built in parallel** in `app/` (PWA mode: the install
+layer lives in `web/` itself). One repo, one source of truth; the app
+always consumes the same `web/` build
+(webplaybook/knowledge/web-to-app.md §2). Paste the block below as the
 **first message of a brand-new chat** — one fresh chat per conversion, once.
 It plans the conversion, **asks you PWA or native with evidence**, and stops
 at the exit gate. No repository, no code, no store action in this chat.
@@ -85,11 +92,14 @@ NEW: one-line idea | "none yet — plan both"].
        product is better born as an app.
    Recommend one from the assessment; I pick. Combine with at most 4
    DECIDE-ONCE items: store target (Play yes/no) + package-ID direction,
-   signing/keystore ownership, topology (changes live in the existing
-   site repo vs a wrapper subfolder — default: same repo), and scope of
-   any native features. Everything else is researched, not asked:
-   exactly TWO batches exist in this chat — this one and the exit gate
-   (PLAN.md §3 law; answers recorded with dates, never re-asked).
+   signing/keystore ownership, and scope of any native features.
+   Topology is the recorded DEFAULT, not a question: site in `web/`
+   (deployed, URL-accessible from phase 1) + app built in parallel in
+   `app/` — one repo, one source of truth, the app consuming the same
+   `web/` build (knowledge §2). Everything else is researched, not
+   asked: exactly TWO batches exist in this chat — this one and the
+   exit gate (PLAN.md §3 law; answers recorded with dates, never
+   re-asked).
 
 3. RESEARCH: 2–3 comparable sites that already shipped as apps
    (linked, dated, evidence limits — no guessed rankings); re-check the
@@ -107,12 +117,16 @@ NEW: one-line idea | "none yet — plan both"].
      evidence, comparables, checked toolbox, reuse map, policy risks,
      and the pre-written kill test for the converted product;
    - docs/ROADMAP.md — numbered PHASES (2–4 parts each) that walk the
-     web-to-app-checklist gates: e.g. PWA hardening (manifest, worker,
-     icons, offline) → packaging (TWA/Capacitor per mode) → store
-     readiness; every "Done means" cell ends in an installable result
-     (checklist section green + preview URL or APK artifact the owner
-     can open); site-repo modes use webplaybook/PLAN.md phase rules,
-     native-rewrite mode uses PLAN.md's APK-every-phase rules;
+     web-to-app-checklist gates, running TWO PARALLEL TRACKS:
+     **WEB** — the site in `web/`, every phase ends with the
+     preview/production URL (the URL exists from phase 1 and never
+     goes down), and **APP** — the install/packaging layer (`app/`
+     for TWA/Capacitor; inside `web/` for PWA), every phase ending in
+     checklist-green plus an installable result (preview URL or APK
+     artifact the owner can open); interleave the tracks so the app
+     builds while web work continues; site-repo modes use
+     webplaybook/PLAN.md phase rules, native-rewrite mode uses
+     PLAN.md's APK-every-phase rules;
    - docs/DECISIONS.md — every answer so far, dated, mode pick first;
    - rule file + prompt file + README — from the matching skeletons
      (site-repo modes: webplaybook/templates/site-*; wrapper or native
