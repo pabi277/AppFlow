@@ -4,7 +4,13 @@
 2. Diagnose first; evidence before proposals.
 3. Ship small: idea → published ≤ 4 weeks or kill.
 4. Kill fast: flat retention/downloads after the first weeks → next app.
-5. One repo per app; one monetization model per app; apps must be genuinely different products (no reskins — Play's repetitive-content policy).
+5. One repo per product — an app (and a site) has exactly one repo, and
+   that repo carries every part of the product, including the dedicated
+   website (see knowledge/dedicated-website.md). Every change works on that
+   one connected repo — never a stray repo, a second directory outside it,
+   or a split working copy. No app gets two repos. One monetization model
+   per app; apps must be genuinely different products (no reskins — Play's
+   repetitive-content policy).
 6. Modern `targetSdk` (current Play requirement) from day one; minSdk sane; never inherit CodeC's target-28 exception.
 7. License every app repo (MIT or GPL-3.0) before first publish.
 8. Privacy policy + Data Safety filled truthfully; declare AdMob.

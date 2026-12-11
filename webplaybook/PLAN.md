@@ -30,6 +30,13 @@
   (reference sites + tokens) **before** build phases, recorded in
   `docs/RESEARCH.md` — the web analog of AppFlow's UI-reference gate,
   kept lighter because a static site has fewer screens.
+- The reference step also freezes **`docs/WEBSITE.md`** — the
+  page-by-page spec: every page of the site described (purpose, content,
+  key elements, SEO/AI notes). Every site built from this playbook ships
+  the two-face dedicated website by default — a rich human face (images,
+  heavy CSS, animation, filters) and a simple AI face (`answers.html` +
+  `llms.txt`, all Q&A together, FAQ JSON-LD) — see
+  [knowledge/dedicated-website.md](../knowledge/dedicated-website.md).
 - Phases run in order; a new phase starts only when the previous one is
   recorded done (or explicitly held by the owner).
 
@@ -49,6 +56,7 @@ bootstrap):
 | `docs/RESEARCH.md` | options + evidence with check dates, rejected options + reasons, the 2–3 comparable sites, the reuse map, the design direction/tokens, the pre-written kill test |
 | `docs/ROADMAP.md` | numbered **phases** in execution order; one phase = one chat; status 📋 · 🚧 · ✅ · ❌ (keep the row) |
 | `docs/DECISIONS.md` | the dated decision log — the anti-re-ask register: owner decisions, law waivers, agent decisions, shipped licences |
+| `docs/WEBSITE.md` | the **page-by-page spec** — every page of the site, described (purpose, content, key elements, SEO/AI notes); required at the reference step |
 | `docs/phases/NN-<slug>.md` | one record per phase: parts, evidence (`file:line`), what shipped, checks run, **what the preview URL shows** |
 
 That is the whole set — nothing else is needed from anywhere.

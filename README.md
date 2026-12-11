@@ -42,6 +42,9 @@ paths are plan-only first chats (research + plan files + one exit gate);
 ## What's inside
 
 ### 📱 App track
+- Dedicated website — every app ships one site in two faces: rich human
+  landing page + simple AI-facing `answers.html` (all Q&A, FAQ JSON-LD,
+  llms.txt) — see [knowledge/dedicated-website.md](knowledge/dedicated-website.md)
 - [PLAN.md](PLAN.md) · [RULES.md](RULES.md) · [PROMPTS.md](PROMPTS.md) —
   plan-only first chat, *ask less, gate always*, one phase per chat
 - [templates/native-android/](templates/native-android/README.md) —
@@ -79,6 +82,17 @@ To use a plugin:
 5. Never paste secrets, account IDs, tester contacts, or real ad IDs into a
    plugin, its scripts, or its output.
 ```
+
+### 🔌 Connected apps — [CONNECTIONS.md](CONNECTIONS.md)
+- The owner's connected services (GitHub CLI, Drive, Figma, Gmail, Docs,
+  Sheets, Slides, Notion, Linear, Vercel) as the **output amplifier** of the
+  flow — GitHub markdown stays the single source of truth; the rest are
+  mirrors, private artifact stores, and working surfaces. Runs at ₹0 —
+  free tiers only, no subscription required (a paid plan is a money GATE).
+  Lean by design: living mirrors updated in place, stale working files
+  cleaned from Drive (the flow's own files only — never the owner's backups).
+  Mirror locations ride the phase-end report and the next-chat prompt.
+  Nothing outward (mail, deploy, share) without an explicit owner command.
 
 ### 🌍 Docs website — [website/](website/README.md)
 - Zero-build reader over this repo's own markdown: sidebar, search,

@@ -34,6 +34,12 @@ Just completed (do not redo, do not re-ask):
   [languages · monetization · time budget · license · git author ·
   any waivers, each with its date].
 
+Mirrors (only if the owner approved the amplifier; repo wins on conflict):
+- Sheets register row / metrics row — [URL] · Docs brief — [URL]
+- Drive folder / artifacts — [URL(s)] · Notion page — [URL]
+- Linear issue/milestone — [URL] · Vercel preview (web track) — [URL]
+- If none used, state "no amplifier mirrors in this phase".
+
 This chat — implement phase [N+1] ONLY (all its parts, nothing outside):
 - [N+1].1 [part — observable outcome]
 - [N+1].2 [part — observable outcome]
