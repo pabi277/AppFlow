@@ -49,6 +49,16 @@ physical device never gates a phase; the one release-time device pass
   differences fixed, or listed in docs/UI-REFERENCE.md as deliberate
   native adaptations. Tokens used as frozen — no invented values.]
 
+## Mirrors (owner-approved only — the amplifier is off if you didn't approve it)
+
+- [ ] Sheets register row / metrics row — URL: [...]
+- [ ] Docs brief — URL: [...]
+- [ ] Drive folder / artifacts — URL(s): [...] · deletions logged: [...]
+- [ ] Notion page — URL: [...]
+- [ ] Linear issue/milestone — URL: [...]
+- [ ] Vercel preview URL (web track only) — URL: [...]
+- [ ] All mirrors remain mirrors; the repo wins on any conflict.
+
 ## Next-chat prompt
 
 - [ ] Printed IN CHAT at phase end (from templates/next-chat-prompt.md,

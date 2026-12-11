@@ -68,6 +68,11 @@ reused from AppFlow's [`templates/docs-system/`](../templates/docs-system/)
 
 ## Bootstrap a site from this playbook
 
+Every site built from this playbook ships the **two-face dedicated
+website** by default — rich human pages (images, heavy CSS, animation,
+filters) and a simple AI face (all Q&A together, FAQ JSON-LD, llms.txt):
+see [knowledge/dedicated-website.md](../knowledge/dedicated-website.md).
+
 Paste [common-prompt.md](common-prompt.md) as the first message of a
 brand-new chat (once per site), then follow [START.md](START.md). Pin the
 full playbook commit SHA; the site repo keeps a frozen snapshot of

@@ -49,6 +49,18 @@
   implementation phases; remove working copies after the final UI approval.
   Only clean-room notes/specification remain in GitHub. No UI phase
   builds against an unapproved reference.
+- **The dedicated website (two faces) is a required phase.** Every app this
+  playbook ships also has a dedicated website inside the app repo — a rich
+  human-facing landing page (images, heavy CSS, animation, filters) and a
+  simple AI-facing page (`answers.html` + `llms.txt`) that answers every
+  question anyone asks about the app, all together, structured for answer
+  engines. Built after bootstrap — typically phase 1 — from the
+  page-by-page spec produced at the reference step:
+  **`docs/WEBSITE.md`** (every page described — purpose, content, SEO/AI
+  notes). The same reference step fully describes the app's screens via
+  `docs/UI-REFERENCE.md`. One repo per product — the site lives in
+  `website/` in the same app repo, never a second repo. See
+  [knowledge/dedicated-website.md](knowledge/dedicated-website.md).
 - Phases run in order. A new phase starts only when the previous phase is
   recorded done (or explicitly held by the owner).
 
@@ -72,6 +84,7 @@ current pinned versions — anatomy and first-run traps in
 | `docs/UI-REFERENCE.md` | the **UI design specification**: chosen web reference stack, every screen+state, frozen tokens, web→Compose mapping, owner approval record, deliberate native adaptations, and dated Play comparator/clean-room notes (never competitor screenshots) (`templates/docs-system/UI_REFERENCE.md`; workflow: `knowledge/ui-reference-site.md`) |
 | `docs/ROADMAP.md` | numbered **phases** in execution order; one phase = one chat; status 📋 planned · 🚧 in progress · ✅ done · ❌ cancelled (keep the row) |
 | `docs/DECISIONS.md` | the dated decision log — **the anti-re-ask register**: owner decisions, law waivers, agent decisions |
+| `docs/WEBSITE.md` | the **dedicated website page-by-page spec** — every page of the dedicated website (human face + AI face + any others), its purpose, content, key elements, and SEO/AI notes; required at the reference step |
 | `docs/phases/NN-<slug>.md` | one record per phase: its parts, evidence (`file:line`), what shipped, tests, **what the APK shows**; release-readiness records a safe summary of the pre-launch security review |
 
 That is the whole set — nothing else is needed from anywhere.
@@ -214,3 +227,25 @@ short real-device pass happens once, before production (§3 of that file).
 - The owner pastes `prompt.md` into the next chat and says `start phase N`
   — or reports a bug. The pinned playbook SHA stays in the provenance line
   and `rule.md` header for history, not for reading.
+
+## 7. The output amplifier — connected apps
+
+The three stages above are unchanged. With the owner's services connected
+(GitHub CLI through Vercel — see [CONNECTIONS.md](CONNECTIONS.md)), the
+same phases can **maximize their output**: glanceable mirrors in Sheets and
+Notion, an owner-facing brief in Docs, private artifacts in Drive, a per-phase
+preview URL in Vercel (web track), a launch deck in Slides at release, a
+notification draft in Gmail, and an optional triage board in Linear.
+
+The doctrine is strict and small: the repo stays the single source of truth;
+every mirror is owner-approved; nothing sends mail, shares, deploys
+production, or merges a PR without an explicit owner command — connectors are
+tools, not permission. Facts are read from the service or the repo by the
+change that needs them, never guessed. The printed next-chat prompt carries
+the mirror locations at every phase end (see CONNECTIONS.md) so the next
+chat never has to re-discover them. And everything above runs at
+**₹0 — free tiers only**; a paid plan or custom domain is a money GATE,
+never a convenience. The amplifier is lean by design: living mirrors updated
+in place, stale working files deleted (Drive: the flow's own files only —
+never the owner's backups), storage checked before anything is uploaded
+(see [CONNECTIONS.md](CONNECTIONS.md)).

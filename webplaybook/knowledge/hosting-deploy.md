@@ -30,6 +30,7 @@ locally. Record the base decision in the phase record when first deployed.
 |---|---|---|
 | **Cloudflare Pages** | Git-integrated, free tier | Custom-domain focus; check free-tier limits and regions |
 | **Netlify** | Git-integrated, free tier | Generous free tier; check form/credit limits if forms are used |
+| **Vercel** | Git-integrated, free tier (Hobby — personal projects) | Branch/PR previews per phase are the owner's fastest look at a phase; production deploys stay GATE actions ([CONNECTIONS.md](../../CONNECTIONS.md)). Hobby is personal/non-commercial; commercial use needs the Pro plan — a money GATE |
 | **GitHub Pages** | Git-integrated (this repo's template) | 1 GB soft limit, build-minute limits for Tier 2 — fine for static v1 |
 
 Selection criteria, in order: (1) ₹0 with headroom, (2) HTTPS +

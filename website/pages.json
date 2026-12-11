@@ -12,6 +12,12 @@
   "nav": true
  },
  {
+  "path": "CONNECTIONS.md",
+  "title": "Connected apps — the output amplifier",
+  "group": "Start here",
+  "nav": true
+ },
+ {
   "path": "CONTRIBUTING.md",
   "title": "Contributing",
   "group": "Start here",
@@ -164,6 +170,12 @@
  {
   "path": "knowledge/web-ui-references.md",
   "title": "Web UI references — free open source for the UI reference site",
+  "group": "Knowledge",
+  "nav": true
+ },
+ {
+  "path": "knowledge/dedicated-website.md",
+  "title": "Dedicated website — every app ships one, in two faces",
   "group": "Knowledge",
   "nav": true
  },
@@ -536,6 +548,18 @@
  {
   "path": "templates/testers-plan.md",
   "title": "25-person opt-in tester plan",
+  "group": "Templates",
+  "nav": true
+ },
+ {
+  "path": "templates/docs-system/WEBSITE.md",
+  "title": "Website — [APP_NAME]",
+  "group": "Templates",
+  "nav": true
+ },
+ {
+  "path": "templates/dedicated-site/README.md",
+  "title": "dedicated-site — the two-face dedicated website",
   "group": "Templates",
   "nav": true
  },
