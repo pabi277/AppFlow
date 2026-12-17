@@ -37,9 +37,9 @@ phrase, country/date, linked Play listings, market crowding, and any verified
 review signals. Deep-dive the leading one or two: inspect their top five
 relevant listings and read ten recent one-star reviews per leading option.
 Separate observed facts from inference and state uncertainty. Include my real
-advantage, a distinct offline-first four-week v1, privacy/licensing/policy
-risks, plausible monetization (without revenue promises), and a measurable
-kill test written before results.
+advantage, a distinct offline-first v1 sized to the time budget,
+privacy/licensing/policy risks, plausible monetization (without revenue
+promises), and a measurable kill test written before results.
 After I select the app direction, research its 2–3 closest Play Store apps
 (India storefront, linked listing, search phrase, check date, evidence limits;
 never guess a store rank), recommend a free app from its official listing for
@@ -53,8 +53,8 @@ Never copy competitor code, text, icons, assets, or distinctive composition.
 2. Present a comparison table and recommend the strongest one or two; do not
 choose for me. Batch (A), one Summary, ≤4 questions: my pick of direction
 (combine/refine allowed) plus the decide-once items (languages/locales,
-monetization model, scope cuts, time budget — a budget beyond four weeks is a
-RULES.md law-3 waiver and is recorded as such).
+monetization model, scope cuts, time budget — the time budget is mine to
+set and is recorded the moment I give it; no fixed ceiling).
 3. After my pick, run the reuse scan (knowledge/reuse-first.md §2, catalogue:
 knowledge/open-source-references.md) for the whole app and write the plan
 deliverables as copyable markdown blocks:
@@ -70,8 +70,10 @@ build the site in this plan chat — Phase 0 builds it, I approve it in
 chat, tokens freeze before any app UI code,
 knowledge/ui-reference-site.md), docs/ROADMAP.md
 (numbered **phases**, not slivers — one
-phase = one chat = one downloadable APK; 2–4 parts per phase; v1 is ~5–8
-phases; if a row is smaller than half a day of work, merge it into a
+phase = one chat = one downloadable APK; 2–4 parts per phase; the phase
+count follows my time budget — short budget → fewer, bigger phases;
+default 9–12; very big projects more; if a row is smaller than half a
+day of work, merge it into a
 neighbour; include applicable pre-launch checks from
 knowledge/pre-launch-security-audit.md before production), docs/DECISIONS.md
 (every answer so far, dated; law waivers in their own section), the repo's own self-contained rule.md from
@@ -122,7 +124,7 @@ country/date, linked Play listings, market crowding, and any verified review
 signals. Deep-dive the leading one or two: inspect their top five relevant
 listings and read ten recent one-star reviews per leading option. Separate
 observed facts from inference and state uncertainty. Include the owner's real
-advantage, a distinct offline-first four-week v1, privacy/licensing/policy risks,
+advantage, a distinct offline-first v1 sized to the time budget, privacy/licensing/policy risks,
 plausible monetization (without revenue promises), and a measurable kill test.
 
 Rank the options in a comparison table and recommend the strongest one or two
@@ -203,7 +205,7 @@ screens and their purpose, the asset/data schema, accessibility states, and
 unit tests. Put rewarded-ad eligibility behind a host-testable Policy
 interface with no SDK dependency in core logic. Include loading, empty, and
 error states; the app's core value must work offline. Keep the scope publishable
-within four weeks. Do not add features outside the approved plan.
+within the recorded time budget. Do not add features outside the approved plan.
 ```
 
 ## P4 — ads wiring
@@ -340,7 +342,8 @@ current git/PR/CI state and do not duplicate an existing run.
 Do not merge, release, publish, deploy, or dispatch an expensive/destructive
 workflow without explicit authorization for that action. A code request,
 branch push, or green CI is not authorization; stop at the approval gate.
-Compare the first four weeks of [APP] against the pre-written kill criteria
+Compare [APP] against the pre-written kill criteria over the window that
+kill test defines (first [N] weeks per the recorded time budget)
 and the anonymized numbers below. Separate observed facts from interpretation;
 include install, activation, retention, useful-action, crash, review, and
 revenue counts with date ranges and denominators. Account for tiny samples and

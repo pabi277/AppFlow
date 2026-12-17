@@ -72,8 +72,11 @@ That is the whole set — nothing else is needed from anywhere.
 - A phase is **one whole capability** (e.g. "home + about pages",
   "component library + responsive nav", "SEO + share cards"), split into
   2–4 parts listed in its phase record.
-- A v1 roadmap is roughly **4–6 phases** including bootstrap. Past ~8
-  rows, phases are too small — merge them.
+- **The phase count is not fixed — it follows the owner's time budget and
+  the project's size:** short time budget → **fewer, bigger** phases
+  (merge until the count fits the budget); default → **9–12 phases** for
+  a v1 including bootstrap; very big projects → **more than 12** — the
+  roadmap grows with the scope, never with a cap.
 - Anything smaller than about half a day joins a neighboring phase.
 - Post-launch bugs get their own small fix chats — no phase needed.
 

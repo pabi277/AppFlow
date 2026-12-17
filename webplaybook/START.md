@@ -92,8 +92,10 @@ unchanged; update it only through a deliberate, documented refresh commit.
 
 Create `docs/` from AppFlow's `templates/docs-system/` skeletons (copied
 in stage 2.5 below) and fill it with the plan chat's deliverables:
-`RESEARCH.md`, `ROADMAP.md` (**phases** — 2–4 parts each, v1 ≈ 4–6
-phases, phase 0 = bootstrap; every "Done means" ends in a preview URL),
+`RESEARCH.md`, `ROADMAP.md` (**phases** — 2–4 parts each; count follows
+the owner's time budget — short budget → fewer/bigger, default 9–12,
+very big projects more —
+phase 0 = bootstrap; every "Done means" ends in a preview URL),
 `DECISIONS.md` (every gate and decide-once answer already given, with
 dates). Create the repo root `site-rule.md` from
 `templates/site-rule.md`, and `site-prompt.md` from

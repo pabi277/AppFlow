@@ -2,7 +2,9 @@
 
 1. Discuss → decide → code; no edit before permission.
 2. Diagnose first; evidence before proposals.
-3. Ship small: idea → published ≤ 4 weeks or kill.
+3. Ship small: publish inside the owner's recorded time budget — set at
+   plan time (a few weeks is the default suggestion, not a fixed ceiling);
+   law 4 still kills flat results.
 4. Kill fast: flat retention/downloads after the first weeks → next app.
 5. One repo per product — an app (and a site) has exactly one repo, and
    that repo carries every part of the product, including the dedicated
@@ -36,8 +38,9 @@ multiple ad-driven or paid mechanics.
 
 - The owner does not have to arrive with an app idea. For every new app, the
   agent researches and presents 3–5 differentiated options with linked, dated
-  evidence on user need, competitors/reviews, owner advantage, four-week
-  offline-first scope, monetization, privacy, and policy risks.
+  evidence on user need, competitors/reviews, owner advantage, offline-first
+  scope sized to the recorded time budget, monetization, privacy, and
+  policy risks.
 - Compare and recommend; do not decide for the owner. The owner may choose,
   combine, or refine an option. Do not bootstrap the connected repository
   or write app code until the owner explicitly selects a researched

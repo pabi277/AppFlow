@@ -15,7 +15,8 @@ and `knowledge/` before any app code exists.
 
 - Phone-first: do not assume a desktop IDE or local Android build.
 - GitHub Actions is the build machine; CI must test and sign release outputs.
-- Keep the first version small enough to publish or kill within four weeks.
+- Keep the first version small enough to publish or kill within the
+  owner's recorded time budget (set at plan time — no fixed ceiling).
 - Prefer static bundled data and offline-first behavior; add a backend only
   when observed user need proves it necessary.
 - Use current Play requirements, not a stale SDK value inherited from CodeC.

@@ -11,8 +11,8 @@
 
 - App: [working name] · package: [id] · license: MIT/GPL-3.0
 - Git author: [designated address for THIS repo] · session branch only
-- Time budget: [4 weeks — or the owner-approved waiver recorded in
-  `docs/DECISIONS.md`, with date]
+- Time budget: [N weeks — owner-set at plan time, recorded with date in
+  `docs/DECISIONS.md`]
 
 ## 2. Branching and the merge gate (law)
 

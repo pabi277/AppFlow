@@ -34,7 +34,8 @@ Canonical sources (read them; this skill only orchestrates):
    target user + painful job, exact search phrase, country/date, linked
    listings, crowding, verified review signals. Deep-dive the leader(s):
    top five listings, ten recent one-star reviews each. Separate fact from
-   inference; state uncertainty. Include advantage, offline-first 4-week v1,
+   inference; state uncertainty. Include advantage, offline-first v1 sized
+   to the time budget,
    privacy/licensing/policy risks, plausible monetization (no revenue
    promises), and a kill test written before results.
 3. **Present the comparison table**, recommend the strongest one or two,
@@ -52,7 +53,9 @@ Canonical sources (read them; this skill only orchestrates):
    roadmap on reuse.
 6. **Write the complete plan file set** as copyable markdown blocks
    (PLAN.md §2): `docs/RESEARCH.md`, `docs/UI-REFERENCE.md` (skeleton — the
-   site is NOT built in this chat), `docs/ROADMAP.md` (5–8 phases, 2–4 parts
+   site is NOT built in this chat), `docs/ROADMAP.md` (phase count follows
+   the owner's time budget — short budget → fewer/bigger, default 9–12,
+   very big projects more; 2–4 parts
    each, phase 0 includes row 0-D UI reference + tokens freeze, every "Done
    means" ends in a downloadable APK), `docs/DECISIONS.md`, `rule.md`,
    `prompt.md`, `README.md` — all from `templates/`. Sketch screens and

@@ -56,7 +56,8 @@ verdict; rejected candidates stay listed.
 reuse map + design direction/seed tokens — applying any owner design
 inputs, captured good-CSS sites and owner-generated mockup images, per
 knowledge/owner-design-inputs.md — + pre-written kill test),
-docs/ROADMAP.md (phases 2-4 parts each, v1 ≈ 4-6, every "Done means"
+docs/ROADMAP.md (phases 2-4 parts each; count follows my time budget —
+short budget → fewer/bigger, default 9-12, very big projects more; every "Done means"
 ends in green checks + preview URL, launch phase walks
 templates/launch-checklist.md), docs/DECISIONS.md (dated; waivers
 separate), site-rule.md, site-prompt.md, README.md — all filled from

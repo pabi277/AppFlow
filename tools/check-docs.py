@@ -88,6 +88,10 @@ STALE = [
     "designated for the new repo",
     "otherwise-empty",
     "gets its own repo",
+    "four-week",
+    "four weeks",
+    "5–8 phases",
+    "v1 ≈ 4–6",
 ]
 for md in sorted(ROOT.rglob("*.md")):
     rel = md.relative_to(ROOT)

@@ -78,8 +78,8 @@ agent-decisions, logged as reversible on objection. Exactly TWO question
 batches exist in this whole chat:
    (A) with the comparison table: my direction pick (combine/refine allowed)
        plus at most 4 DECIDE-ONCE items (languages/locales, monetization
-       model, scope cuts, time budget — a budget beyond four weeks is a
-       RULES.md law-3 waiver and is recorded as such);
+       model, scope cuts, time budget — the time budget is mine to set and
+       is recorded the moment I give it; no fixed ceiling);
    (B) the exit gate in step 5.
 If an answer would not change the plan or the code, it is not a question.
 
@@ -105,7 +105,9 @@ reachable:
      state listed, token placeholders, empty mapping table. Do NOT build
      the site in this plan chat — Phase 0 builds it, I approve it in chat,
      and tokens freeze before any app UI code (knowledge/ui-reference-site.md);
-   - docs/ROADMAP.md — numbered PHASES (2–4 parts each; v1 ≈ 5–8 phases;
+   - docs/ROADMAP.md — numbered PHASES (2–4 parts each; the phase count
+     follows my time budget — short budget → fewer, bigger phases;
+     default 9–12; very big projects more;
      phase 0 = bootstrap from templates/native-android/ (the Kotlin +
      Compose starter) incl. row 0-D the UI reference site + tokens
      freeze; every "Done means" cell including the downloadable APK

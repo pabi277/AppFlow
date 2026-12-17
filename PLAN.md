@@ -4,7 +4,8 @@
 > — like CodeC's `docs/` system, scaled to a small app. Nothing is created in
 > it. Execution starts only after the plan gate, and it runs **one phase per
 > chat** — a phase is a decent chunk of work (2–4 parts), not a sliver, so v1
-> finishes in a handful of chats. **Every phase ends with a downloadable APK**
+> finishes in a bounded run of chats sized by the time budget.
+> **Every phase ends with a downloadable APK**
 > so progress is visible. Question rule everywhere: **ask less, gate always**
 > (§3). AppFlow is frozen reference; the app lives by its own `prompt.md` (§6).
 
@@ -100,8 +101,13 @@ That is the whole set — nothing else is needed from anywhere.
 - A phase is **one whole capability** of the app (e.g. "editor with file CRUD",
   "terminal UX", "ads + ad-free purchase"), split into **2–4 parts** listed in
   its phase record. Each part is verifiable; the phase lands as one increment.
-- A v1 roadmap is roughly **5–8 phases** including bootstrap. If a roadmap
-  grows past ~10 phases, the phases are too small — merge them.
+- **The phase count is not fixed — it follows the owner's time budget and
+  the project's size:**
+  - short time budget → **fewer, bigger** phases (merge until the count
+    fits the budget);
+  - default → **9–12 phases** for a v1, including bootstrap;
+  - very big projects (large apps, ambitious scope) → **more than 12**;
+    the roadmap grows with the scope, never with a cap.
 - Anything smaller than about half a day of work joins a neighboring phase.
   Split a phase only when it genuinely cannot land in one chat, and record why.
 - Bugs reported later are their own small fix chats — they don't need phases.
@@ -135,7 +141,7 @@ Permanent, external, money, or owner-reserved (this list also restates
   Play · tag · dispatch an expensive/destructive workflow
 - money in any form (ad accounts, paid SDKs or services, any spending)
 - legal, tax, store-account actions, and anything with tester personal data
-- waiving or rewriting a RULES.md law (e.g. the four-week budget — law 3)
+- waiving or rewriting a RULES.md law (any law — the ask names it)
 - changing any answer already recorded in `DECISIONS.md`
 
 **How to ask:** one Summary batch at the gate moment, ≤ 4 questions, each

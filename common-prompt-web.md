@@ -93,7 +93,9 @@ repo reachable:
      any owner design inputs — captured good-CSS sites and
      owner-generated mockup images — per knowledge/owner-design-inputs.md),
      and the pre-written kill test;
-   - docs/ROADMAP.md — numbered PHASES (2–4 parts each; v1 ≈ 4–6 phases;
+   - docs/ROADMAP.md — numbered PHASES (2–4 parts each; count follows my
+     time budget — short budget → fewer, bigger; default 9–12; very big
+     projects more;
      phase 0 = bootstrap incl. first deploy; every "Done means" cell ends
      in green checks + a preview URL the owner can open; include the
      launch phase walking templates/launch-checklist.md);

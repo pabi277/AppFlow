@@ -108,7 +108,8 @@ update it only through a deliberate, documented refresh commit.
 
 Create `docs/` from `templates/docs-system/` skeletons and fill it with the
 plan chat's deliverables: `RESEARCH.md`, `ROADMAP.md` (**phases** — 2–4 parts
-each, v1 ~5–8 phases, phase 0 = bootstrap), `DECISIONS.md` (every gate and
+each; phase count follows the owner's time budget — short budget →
+fewer/bigger, default 9–12, very big projects more — phase 0 = bootstrap), `DECISIONS.md` (every gate and
 decide-once answer already given, with dates). Create the repo root
 `rule.md` from `templates/rule-app.md` — the app's own self-contained rule
 book (laws, merge gate, question policy, invariants) — and `prompt.md` from
