@@ -113,7 +113,8 @@ docs/phases/NN-<slug>.md from templates/docs-system/PHASE_RECORD.md
 log decisions, and update
 site-prompt.md in the same commit. Commit and push the session branch,
 get CI green and the Visual Pass (knowledge/quality-gates.md — links,
-validity, budgets; plus §6: score this phase's UI against the approved
+validity, budgets; plus knowledge/visual-pass.md: score this phase's UI
+against the approved
 design, five dimensions ≥7 each and ≥40/50, scores in the phase record;
 fail → fix, re-score; no human device test gates a phase), and confirm the
 preview deployment for

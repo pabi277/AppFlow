@@ -105,27 +105,14 @@ CI proves correctness; it cannot see what a human feels (§3). But
 every check above. The Visual Pass closes it **without** pretending CI
 can judge beauty — it is deliberately agent-run, not a CI row.
 
-- **When:** every phase that ships UI, before its "Done means" may be
-  claimed — alongside green CI, never replacing it.
-- **Yardstick:** the phase's approved design target — the frozen tokens,
-  the reference site, and any owner mockups
-  (`knowledge/owner-design-inputs.md`). Scoring is against **this
-  project's approved design**, not generic taste.
-- **Score five dimensions 1–10:** spacing & alignment · colour/token
-  adherence (zero off-palette values) · typography hierarchy · component
-  consistency (one visual language; no unstyled/default-looking
-  elements) · state completeness & finish (loading/empty/error/
-  dark/large-font styled, not bare).
-- **Pass:** every dimension ≥ 7 **and** total ≥ 40/50. Fail → the phase
-  is not done: fix, re-score. Scores plus the top findings go in
-  `docs/phases/NN-<slug>.md` — auditable numbers, not vibes.
-- **Engine:** the bundled `pbakaus/impeccable` critique skill
-  (playbook `plugins/registry.md`) when the plugin set is loaded; the
-  rubric above is the standard either way. Where a browser or screenshot
-  tool exists, score the **rendered** page; otherwise score the built
-  output and code against the design spec — never the author's
-  intentions.
-- **Owner override:** taste disputes are the owner's call; an override is
-  recorded in `docs/DECISIONS.md`, never silent.
-- Established 2026-12-17 as an agent decision (reversible on owner
-  objection).
+The canonical rubric lives in AppFlow's root `knowledge/visual-pass.md`
+(frozen into site repos at `knowledge/visual-pass.md` by the START.md
+snapshot): five dimensions scored 1–10 against the phase's approved
+design (frozen tokens, reference site, owner mockups) — **pass = every
+dimension ≥ 7 and total ≥ 40/50**; fail → the phase is not done, fix and
+re-score; scores plus top findings go in `docs/phases/NN-<slug>.md`.
+Run it before every UI phase's "Done means" may be claimed, alongside
+green CI; the bundled `pbakaus/impeccable` critique skill is the engine
+when plugins are loaded; owner taste overrides are recorded in
+`docs/DECISIONS.md`. Established 2026-12-17 (reversible on owner
+objection).

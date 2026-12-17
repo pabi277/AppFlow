@@ -195,7 +195,7 @@ Each phase chat ends with **all** of:
    is the acceptance test, and no feature outside this phase may be added;
 2. CI green, the **Visual Pass** scored for this phase's UI (five
    dimensions ≥7 each, ≥40/50 against the frozen reference —
-   `knowledge/fast-quality-no-device.md` §1; fail → fix, re-score; scores
+   `knowledge/visual-pass.md`; fail → fix, re-score; scores
    in the phase record), and the run's **`app-progress-apk` artifact
    downloadable** — the
    owner can sideload it and see this phase's increment (it is progress, not a

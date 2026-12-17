@@ -8,7 +8,7 @@ commit-identity gates in `RULES.md` apply to maintenance too: a review, branch
 push, or green CI does not authorize a PR, merge, release, publication, or
 deployment. For AppFlow commits, use an author address listed in `RULES.md`
 and an owner-approved committer identity. Never reuse AppFlow's addresses in
-app templates or a new app repository.
+app templates or an app repository.
 
 ## Quarterly playbook review
 

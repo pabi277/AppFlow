@@ -62,6 +62,7 @@ fi
 cp -R "$TMP_DIR/playbook/webplaybook/knowledge" ./knowledge
 cp -R "$TMP_DIR/playbook/webplaybook/templates" ./templates
 cp "$TMP_DIR/playbook/knowledge/owner-design-inputs.md" ./knowledge/owner-design-inputs.md
+cp "$TMP_DIR/playbook/knowledge/visual-pass.md" ./knowledge/visual-pass.md
 
 if [ ! -f README.md ]; then
   printf '# YOUR_SITE_NAME\n\n' > README.md
