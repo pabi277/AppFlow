@@ -15,7 +15,8 @@ and `knowledge/` before any app code exists.
 
 - Phone-first: do not assume a desktop IDE or local Android build.
 - GitHub Actions is the build machine; CI must test and sign release outputs.
-- Keep the first version small enough to publish or kill within four weeks.
+- Keep the first version small enough to publish or kill within the
+  owner's recorded time budget (set at plan time — no fixed ceiling).
 - Prefer static bundled data and offline-first behavior; add a backend only
   when observed user need proves it necessary.
 - Use current Play requirements, not a stale SDK value inherited from CodeC.
@@ -30,7 +31,8 @@ and `knowledge/` before any app code exists.
   addresses into app templates or new app repositories; keep committer identity
   owner-approved.
 - For each app, the agent researches 3–5 evidence-backed options; the owner
-  selects or refines one before any app repo or code is created.
+  selects or refines one before the connected repo is bootstrapped or any
+  app code is written.
 - Reuse first: the agent researches open source before building anything
   (knowledge/reuse-first.md) — verified libraries, official samples, and
   studied patterns before hand-written code; every reuse verdict and shipped

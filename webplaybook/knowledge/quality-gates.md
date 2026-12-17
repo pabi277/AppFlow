@@ -5,7 +5,8 @@
 > the owner's eyes — a *look*, not a test the phase waits for. The final
 > hands-on pass happens once, at the launch gate. Defaults below run in
 > `templates/deploy-pages.yml`; each is replaceable but the **coverage**
-> is not. Checked 2026-12-08.
+> is not. Checked 2026-12-08. One gate is agent-run rather than CI —
+> the Visual Pass (§6) — because CI cannot judge how something looks.
 
 ## 1. The gate table (every push)
 
@@ -90,6 +91,28 @@ otherwise, these are the vetted substitutes (all active, licence noted):
 - 0 broken internal links · 0 serious/critical axe violations ·
   Lighthouse ≥ 90 performance on key pages · budgets green ·
   HTTPS-only · mobile-usable at 360 px.
-- "Delight" is not a gate; correctness, speed, access, and honesty are.
+- **Visual Pass green (§6) on every UI phase** — the phase's UI scored
+  ≥7 on each dimension and ≥40/50 overall against the approved design.
+- "Delight" beyond the approved design is not a gate; correctness, speed,
+  access, honesty, and **craft against the approved design** are.
 - Anything not provable in this file is either a launch-gate look or a
   recorded non-goal — never a silent gap.
+
+## 6. Visual-quality gate — the Visual Pass (agent-run, every UI phase)
+
+CI proves correctness; it cannot see what a human feels (§3). But
+"delight is not a gate" left a real hole: a consistently ugly site passed
+every check above. The Visual Pass closes it **without** pretending CI
+can judge beauty — it is deliberately agent-run, not a CI row.
+
+The canonical rubric lives in AppFlow's root `knowledge/visual-pass.md`
+(frozen into site repos at `knowledge/visual-pass.md` by the START.md
+snapshot): five dimensions scored 1–10 against the phase's approved
+design (frozen tokens, reference site, owner mockups) — **pass = every
+dimension ≥ 7 and total ≥ 40/50**; fail → the phase is not done, fix and
+re-score; scores plus top findings go in `docs/phases/NN-<slug>.md`.
+Run it before every UI phase's "Done means" may be claimed, alongside
+green CI; the bundled `pbakaus/impeccable` critique skill is the engine
+when plugins are loaded; owner taste overrides are recorded in
+`docs/DECISIONS.md`. Established 2026-12-17 (reversible on owner
+objection).

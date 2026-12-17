@@ -91,7 +91,9 @@ real ad IDs.
   not marketing.
 - Body: imperative instructions for the agent — inputs to gather, ordered
   steps, hard stops (gates), and the expected output. Reference canonical
-  playbook docs by relative link (e.g. `[PLAN.md](../../PLAN.md)`) instead of
+  playbook docs by relative link (e.g. the two-step form
+  `` `[PLAN.md](../../PLAN.md)` `` — a code span, so the example itself
+  is not a live link) instead of
   restating them, so the playbook stays the single source of truth.
 - A plugin must state its **stop conditions** (when to hand back to the
   owner) and must respect the host repo's question policy and approval

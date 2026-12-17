@@ -13,8 +13,8 @@
 - Site: [name] · domain strategy: [free subdomain / purchase planned —
   date if bought] · license: MIT/GPL-3.0
 - Git author: [designated address for THIS repo] · session branch only
-- Time budget: [2 weeks — or the owner-approved waiver recorded in
-  `docs/DECISIONS.md`, with date]
+- Time budget: [N weeks — owner-set at plan time, recorded with date in
+  `docs/DECISIONS.md`]
 - Stack tier: [1 zero-build / 2 SSG / 3 framework / 4 backend — the
   recorded decide-once; raising it is a GATE]
 
@@ -34,7 +34,8 @@
 
 ## 3. Questions — ask less, gate always
 
-**GATE — always ask; never act without an explicit yes:** repo creation ·
+**GATE — always ask; never act without an explicit yes:** confirming the
+connected repo as the product repo ·
 site name + domain · git author identity · license if unfixed · PR ·
 merge · `main` push · production deploy · domain purchase · DNS or
 registrar changes · analytics/tracker install · money in any form ·

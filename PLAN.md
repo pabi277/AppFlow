@@ -4,7 +4,8 @@
 > — like CodeC's `docs/` system, scaled to a small app. Nothing is created in
 > it. Execution starts only after the plan gate, and it runs **one phase per
 > chat** — a phase is a decent chunk of work (2–4 parts), not a sliver, so v1
-> finishes in a handful of chats. **Every phase ends with a downloadable APK**
+> finishes in a bounded run of chats sized by the time budget.
+> **Every phase ends with a downloadable APK**
 > so progress is visible. Question rule everywhere: **ask less, gate always**
 > (§3). AppFlow is frozen reference; the app lives by its own `prompt.md` (§6).
 
@@ -13,8 +14,14 @@
 | Stage | Chats | Creates | Ends with |
 |---|---|---|---|
 | **1 · PLAN** | exactly one (P0) | research + the plan docs as chat deliverables | one exit Summary gate (§4), then stop |
-| **2 · EXECUTE** | one per phase | the app repo (phase 0), then one working increment per chat | CI green + **downloadable APK artifact** + docs updated + report; merge gate in [RULES](RULES.md) |
+| **2 · EXECUTE** | one per phase | bootstrap of the connected repo (phase 0), then one working increment per chat | CI green + **downloadable APK artifact** + docs updated + report; merge gate in [RULES](RULES.md) |
 
+- **One connected repo, never a new one mid-flow.** The owner connects the
+  repository the project lives in before work starts (an empty/new repo the
+  owner created, or the repo already holding the product). The plan chat
+  creates nothing; stage 2 bootstraps and every phase runs **in that same
+  connected repository**. No step anywhere authorizes creating a repository —
+  if no repo is connected, the agent stops and asks the owner to connect one.
 - No repository, no app code, no Play Console/account action in the plan chat.
   The owner may install a free public comparator from its official Google Play
   listing; no payment, account change, or third-party APK/sideload is part of
@@ -94,8 +101,13 @@ That is the whole set — nothing else is needed from anywhere.
 - A phase is **one whole capability** of the app (e.g. "editor with file CRUD",
   "terminal UX", "ads + ad-free purchase"), split into **2–4 parts** listed in
   its phase record. Each part is verifiable; the phase lands as one increment.
-- A v1 roadmap is roughly **5–8 phases** including bootstrap. If a roadmap
-  grows past ~10 phases, the phases are too small — merge them.
+- **The phase count is not fixed — it follows the owner's time budget and
+  the project's size:**
+  - short time budget → **fewer, bigger** phases (merge until the count
+    fits the budget);
+  - default → **9–12 phases** for a v1, including bootstrap;
+  - very big projects (large apps, ambitious scope) → **more than 12**;
+    the roadmap grows with the scope, never with a cap.
 - Anything smaller than about half a day of work joins a neighboring phase.
   Split a phase only when it genuinely cannot land in one chat, and record why.
 - Bugs reported later are their own small fix chats — they don't need phases.
@@ -120,15 +132,16 @@ Three classes. When in doubt: decide reversibly and record, don't ask.
 Permanent, external, money, or owner-reserved (this list also restates
 [RULES](RULES.md) "GitHub authority and approval gate"):
 
-- create the app repository (and its visibility + license)
+- confirming the connected repository as this app's product repo (and its
+  license if not already fixed)
 - app name + package ID — **permanent once published**
-- git author identity designated for the new repo
+- git author identity designated for this repo
 - license choice (MIT or GPL-3.0) if not already fixed
 - open a PR · merge · push to `main` · release · publish · deploy · submit to
   Play · tag · dispatch an expensive/destructive workflow
 - money in any form (ad accounts, paid SDKs or services, any spending)
 - legal, tax, store-account actions, and anything with tester personal data
-- waiving or rewriting a RULES.md law (e.g. the four-week budget — law 3)
+- waiving or rewriting a RULES.md law (any law — the ask names it)
 - changing any answer already recorded in `DECISIONS.md`
 
 **How to ask:** one Summary batch at the gate moment, ≤ 4 questions, each
@@ -167,13 +180,14 @@ locales, monetization model, scope cuts, time budget, design direction.
 ## 4. The plan chat's exit gate (one Summary, then stop)
 
 1. Plan: approve / revise / hold?
-2. Authorize creating the app repository? (public/private · MIT/GPL-3.0)
-3. Which git author identity is designated for the new repo?
+2. Confirm the Arena-connected repository as this app's product repo?
+   (license MIT/GPL-3.0 if not yet set — no repository is ever created here)
+3. Which git author identity is designated for this repo?
 4. Working name + package ID? (package ID is permanent once published; the
    official Play title goes to AppFlow's `APP_LIST.md` only when confirmed)
 
 The DECIDE-ONCE batch is asked earlier in the same chat — not at this gate.
-Then stop. No repo, no code until the owner answers this gate.
+Then stop. No bootstrap, no code until the owner answers this gate.
 
 ## 5. Phase chats (one phase per chat, APK every time)
 
@@ -185,7 +199,11 @@ Each phase chat ends with **all** of:
 
 1. every part of the phase implemented; its "Done means" cell in `ROADMAP.md`
    is the acceptance test, and no feature outside this phase may be added;
-2. CI green, and the run's **`app-progress-apk` artifact downloadable** — the
+2. CI green, the **Visual Pass** scored for this phase's UI (five
+   dimensions ≥7 each, ≥40/50 against the frozen reference —
+   `knowledge/visual-pass.md`; fail → fix, re-score; scores
+   in the phase record), and the run's **`app-progress-apk` artifact
+   downloadable** — the
    owner can sideload it and see this phase's increment (it is progress, not a
    release);
 3. `docs/phases/NN-<slug>.md` written (including a line on **what the APK

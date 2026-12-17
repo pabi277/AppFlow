@@ -1,9 +1,11 @@
 # Start a new site
 
 **Law:** stage 1 is a plan-only chat ([PLAN.md](PLAN.md)); nothing is
-created in it. Stage 2 creates the repository, and a new site repository
-takes its data from the public playbook BEFORE any site code. Pin a full
-commit SHA. The copied files are a frozen snapshot, not a submodule.
+created in it. Stage 2 bootstraps the **Arena-connected repository** — the
+owner always connects the one repo the site lives in; no repository is ever
+created mid-flow — and that repo takes its data from the public playbook
+BEFORE any site code. Pin a full commit SHA. The copied files are a frozen
+snapshot, not a submodule.
 
 ## Stage 1 — the plan chat (no repo, no code)
 
@@ -15,7 +17,7 @@ owner's idea with comparables, asks the DECIDE-ONCE batch
 self-contained file set (`site-rule.md`, `site-prompt.md`, `docs/`,
 README — skeletons in `webplaybook/templates/` +
 `templates/docs-system/`), and ends at the exit gate ([PLAN.md](PLAN.md)
-§4): plan approval · repo authorization · git author identity · site name
+§4): plan approval · connected-repo confirmation · git author identity · site name
 + domain strategy. Stage 2 does not start until that gate is answered.
 
 ## GitHub authority rule
@@ -28,7 +30,7 @@ or DNS change without explicit permission · stop at the approval gate.
 Commit identity specifics live in AppFlow's `RULES.md` — never copy those
 addresses into a site repo.
 
-## Stage 2 — bootstrap: first message in the new session
+## Stage 2 — bootstrap: first message in the next chat (same connected repo)
 
 Paste this exact template as the first message, replacing only `<SHA>`
 with the full commit SHA you selected:
@@ -39,7 +41,9 @@ Before any code: read the public playbook https://github.com/pabi277/AppFlow at 
 
 ## 2. Snapshot and commit before site code
 
-From the root of a new, otherwise-empty site repository:
+From the root of the Arena-connected repository (an empty/new repo is
+ideal; an existing repo works as long as it has no `knowledge/`,
+`templates/`, or `docs/` yet):
 
 ```sh
 set -eu
@@ -57,6 +61,8 @@ if [ -e knowledge ] || [ -e templates ] || [ -e docs ]; then
 fi
 cp -R "$TMP_DIR/playbook/webplaybook/knowledge" ./knowledge
 cp -R "$TMP_DIR/playbook/webplaybook/templates" ./templates
+cp "$TMP_DIR/playbook/knowledge/owner-design-inputs.md" ./knowledge/owner-design-inputs.md
+cp "$TMP_DIR/playbook/knowledge/visual-pass.md" ./knowledge/visual-pass.md
 
 if [ ! -f README.md ]; then
   printf '# YOUR_SITE_NAME\n\n' > README.md
@@ -86,8 +92,10 @@ unchanged; update it only through a deliberate, documented refresh commit.
 
 Create `docs/` from AppFlow's `templates/docs-system/` skeletons (copied
 in stage 2.5 below) and fill it with the plan chat's deliverables:
-`RESEARCH.md`, `ROADMAP.md` (**phases** — 2–4 parts each, v1 ≈ 4–6
-phases, phase 0 = bootstrap; every "Done means" ends in a preview URL),
+`RESEARCH.md`, `ROADMAP.md` (**phases** — 2–4 parts each; count follows
+the owner's time budget — short budget → fewer/bigger, default 9–12,
+very big projects more —
+phase 0 = bootstrap; every "Done means" ends in a preview URL),
 `DECISIONS.md` (every gate and decide-once answer already given, with
 dates). Create the repo root `site-rule.md` from
 `templates/site-rule.md`, and `site-prompt.md` from
@@ -148,9 +156,9 @@ and the playbook is provenance only.
 
 Any **NO** or unchecked item blocks coding.
 
-- [ ] Plan chat done? Exit gate answered (plan approved, repo authorized,
-      git author identity designated, site name + domain strategy chosen)
-      before this repository was created.
+- [ ] Plan chat done? Exit gate answered (plan approved, connected repo
+      confirmed, git author identity designated, site name + domain strategy
+      chosen) before this repository was bootstrapped.
 - [ ] Plan docs committed before site code? `docs/RESEARCH.md`,
       `docs/ROADMAP.md`, `docs/DECISIONS.md` present and current.
 - [ ] `site-rule.md` present at the repo root, self-contained, with this

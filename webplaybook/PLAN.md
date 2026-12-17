@@ -12,8 +12,14 @@
 | Stage | Chats | Creates | Ends with |
 |---|---|---|---|
 | **1 · PLAN** | exactly one (P0) | research + plan docs as chat deliverables | one exit Summary gate (§4), then stop |
-| **2 · EXECUTE** | one per phase | the site repo (phase 0), then one working increment per chat | green checks + **deployed preview URL** + docs updated + report; merge gate in [RULES](RULES.md) |
+| **2 · EXECUTE** | one per phase | bootstrap of the connected repo (phase 0), then one working increment per chat | green checks + **deployed preview URL** + docs updated + report; merge gate in [RULES](RULES.md) |
 
+- **One connected repo, never a new one mid-flow.** The owner connects the
+  repository the site lives in before work starts (an empty/new repo the
+  owner created, or the repo already holding the site). The plan chat
+  creates nothing; stage 2 bootstraps and every phase runs **in that same
+  connected repository**. No step anywhere authorizes creating a repository —
+  if no repo is connected, the agent stops and asks the owner to connect one.
 - No repository, no site code, no domain purchase, no DNS/hosting action
   in the plan chat.
 - After the owner picks a direction, research the **2–3 closest live
@@ -66,8 +72,11 @@ That is the whole set — nothing else is needed from anywhere.
 - A phase is **one whole capability** (e.g. "home + about pages",
   "component library + responsive nav", "SEO + share cards"), split into
   2–4 parts listed in its phase record.
-- A v1 roadmap is roughly **4–6 phases** including bootstrap. Past ~8
-  rows, phases are too small — merge them.
+- **The phase count is not fixed — it follows the owner's time budget and
+  the project's size:** short time budget → **fewer, bigger** phases
+  (merge until the count fits the budget); default → **9–12 phases** for
+  a v1 including bootstrap; very big projects → **more than 12** — the
+  roadmap grows with the scope, never with a cap.
 - Anything smaller than about half a day joins a neighboring phase.
 - Post-launch bugs get their own small fix chats — no phase needed.
 
@@ -90,15 +99,16 @@ policy" — same mechanics as AppFlow:
 
 ### GATE — always ask; never act without an explicit yes
 
-- create the site repository (visibility + license)
+- confirming the Arena-connected repository as this site's product repo
+  (license if not already fixed)
 - site name + domain — permanent once publicized
-- git author identity designated for the new repo
+- git author identity designated for this repo
 - license choice (MIT or GPL-3.0) if not already fixed
 - open a PR · merge · push to `main` · production deploy · tag ·
   dispatch a paid/destructive workflow
 - money: domain purchase, paid hosting/tools, anything that spends
 - registrar/DNS changes; analytics/tracker install
-- legal/privacy decisions; waiving a RULES law (e.g. law 3's two weeks)
+- legal/privacy decisions; waiving any RULES law (the ask names it)
 - changing any answer already recorded in `DECISIONS.md`
 
 **How to ask:** one Summary batch at the gate moment, ≤ 4 questions, each
@@ -132,13 +142,14 @@ taste with an obvious default.
 ## 4. The plan chat's exit gate (one Summary, then stop)
 
 1. Plan: approve / revise / hold?
-2. Authorize creating the site repository? (public/private · MIT/GPL-3.0)
-3. Which git author identity is designated for the new repo?
+2. Confirm the Arena-connected repository as this site's product repo?
+   (license MIT/GPL-3.0 if not yet set — no repository is ever created here)
+3. Which git author identity is designated for this repo?
 4. Site name + domain strategy (subdomain now / buy later — purchase is
    its own money gate when it happens)?
 
 The DECIDE-ONCE batch is asked earlier in the same chat — not at this
-gate. Then stop. No repo, no code until the owner answers this gate.
+gate. Then stop. No bootstrap, no code until the owner answers this gate.
 
 ## 5. Phase chats (one phase per chat, preview URL every time)
 
@@ -166,8 +177,12 @@ Each phase chat ends with **all** of:
 7. and a stop at the merge gate.
 
 Quality is proven without a human clicking around: the phase's **checks
-gate** (`knowledge/quality-gates.md` — links, HTML validity, budgets) is
-part of "Done means". The owner's look at the preview URL is a look, not
+gate** (`knowledge/quality-gates.md` — links, HTML validity, budgets) and
+the **Visual Pass** (`knowledge/visual-pass.md` — this phase's UI scored
+≥7 on each of
+five dimensions and ≥40/50 overall against the approved design; scores in
+the phase record; fail → fix, re-score) are part of "Done means". The
+owner's look at the preview URL is a look, not
 a test the phase waits for; the final hands-on pass happens once, at the
 launch gate.
 

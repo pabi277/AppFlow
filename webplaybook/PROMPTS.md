@@ -21,6 +21,13 @@ researched, defaulted, or recorded once and never re-asked.
 ## P0 — plan-only first chat (research + plan docs)
 
 ```text
+Model request: I want a thinking (reasoning) model for this chat.
+NOTICE (model): If this chat shows no thinking/reasoning model option, the
+request above was placed in the prompt instead. Prompt requests are
+best-effort, not guaranteed. If planning output seems shallow, stop, start a
+fresh chat with the thinking option enabled, and re-paste — never continue a
+weak plan chat and treat its output as final.
+
 Plan-only session (webplaybook/PLAN.md stage 1): do NOT create any
 repository, branch, commit, or site code. Follow PLAN.md §2 (docs system),
 §3 (question policy), §4 (exit gate).
@@ -33,11 +40,11 @@ reversible on objection. Exactly two question batches in this chat:
 1. Research the direction with evidence: audience + job, exact search
 phrases (country/date), 2-3 live comparable sites (linked, dated — what
 they do well, where they fail, evidence limits; no guessed rankings), and
-a distinct honest v1 launchable within two weeks. If I gave no idea,
+a distinct honest v1 sized to the recorded time budget. If I gave no idea,
 offer 2-3 differentiated directions; recommend, never choose for me.
 2. Batch (A): my pick + decide-once items (stack tier, languages/locales,
 domain strategy, monetization/analytics — none is valid —, scope cuts,
-time budget; beyond two weeks = RULES law-3 waiver, recorded as such).
+time budget — mine to set, recorded the moment I give it; no fixed ceiling).
 3. Clean-room comparable study (notes/citations only — never copy code,
 text, images, or a distinctive layout), then the reuse scan
 (webplaybook/knowledge/reuse-web.md): per capability (stack tier,
@@ -46,24 +53,30 @@ licence + activity checked today and a DEPEND/ADAPT/STUDY/BUILD/REJECT
 verdict; rejected candidates stay listed.
 4. Write the complete file set as copyable markdown blocks
 (webplaybook/PLAN.md §2): docs/RESEARCH.md (evidence + comparables +
-reuse map + design direction/seed tokens + pre-written kill test),
-docs/ROADMAP.md (phases 2-4 parts each, v1 ≈ 4-6, every "Done means"
+reuse map + design direction/seed tokens — applying any owner design
+inputs, captured good-CSS sites and owner-generated mockup images, per
+knowledge/owner-design-inputs.md — + pre-written kill test),
+docs/ROADMAP.md (phases 2-4 parts each; count follows my time budget —
+short budget → fewer/bigger, default 9-12, very big projects more; every "Done means"
 ends in green checks + preview URL, launch phase walks
 templates/launch-checklist.md), docs/DECISIONS.md (dated; waivers
 separate), site-rule.md, site-prompt.md, README.md — all filled from
 templates. Sketch pages/sitemap/content schema inside phase records,
 never as code.
 5. Batch (B), one Summary, then STOP: plan approve/revise/hold? ·
-authorize the site repository (public/private · MIT/GPL-3.0)? · git
-author identity for the new repo? · site name + domain strategy? No repo,
-no code until I answer.
+confirm the Arena-connected repository as this site's product repo
+(license MIT/GPL-3.0 if not set — no repository is ever created here)? ·
+git author identity for this repo? · site name + domain strategy? No
+bootstrap, no code until I answer.
 ```
 
 ## P1 — bootstrap (stage 2)
 
 ```text
 Proceed only after I explicitly selected a direction and answered the
-plan gate. Before any site code, read the playbook at pinned commit
+plan gate. In the Arena-connected repository (the same repo all along —
+nothing is ever created here), before any site code, read the playbook at
+pinned commit
 [PLAYBOOK_SHA] and follow webplaybook/START.md: copy
 webplaybook/knowledge/ + webplaybook/templates/ as a frozen snapshot
 (provenance line in README.md, commit "Bootstrap web playbook snapshot
@@ -97,10 +110,15 @@ phase record with its "Reused" verdicts; log newly shipped licences in
 DECISIONS.md.
 Update docs with the code: phase status in ROADMAP.md, write
 docs/phases/NN-<slug>.md from templates/docs-system/PHASE_RECORD.md
-(including what the preview URL shows), log decisions, and update
+(including what the preview URL shows and this phase's Visual Pass scores),
+log decisions, and update
 site-prompt.md in the same commit. Commit and push the session branch,
-get CI green (knowledge/quality-gates.md — links, validity, budgets; no
-human device test gates a phase), and confirm the preview deployment for
+get CI green and the Visual Pass (knowledge/quality-gates.md — links,
+validity, budgets; plus knowledge/visual-pass.md: score this phase's UI
+against the approved
+design, five dimensions ≥7 each and ≥40/50, scores in the phase record;
+fail → fix, re-score; no human device test gates a phase), and confirm the
+preview deployment for
 this branch is live with the new content. Then report run id, tip sha,
 preview URL, and what is now visible — then PRINT THE NEXT-CHAT PROMPT IN
 THIS CHAT as one fully-filled copyable block (next phase, its parts and

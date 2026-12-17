@@ -13,7 +13,7 @@
 
 - Site: [name] · package/repo: [repo] · license: MIT/GPL-3.0
 - Domain strategy: [subdomain / purchase planned]
-- Stack tier: [1/2/3/4] · time budget: [2 weeks or recorded waiver]
+- Stack tier: [1/2/3/4] · time budget: [N weeks — owner-set, recorded]
 - Git author: [designated address for THIS repo] · session branch: [name]
 - Provenance: AppFlow @ `[full sha]` (webplaybook; reference only —
   this repo is self-contained; obey THIS repo's `site-rule.md`)

@@ -39,7 +39,7 @@ including this playbook's older pages.
 3. **Domain logic stays Android-free** where practical (pure Kotlin:
    calculators, parsers, validators, Policy objects), so it is
    unit-testable on the host and never needs an emulator in CI.
-4. **Modules only when they pay.** A 4-week app starts as one `app`
+4. **Modules only when they pay.** A v1 app starts as one `app`
    module with clean packages (`ui/`, `data/`, `domain/`). Split into
    Gradle modules only when build time or a Now-in-Android-style
    boundary is *measured* to matter — modularising a tiny app early is

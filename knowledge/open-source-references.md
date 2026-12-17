@@ -27,7 +27,7 @@
 | Reference | Licence · activity (2026-10-22) | Verdict | Use for |
 |---|---|---|---|
 | [android/nowinandroid](https://github.com/android/nowinandroid) | Apache-2.0 · 21.9k★ · pushed daily | **ADAPT** (patterns/modules) | The reference offline-first Compose app: modularisation, Room as source of truth, Hilt, screenshot tests, its UI catalog app. Too big to copy whole — mine per feature |
-| [android/architecture-samples](https://github.com/android/architecture-samples) | Apache-2.0 · 45.9k★ · active | **ADAPT** | Smaller architecture patterns when Now in Android is overkill — closer to a 4-week app |
+| [android/architecture-samples](https://github.com/android/architecture-samples) | Apache-2.0 · 45.9k★ · active | **ADAPT** | Smaller architecture patterns when Now in Android is overkill — closer to a small v1 app |
 | [android/platform-samples](https://github.com/android/platform-samples) | Apache-2.0 · 1.8k★ · active | **ADAPT** | One official sample per platform API (notifications, widgets, permissions…) when a phase needs exactly one |
 | [android/testing-samples](https://github.com/android/testing-samples) | Apache-2.0 · 9.3k★ | **ADAPT** | Test patterns that pair with `templates/ci-build.yml` |
 | Official guidance: [architecture recommendations](https://developer.android.com/topic/architecture/recommendations) | — | **STUDY** | Layered UI/data layers, repository, UDF, `StateFlow` + `collectAsStateWithLifecycle`, single-activity. The rules the samples implement |
@@ -81,7 +81,7 @@ learn the behaviour, re-implement. Licence decides what may be copied.**
 |---|---|---|
 | [FossifyOrg](https://github.com/FossifyOrg) suite — Gallery, Calendar, Notes, File-Manager, Messages… | **GPL-3.0** | Simple ad-free Material You utilities: exactly AppFlow's app shape, settings, theming, widgets. STUDY unless the app itself is GPL-3.0 |
 | [AntennaPod/AntennaPod](https://github.com/AntennaPod/AntennaPod) | **GPL-3.0** | Mature offline download/playback/queue data handling |
-| [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) | **GPL-3.0** | Extractor/pattern architecture at scale — study the structure, it is far bigger than a 4-week app |
+| [TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) | **GPL-3.0** | Extractor/pattern architecture at scale — study the structure, it is far bigger than a small v1 app |
 | [android/nowinandroid](https://github.com/android/nowinandroid) (§2) | Apache-2.0 | The one study target whose code may also be ADAPTED |
 
 ## 7. Inspect your own build (reuse-first §4B)

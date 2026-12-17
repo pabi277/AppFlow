@@ -11,8 +11,8 @@
 
 - App: [working name] · package: [id] · license: MIT/GPL-3.0
 - Git author: [designated address for THIS repo] · session branch only
-- Time budget: [4 weeks — or the owner-approved waiver recorded in
-  `docs/DECISIONS.md`, with date]
+- Time budget: [N weeks — owner-set at plan time, recorded with date in
+  `docs/DECISIONS.md`]
 
 ## 2. Branching and the merge gate (law)
 
@@ -29,7 +29,7 @@
 ## 3. Questions — ask less, gate always
 
 **GATE — always ask; never act without an explicit yes:**
-repo creation · app name + package ID (permanent once published) ·
+confirming the connected repo as the product repo · app name + package ID (permanent once published) ·
 git author identity · license if unfixed · PR · merge · `main` push ·
 release · publish · deploy · Play submission · money in any form ·
 legal/tax/store-account actions · tester personal data · waiving a law of

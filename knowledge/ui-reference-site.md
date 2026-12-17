@@ -31,6 +31,12 @@
   listing citations and clean-room behavior observations in
   `docs/UI-REFERENCE.md`; never copy competitor code, text, icons, assets, or
   distinctive screen composition. See `knowledge/reuse-first.md` §4A.
+- **Owner design inputs (optional, both channels):** the owner may supply
+  (a) captured good-CSS reference sites (zips via Drive/workspace) and
+  (b) high-quality mockup images generated with external tools (ChatGPT,
+  Gemini, …). Procedure, grading, and licence rules:
+  [owner-design-inputs.md](owner-design-inputs.md) — clean-room technique
+  notes and token seeds only; captured code never enters the repo.
 - **Plan chat:** no site is built (stage 1 creates nothing). After the
   comparator handoff, name the reference stack (DECIDE-ONCE design direction),
   list every app screen + its states, and draft `docs/UI-REFERENCE.md` from

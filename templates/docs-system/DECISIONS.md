@@ -14,7 +14,7 @@
 
 ## Law waivers (owner-approved exceptions to this repo's `rule.md`)
 
-- YYYY-MM-DD — law 3 (four-week budget) waived to [N] weeks — [scope reason]
+- YYYY-MM-DD — time budget set to [N] weeks — [scope reason]
 
 ## Agent decisions (reversible — object if wrong)
 

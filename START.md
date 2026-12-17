@@ -1,9 +1,11 @@
 # Start a new app
 
 **Law:** stage 1 is a plan-only chat ([PLAN.md](PLAN.md)); nothing is created
-in it. Stage 2 creates the repository, and a new app repository takes data
-from the public playbook BEFORE any app code. Pin a full commit SHA. The
-copied files are a frozen snapshot, not a submodule.
+in it. Stage 2 bootstraps the **Arena-connected repository** — the owner
+always connects the one repo the project lives in; no repository is ever
+created mid-flow — and that repo takes data from the public playbook BEFORE
+any app code. Pin a full commit SHA. The copied files are a frozen snapshot,
+not a submodule.
 
 ## Stage 1 — the plan chat (no repo, no code)
 
@@ -14,7 +16,7 @@ path chooser; `PROMPTS.md` P0 is its inline equivalent). It does all research
 DECIDE-ONCE batch ([PLAN.md](PLAN.md) §3), drafts the complete self-contained
 file set (`rule.md`, `prompt.md`, `docs/`, README — `templates/` skeletons),
 and ends at the plan chat's exit gate ([PLAN.md](PLAN.md) §4): plan approval ·
-repo authorization · git author identity · working name + package ID. The
+connected-repo confirmation · git author identity · working name + package ID. The
 owner chooses, combines, or refines an option — stage 2 does not start until
 that gate is answered.
 
@@ -42,7 +44,7 @@ app repository.
 - Do not release, publish, deploy, or dispatch an expensive/destructive action
   without explicit permission. Stop at the approval gate.
 
-## Stage 2 — bootstrap: first message in the new session
+## Stage 2 — bootstrap: first message in the next chat (same connected repo)
 
 Paste this exact template as the first message, replacing only `<SHA>` with
 the full commit SHA you selected:
@@ -53,7 +55,9 @@ Before any code: read the public playbook repo https://github.com/pabi277/AppFlo
 
 ## 2. Snapshot and commit before app code
 
-From the root of a new, otherwise-empty app repository, replace only the
+From the root of the Arena-connected repository (an empty/new repo is ideal;
+an existing repo works as long as it has no `templates/` or `knowledge/`
+yet), replace only the
 placeholder with a full 40-character AppFlow commit SHA. The source URL below
 is the real AppFlow repository. These commands copy only `templates/` and
 `knowledge/`, verify the checked-out commit, write provenance, and commit the
@@ -104,7 +108,8 @@ update it only through a deliberate, documented refresh commit.
 
 Create `docs/` from `templates/docs-system/` skeletons and fill it with the
 plan chat's deliverables: `RESEARCH.md`, `ROADMAP.md` (**phases** — 2–4 parts
-each, v1 ~5–8 phases, phase 0 = bootstrap), `DECISIONS.md` (every gate and
+each; phase count follows the owner's time budget — short budget →
+fewer/bigger, default 9–12, very big projects more — phase 0 = bootstrap), `DECISIONS.md` (every gate and
 decide-once answer already given, with dates). Create the repo root
 `rule.md` from `templates/rule-app.md` — the app's own self-contained rule
 book (laws, merge gate, question policy, invariants) — and `prompt.md` from
@@ -176,9 +181,9 @@ outside Git.
 - [ ] testers-clock running? The 25-person opt-in plan and a dated start plan
       are ready. The Play 14-day clock starts only when a closed-test build is
       live and real testers opt in; never claim it started early.
-- [ ] Plan chat done? Exit gate answered (plan approved, repo authorized,
-      git author identity designated, working name + package ID chosen) before
-      this repository was created.
+- [ ] Plan chat done? Exit gate answered (plan approved, connected repo
+      confirmed, git author identity designated, working name + package ID
+      chosen) before this repository was bootstrapped.
 - [ ] Plan docs committed before app code? `docs/RESEARCH.md`,
       `docs/ROADMAP.md`, `docs/DECISIONS.md` are present and current.
 - [ ] `rule.md` present at the repo root (from `templates/rule-app.md`),
@@ -186,7 +191,7 @@ outside Git.
 - [ ] `prompt.md` present at the repo root (from `templates/prompt-app.md`),
       self-contained, and updated at every phase end?
 - [ ] Evidence-backed app options were presented and the owner explicitly
-      selected a direction before repo creation?
+      selected a direction before bootstrap?
 - [ ] Niche verdict line written? Use `knowledge/niche-method.md`.
 - [ ] Reuse map done? `docs/RESEARCH.md` names, per capability (architecture,
       ONE UI base, data/offline, ads/billing): the verified candidate, its

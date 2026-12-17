@@ -11,7 +11,7 @@
 
 ## Options compared (3–5)
 
-| Option | Target user & painful job | Evidence (link, date) | Competition | Four-week scope | Risk | Verdict |
+| Option | Target user & painful job | Evidence (link, date) | Competition | Scope (time budget) | Risk | Verdict |
 |---|---|---|---|---|---|---|
 | 1 | | | | | | |
 | 2 | | | | | | |

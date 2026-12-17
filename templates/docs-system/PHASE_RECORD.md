@@ -49,6 +49,14 @@ physical device never gates a phase; the one release-time device pass
   differences fixed, or listed in docs/UI-REFERENCE.md as deliberate
   native adaptations. Tokens used as frozen — no invented values.]
 
+## Visual Pass (UI phases only — knowledge/visual-pass.md)
+
+- Scores (each 1–10; pass = every ≥7 and total ≥40/50): spacing [ ] ·
+  colour/tokens [ ] · typography [ ] · component consistency [ ] ·
+  state finish [ ] — **total [ ]/50**
+- Top findings fixed, or waived by owner override (recorded in
+  docs/DECISIONS.md): [ ]
+
 ## Mirrors (owner-approved only — the amplifier is off if you didn't approve it)
 
 - [ ] Sheets register row / metrics row — URL: [...]

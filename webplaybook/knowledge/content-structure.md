@@ -20,7 +20,7 @@
    *index/list*, *article/guide*, *about/contact*, *legal* — then build
    each type once as a component/pattern (reuse!) and instantiate it.
 5. **Out of scope is a feature.** A visible "not in v1" list in
-   `docs/ROADMAP.md` protects the two-week budget (law 3).
+   `docs/ROADMAP.md` protects the recorded time budget.
 
 ## 2. Writing rules (the agent drafts, the owner verifies)
 

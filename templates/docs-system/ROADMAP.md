@@ -6,8 +6,9 @@ Bootstrapped from AppFlow @ <sha> on <date>
 
 > One phase = one chat (`rule.md` §4). A phase is a decent chunk: one whole
 > capability, 2–4 parts listed in its `docs/phases/NN-<slug>.md` record.
-> v1 should be ~5–8 phases — if this table passes ~10 rows, phases are too
-> small; merge them. Status: 📋 planned · 🚧 in progress · ✅ done · ❌
+> The phase count follows the owner's time budget — short budget → fewer,
+> bigger phases; default 9–12 for a v1; very big projects more. Rows
+> smaller than half a day get merged. Status: 📋 planned · 🚧 in progress · ✅ done · ❌
 > cancelled (keep the row). "Done means" always includes a green CI run whose
 > **`app-progress-apk` artifact installs and shows the phase's increment**.
 

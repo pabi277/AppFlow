@@ -17,8 +17,8 @@ skeletons) before any site code exists.
 - Phone-first: no desktop IDE, no local toolchain required — CI and the
   host's build do the heavy lifting.
 - GitHub Actions is the machine: checks run on every push; `main` deploys.
-- v1 must be small enough to launch or kill within **two weeks** (a RULES
-  law-3 waiver is the recorded exception for larger sites).
+- v1 must be small enough to launch or kill within **the owner's recorded
+  time budget** (set at plan time — no fixed ceiling).
 - Static-first: HTML/CSS/JS before any framework; no backend, database,
   login, or form backend unless observed need proves it.
 - Free-tier hosting by default (GitHub Pages first). Domains, paid tiers,

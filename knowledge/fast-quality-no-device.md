@@ -36,6 +36,15 @@ Rules that make the gate trustworthy:
 - **Screenshot tests are the UI contract.** Approve a visual change by
   approving the new reference images (a deliberate diff), never by
   deleting the test. A red screenshot test is a failing test.
+- **The Visual Pass scores the look.** Screenshot diffs prove *no
+  change*; they cannot prove *good* — a consistently ugly screen passes
+  a pure pixel-diff gate. Before a UI phase is done, score its screens
+  against the frozen reference using the canonical rubric in
+  [visual-pass.md](visual-pass.md) (five dimensions — spacing,
+  colour/tokens, typography, component consistency, state finish —
+  ≥7 each, ≥40/50) and record the scores in the phase record. Fail →
+  fix and re-score; the phase is not done. Owner taste overrides are
+  recorded in `docs/DECISIONS.md`.
 - **No emulator in the per-phase lane.** Emulator/instrumented runs are
   slow and flaky; they live only in the release lane (§3) or a manual
   workflow dispatch. JVM (unit + Robolectric + screenshot) is the gate.
@@ -98,6 +107,8 @@ An AppFlow v1 is good enough to submit when **all** are true:
 
 - [ ] No-device gate (§1) green on the exact release commit.
 - [ ] Every screen: four states present, screenshot-tested, a11y lint clean.
+- [ ] Visual Pass scored ≥7 each / ≥40 total against the approved
+      reference for every UI phase (§1 rules).
 - [ ] Core flow works offline (repository/airplane-equivalent tests,
       plus the §3 pass for the release candidate).
 - [ ] Release artefact inspected (size, manifest, own-APK pass) and
