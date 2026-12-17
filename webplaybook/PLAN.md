@@ -108,7 +108,7 @@ policy" — same mechanics as AppFlow:
   dispatch a paid/destructive workflow
 - money: domain purchase, paid hosting/tools, anything that spends
 - registrar/DNS changes; analytics/tracker install
-- legal/privacy decisions; waiving a RULES law (e.g. law 3's two weeks)
+- legal/privacy decisions; waiving any RULES law (the ask names it)
 - changing any answer already recorded in `DECISIONS.md`
 
 **How to ask:** one Summary batch at the gate moment, ≤ 4 questions, each

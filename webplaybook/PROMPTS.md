@@ -40,11 +40,11 @@ reversible on objection. Exactly two question batches in this chat:
 1. Research the direction with evidence: audience + job, exact search
 phrases (country/date), 2-3 live comparable sites (linked, dated — what
 they do well, where they fail, evidence limits; no guessed rankings), and
-a distinct honest v1 launchable within two weeks. If I gave no idea,
+a distinct honest v1 sized to the recorded time budget. If I gave no idea,
 offer 2-3 differentiated directions; recommend, never choose for me.
 2. Batch (A): my pick + decide-once items (stack tier, languages/locales,
 domain strategy, monetization/analytics — none is valid —, scope cuts,
-time budget; beyond two weeks = RULES law-3 waiver, recorded as such).
+time budget — mine to set, recorded the moment I give it; no fixed ceiling).
 3. Clean-room comparable study (notes/citations only — never copy code,
 text, images, or a distinctive layout), then the reuse scan
 (webplaybook/knowledge/reuse-web.md): per capability (stack tier,

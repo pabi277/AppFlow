@@ -59,7 +59,7 @@ MY CONTEXT (already filled above): [MY CONTEXT]. Site idea, if any:
 their job, what search phrases matter (country/date, exact phrases),
 2–3 live comparable sites (linked, dated: what they do well, where they
 fail, evidence limits — no guessed rankings), and a distinct, honest v1
-scope launchable within two weeks. If I gave no idea, offer 2–3
+scope sized to the recorded time budget. If I gave no idea, offer 2–3
 differentiated site directions with the same evidence and let me pick
 (combine/refine allowed) — do not choose for me.
 
@@ -71,8 +71,8 @@ agent-decisions, logged as reversible on objection. Exactly TWO question
 batches exist in this whole chat:
    (A) with the comparison table: my direction pick plus at most 4
        DECIDE-ONCE items (stack tier, languages/locales, domain strategy,
-       monetization/analytics choice, scope cuts, time budget — a budget
-       beyond two weeks is a RULES law-3 waiver and is recorded as such);
+       monetization/analytics choice, scope cuts, time budget — mine to
+       set, recorded the moment I give it; no fixed ceiling);
    (B) the exit gate in step 5.
 If an answer would not change the plan or the code, it is not a question.
 

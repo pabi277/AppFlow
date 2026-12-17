@@ -6,7 +6,9 @@ same muscle memory, web-shaped.
 1. Discuss → decide → build; no edit before permission.
 2. Diagnose first; evidence before proposals (open DevTools-equivalent:
    view-source, network, Lighthouse — in chat, with numbers).
-3. Ship small: idea → live v1 ≤ **2 weeks** or kill (waiver = GATE).
+3. Ship small: publish inside the owner's recorded time budget — set at
+   plan time (a few weeks is the default suggestion, not a fixed ceiling);
+   law 4 still kills flat results.
 4. Kill fast: flat traffic/engagement after the first weeks → pivot or
    retire the site; don't polish a corpse.
 5. One repo per site; no doorway farms or reskin networks; every site must

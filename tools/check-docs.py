@@ -92,6 +92,9 @@ STALE = [
     "four weeks",
     "5–8 phases",
     "v1 ≈ 4–6",
+    "two weeks",
+    "2 weeks",
+    "law-3 waiver",
 ]
 for md in sorted(ROOT.rglob("*.md")):
     rel = md.relative_to(ROOT)

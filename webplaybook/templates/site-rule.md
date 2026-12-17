@@ -13,8 +13,8 @@
 - Site: [name] · domain strategy: [free subdomain / purchase planned —
   date if bought] · license: MIT/GPL-3.0
 - Git author: [designated address for THIS repo] · session branch only
-- Time budget: [2 weeks — or the owner-approved waiver recorded in
-  `docs/DECISIONS.md`, with date]
+- Time budget: [N weeks — owner-set at plan time, recorded with date in
+  `docs/DECISIONS.md`]
 - Stack tier: [1 zero-build / 2 SSG / 3 framework / 4 backend — the
   recorded decide-once; raising it is a GATE]
 
