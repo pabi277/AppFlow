@@ -16,9 +16,18 @@
 > Fill rules: read the facts (phase, CI run, APK, decisions) from the
 > repository — never from memory (PLAN.md §2). Keep it self-contained:
 > the next chat must be able to start from this block plus the repo
-> alone. No secrets, account IDs, tester data, or real ad IDs — ever.
+> alone. Keep the opening **Model request + NOTICE (model)** lines
+> verbatim — the block must start with the thinking-model request.
+> No secrets, account IDs, tester data, or real ad IDs — ever.
 
 ```text
+Model request: I want a thinking (reasoning) model for this chat.
+NOTICE (model): If this chat shows no thinking/reasoning model option, the
+request above was placed in the prompt instead. Prompt requests are
+best-effort, not guaranteed. If output seems shallow, stop, start a fresh
+chat with the thinking option enabled, and re-paste — never continue a
+weak chat and treat its output as final.
+
 Continue [APP] ([package id]) — phase [N+1] of [total]: "[phase title]".
 
 Repo: [repo name/URL] · branch: [session branch] · never create/switch

@@ -121,7 +121,9 @@ fail → fix, re-score; no human device test gates a phase), and confirm the
 preview deployment for
 this branch is live with the new content. Then report run id, tip sha,
 preview URL, and what is now visible — then PRINT THE NEXT-CHAT PROMPT IN
-THIS CHAT as one fully-filled copyable block (next phase, its parts and
+THIS CHAT as one fully-filled copyable block — opening with the Model
+request + NOTICE (model) lines verbatim (as in templates/site-prompt.md)
+— (next phase, its parts and
 verbatim "Done means", decisions never to re-ask, check/preview facts).
 I copy the next chat's start from this chat; do not make me open GitHub.
 Then stop at the merge gate.
