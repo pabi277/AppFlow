@@ -7,6 +7,8 @@ Checks the invariants the playbook's own laws rely on:
   2. the change-control prefix is byte-identical across every prompt
      block in PROMPTS.md (one law, one wording — drift is a defect);
   3. the model-request notice tops every plan-chat launcher;
+  3b. continuation prompts (next-chat block, prompt.md, site-prompt.md)
+      open with the model-request notice;
   4. no stale "create a new repository" gate wording survives;
   5. canonical knowledge files exist.
 
@@ -77,6 +79,22 @@ for path in LAUNCHERS:
     text = (ROOT / path).read_text(encoding="utf-8", errors="replace")
     if NOTICE not in text:
         fail(f"missing model-request notice: {path}")
+
+# 3b. continuation prompts (pasted as the FIRST message of a later chat)
+# must OPEN with the model request, before any other content
+CONTINUATION = [
+    ("templates/next-chat-prompt.md", "Continue [APP]"),
+    ("templates/prompt-app.md", "> "),
+    ("webplaybook/templates/site-prompt.md", "> "),
+]
+for path, marker in CONTINUATION:
+    text = (ROOT / path).read_text(encoding="utf-8", errors="replace")
+    i = text.find(NOTICE)
+    j = text.find(marker)
+    if i < 0:
+        fail(f"missing model-request notice: {path}")
+    elif j >= 0 and i > j:
+        fail(f"model request not at the start (after {marker!r}): {path}")
 
 # 4. stale repo-creation gate wording must not survive
 STALE = [

@@ -2,6 +2,13 @@
 
 # [SITE] — continuation prompt
 
+Model request: I want a thinking (reasoning) model for this chat.
+NOTICE (model): If this chat shows no thinking/reasoning model option, the
+request above was placed in the prompt instead. Prompt requests are
+best-effort, not guaranteed. If output seems shallow, stop, start a fresh
+chat with the thinking option enabled, and re-paste — never continue a
+weak chat and treat its output as final.
+
 > Paste this file **as it stands** into a fresh chat to continue the
 > project, then add your command (e.g. `start phase 2` or a bug report).
 > The agent reads this file + the repo — nothing else is required.

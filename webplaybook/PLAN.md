@@ -170,7 +170,8 @@ Each phase chat ends with **all** of:
    preview URL, next phase);
 5. a short report (run id, tip sha, preview URL, what is now visible);
 6. **the next-chat prompt printed IN CHAT** — one fully-filled copyable
-   block (from `webplaybook` conventions: next phase, its parts and
+   block **opening with the Model request + NOTICE (model) lines verbatim**
+   (from `webplaybook` conventions: next phase, its parts and
    "Done means", decisions never to re-ask, check/preview facts); the
    owner copies it from the chat and never opens GitHub to continue;
    `site-prompt.md` remains the durable backup;
