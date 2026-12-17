@@ -13,8 +13,14 @@
 | Stage | Chats | Creates | Ends with |
 |---|---|---|---|
 | **1 · PLAN** | exactly one (P0) | research + the plan docs as chat deliverables | one exit Summary gate (§4), then stop |
-| **2 · EXECUTE** | one per phase | the app repo (phase 0), then one working increment per chat | CI green + **downloadable APK artifact** + docs updated + report; merge gate in [RULES](RULES.md) |
+| **2 · EXECUTE** | one per phase | bootstrap of the connected repo (phase 0), then one working increment per chat | CI green + **downloadable APK artifact** + docs updated + report; merge gate in [RULES](RULES.md) |
 
+- **One connected repo, never a new one mid-flow.** The owner connects the
+  repository the project lives in before work starts (an empty/new repo the
+  owner created, or the repo already holding the product). The plan chat
+  creates nothing; stage 2 bootstraps and every phase runs **in that same
+  connected repository**. No step anywhere authorizes creating a repository —
+  if no repo is connected, the agent stops and asks the owner to connect one.
 - No repository, no app code, no Play Console/account action in the plan chat.
   The owner may install a free public comparator from its official Google Play
   listing; no payment, account change, or third-party APK/sideload is part of
@@ -120,9 +126,10 @@ Three classes. When in doubt: decide reversibly and record, don't ask.
 Permanent, external, money, or owner-reserved (this list also restates
 [RULES](RULES.md) "GitHub authority and approval gate"):
 
-- create the app repository (and its visibility + license)
+- confirming the connected repository as this app's product repo (and its
+  license if not already fixed)
 - app name + package ID — **permanent once published**
-- git author identity designated for the new repo
+- git author identity designated for this repo
 - license choice (MIT or GPL-3.0) if not already fixed
 - open a PR · merge · push to `main` · release · publish · deploy · submit to
   Play · tag · dispatch an expensive/destructive workflow
@@ -167,13 +174,14 @@ locales, monetization model, scope cuts, time budget, design direction.
 ## 4. The plan chat's exit gate (one Summary, then stop)
 
 1. Plan: approve / revise / hold?
-2. Authorize creating the app repository? (public/private · MIT/GPL-3.0)
-3. Which git author identity is designated for the new repo?
+2. Confirm the Arena-connected repository as this app's product repo?
+   (license MIT/GPL-3.0 if not yet set — no repository is ever created here)
+3. Which git author identity is designated for this repo?
 4. Working name + package ID? (package ID is permanent once published; the
    official Play title goes to AppFlow's `APP_LIST.md` only when confirmed)
 
 The DECIDE-ONCE batch is asked earlier in the same chat — not at this gate.
-Then stop. No repo, no code until the owner answers this gate.
+Then stop. No bootstrap, no code until the owner answers this gate.
 
 ## 5. Phase chats (one phase per chat, APK every time)
 

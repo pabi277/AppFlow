@@ -14,7 +14,7 @@ nowinandroid's catalog.
 
 ## Use it
 
-1. Copy this directory's contents into your new repo root (hidden
+1. Copy this directory's contents into your connected repo root (hidden
    `.gitignore` included).
 2. Rename the package before your first store upload — **package ID is
    permanent** (owner GATE):

@@ -20,11 +20,19 @@ Before pasting:
    my photography", "guide to local bus routes") — or delete that sentence
    to let research roam free.
 
-After the exit gate is answered, the site gets its own repo with
-`site-rule.md`, `site-prompt.md`, and `docs/` — and **never needs this
-file again**. Every later chat starts from that repo's own `site-prompt.md`.
+After the exit gate is answered, the plan docs and bootstrap land in the
+**Arena-connected repository** (`site-rule.md`, `site-prompt.md`, `docs/`) —
+no repository is ever created mid-flow — and **never needs this file again**.
+Every later chat starts from that repo's own `site-prompt.md`.
 
 ```text
+Model request: I want a thinking (reasoning) model for this chat.
+NOTICE (model): If this chat shows no thinking/reasoning model option, the
+request above was placed in the prompt instead. Prompt requests are
+best-effort, not guaranteed. If planning output seems shallow, stop, start a
+fresh chat with the thinking option enabled, and re-paste — never continue a
+weak plan chat and treat its output as final.
+
 Plan-only session — creates NO repository, branch, commit, or site code.
 Everything happens in chat and as plan files in this workspace. Never paste
 secrets, registrar logins, DNS API tokens, or private analytics IDs.
@@ -38,6 +46,7 @@ webplaybook/knowledge/quality-gates.md,
 webplaybook/knowledge/discoverability.md,
 webplaybook/knowledge/security-privacy.md,
 webplaybook/knowledge/content-structure.md,
+knowledge/owner-design-inputs.md,
 webplaybook/templates/site-rule.md, webplaybook/templates/site-prompt.md,
 and templates/docs-system/ — and follow webplaybook/PLAN.md stage 1
 exactly. That commit is the pinned playbook for this site.
@@ -82,8 +91,10 @@ with reasons. Price the roadmap on reuse.
 repo reachable:
    - docs/RESEARCH.md — direction + evidence with check dates, 2–3
      comparables (dated notes), rejected options with reasons, the reuse
-     map, the design direction (reference sites + seed tokens), and the
-     pre-written kill test;
+     map, the design direction (reference sites + seed tokens, applying
+     any owner design inputs — captured good-CSS sites and
+     owner-generated mockup images — per knowledge/owner-design-inputs.md),
+     and the pre-written kill test;
    - docs/ROADMAP.md — numbered PHASES (2–4 parts each; v1 ≈ 4–6 phases;
      phase 0 = bootstrap incl. first deploy; every "Done means" cell ends
      in green checks + a preview URL the owner can open; include the
@@ -98,10 +109,11 @@ repo reachable:
    Sketch pages, sitemap, and content schema inside phase records — never
    as code.
 
-5. Exit gate — ONE Summary batch and nothing else, then STOP (no repo,
-no code until I answer): plan approve / revise / hold? · authorize
-creating the site repository (public or private · MIT or GPL-3.0)? ·
-which git author identity is designated for the new repo? · site name +
+5. Exit gate — ONE Summary batch and nothing else, then STOP (no bootstrap,
+no code until I answer): plan approve / revise / hold? · confirm the
+Arena-connected repository as this site's repo (license MIT or GPL-3.0 if
+not yet set — no repository is ever created here)? ·
+which git author identity is designated for this repo? · site name +
 domain strategy (subdomain now / purchase later — purchase is its own
 money gate)?
 ```

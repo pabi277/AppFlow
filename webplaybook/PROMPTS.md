@@ -21,6 +21,13 @@ researched, defaulted, or recorded once and never re-asked.
 ## P0 — plan-only first chat (research + plan docs)
 
 ```text
+Model request: I want a thinking (reasoning) model for this chat.
+NOTICE (model): If this chat shows no thinking/reasoning model option, the
+request above was placed in the prompt instead. Prompt requests are
+best-effort, not guaranteed. If planning output seems shallow, stop, start a
+fresh chat with the thinking option enabled, and re-paste — never continue a
+weak plan chat and treat its output as final.
+
 Plan-only session (webplaybook/PLAN.md stage 1): do NOT create any
 repository, branch, commit, or site code. Follow PLAN.md §2 (docs system),
 §3 (question policy), §4 (exit gate).
@@ -46,7 +53,9 @@ licence + activity checked today and a DEPEND/ADAPT/STUDY/BUILD/REJECT
 verdict; rejected candidates stay listed.
 4. Write the complete file set as copyable markdown blocks
 (webplaybook/PLAN.md §2): docs/RESEARCH.md (evidence + comparables +
-reuse map + design direction/seed tokens + pre-written kill test),
+reuse map + design direction/seed tokens — applying any owner design
+inputs, captured good-CSS sites and owner-generated mockup images, per
+knowledge/owner-design-inputs.md — + pre-written kill test),
 docs/ROADMAP.md (phases 2-4 parts each, v1 ≈ 4-6, every "Done means"
 ends in green checks + preview URL, launch phase walks
 templates/launch-checklist.md), docs/DECISIONS.md (dated; waivers
@@ -54,16 +63,19 @@ separate), site-rule.md, site-prompt.md, README.md — all filled from
 templates. Sketch pages/sitemap/content schema inside phase records,
 never as code.
 5. Batch (B), one Summary, then STOP: plan approve/revise/hold? ·
-authorize the site repository (public/private · MIT/GPL-3.0)? · git
-author identity for the new repo? · site name + domain strategy? No repo,
-no code until I answer.
+confirm the Arena-connected repository as this site's product repo
+(license MIT/GPL-3.0 if not set — no repository is ever created here)? ·
+git author identity for this repo? · site name + domain strategy? No
+bootstrap, no code until I answer.
 ```
 
 ## P1 — bootstrap (stage 2)
 
 ```text
 Proceed only after I explicitly selected a direction and answered the
-plan gate. Before any site code, read the playbook at pinned commit
+plan gate. In the Arena-connected repository (the same repo all along —
+nothing is ever created here), before any site code, read the playbook at
+pinned commit
 [PLAYBOOK_SHA] and follow webplaybook/START.md: copy
 webplaybook/knowledge/ + webplaybook/templates/ as a frozen snapshot
 (provenance line in README.md, commit "Bootstrap web playbook snapshot

@@ -6,8 +6,8 @@ project.
 
 | I want to… | Paste this | You get |
 |---|---|---|
-| 📱 Build a **native Android app** from scratch | [common-prompt-app.md](common-prompt-app.md) | Plan chat → gate → repo → Kotlin + Compose starter (`templates/native-android/`) → one APK per phase |
-| 🌐 Build a **website** from scratch | [common-prompt-web.md](common-prompt-web.md) | Plan chat → gate → repo → live site, preview URL every phase, launch checklist |
+| 📱 Build a **native Android app** from scratch | [common-prompt-app.md](common-prompt-app.md) | Plan chat → gate → same connected repo → Kotlin + Compose starter (`templates/native-android/`) → one APK per phase |
+| 🌐 Build a **website** from scratch | [common-prompt-web.md](common-prompt-web.md) | Plan chat → gate → same connected repo → live site, preview URL every phase, launch checklist |
 | 🔁 Turn a **website into an app** — yours already exists, or you'll build it next | [common-prompt-web-to-app.md](common-prompt-web-to-app.md) | Site assessment → **you pick PWA or native with evidence** → conversion plan → installable result (store gates stay yours) |
 
 Prepare once, for all three:
@@ -21,4 +21,5 @@ Prepare once, for all three:
 
 Every path is plan-only first: research, the plan file set, one exit gate —
 **nothing is created until you answer the gate.** After bootstrap each
-project lives from its own repo files and never needs these prompts again.
+project lives from the connected repo's files and never needs these prompts
+again.

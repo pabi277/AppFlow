@@ -40,7 +40,8 @@ same muscle memory, web-shaped.
 
 Full policy: [PLAN.md](PLAN.md) §3. Three classes:
 
-- **GATE — always ask, never act without an explicit yes:** repo creation ·
+- **GATE — always ask, never act without an explicit yes:** confirming the
+  connected repo as the product repo ·
   site name + domain (permanent once publicized) · git author identity ·
   license if unfixed · PR / merge / `main` push / production deploy ·
   money in any form (domain purchase, paid hosting, paid tools) · DNS or

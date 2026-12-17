@@ -30,7 +30,8 @@ and `knowledge/` before any app code exists.
   addresses into app templates or new app repositories; keep committer identity
   owner-approved.
 - For each app, the agent researches 3–5 evidence-backed options; the owner
-  selects or refines one before any app repo or code is created.
+  selects or refines one before the connected repo is bootstrapped or any
+  app code is written.
 - Reuse first: the agent researches open source before building anything
   (knowledge/reuse-first.md) — verified libraries, official samples, and
   studied patterns before hand-written code; every reuse verdict and shipped

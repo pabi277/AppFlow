@@ -34,7 +34,8 @@
 
 ## 3. Questions — ask less, gate always
 
-**GATE — always ask; never act without an explicit yes:** repo creation ·
+**GATE — always ask; never act without an explicit yes:** confirming the
+connected repo as the product repo ·
 site name + domain · git author identity · license if unfixed · PR ·
 merge · `main` push · production deploy · domain purchase · DNS or
 registrar changes · analytics/tracker install · money in any form ·

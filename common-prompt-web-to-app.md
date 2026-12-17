@@ -29,6 +29,13 @@ Before pasting:
    `none yet — plan both`.
 
 ```text
+Model request: I want a thinking (reasoning) model for this chat.
+NOTICE (model): If this chat shows no thinking/reasoning model option, the
+request above was placed in the prompt instead. Prompt requests are
+best-effort, not guaranteed. If planning output seems shallow, stop, start a
+fresh chat with the thinking option enabled, and re-paste — never continue a
+weak plan chat and treat its output as final.
+
 Plan-only session — creates NO repository, branch, commit, app code, or
 store listing. Everything happens in chat and as plan files in this
 workspace. Never paste secrets, registrar/DNS logins, signing keystores,
@@ -137,10 +144,11 @@ NEW: one-line idea | "none yet — plan both"].
 Sketch screens, manifest values, and asset/data schemas inside phase
 records — never as code. Never modify the live site in this chat.
 
-5. Exit gate — ONE Summary batch and nothing else, then STOP (no repo,
-no code until I answer): plan approve / revise / hold? · authorize the
-repository work (which repo: the existing site repo or a new one ·
-public/private · MIT or GPL-3.0)? · which git author identity is
+5. Exit gate — ONE Summary batch and nothing else, then STOP (no repo
+work, no code until I answer): plan approve / revise / hold? · confirm
+which connected repository is the project's home (the existing site repo
+or another connected repo · license MIT or GPL-3.0 if not set — no
+repository is ever created here)? · which git author identity is
 designated? · package ID + signing owner (permanent once published —
 GATE) · store submission remains MY explicit command later, never
 automatic?

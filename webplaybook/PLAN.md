@@ -12,8 +12,14 @@
 | Stage | Chats | Creates | Ends with |
 |---|---|---|---|
 | **1 · PLAN** | exactly one (P0) | research + plan docs as chat deliverables | one exit Summary gate (§4), then stop |
-| **2 · EXECUTE** | one per phase | the site repo (phase 0), then one working increment per chat | green checks + **deployed preview URL** + docs updated + report; merge gate in [RULES](RULES.md) |
+| **2 · EXECUTE** | one per phase | bootstrap of the connected repo (phase 0), then one working increment per chat | green checks + **deployed preview URL** + docs updated + report; merge gate in [RULES](RULES.md) |
 
+- **One connected repo, never a new one mid-flow.** The owner connects the
+  repository the site lives in before work starts (an empty/new repo the
+  owner created, or the repo already holding the site). The plan chat
+  creates nothing; stage 2 bootstraps and every phase runs **in that same
+  connected repository**. No step anywhere authorizes creating a repository —
+  if no repo is connected, the agent stops and asks the owner to connect one.
 - No repository, no site code, no domain purchase, no DNS/hosting action
   in the plan chat.
 - After the owner picks a direction, research the **2–3 closest live
@@ -90,9 +96,10 @@ policy" — same mechanics as AppFlow:
 
 ### GATE — always ask; never act without an explicit yes
 
-- create the site repository (visibility + license)
+- confirming the Arena-connected repository as this site's product repo
+  (license if not already fixed)
 - site name + domain — permanent once publicized
-- git author identity designated for the new repo
+- git author identity designated for this repo
 - license choice (MIT or GPL-3.0) if not already fixed
 - open a PR · merge · push to `main` · production deploy · tag ·
   dispatch a paid/destructive workflow
@@ -132,13 +139,14 @@ taste with an obvious default.
 ## 4. The plan chat's exit gate (one Summary, then stop)
 
 1. Plan: approve / revise / hold?
-2. Authorize creating the site repository? (public/private · MIT/GPL-3.0)
-3. Which git author identity is designated for the new repo?
+2. Confirm the Arena-connected repository as this site's product repo?
+   (license MIT/GPL-3.0 if not yet set — no repository is ever created here)
+3. Which git author identity is designated for this repo?
 4. Site name + domain strategy (subdomain now / buy later — purchase is
    its own money gate when it happens)?
 
 The DECIDE-ONCE batch is asked earlier in the same chat — not at this
-gate. Then stop. No repo, no code until the owner answers this gate.
+gate. Then stop. No bootstrap, no code until the owner answers this gate.
 
 ## 5. Phase chats (one phase per chat, preview URL every time)
 

@@ -39,8 +39,9 @@ multiple ad-driven or paid mechanics.
   evidence on user need, competitors/reviews, owner advantage, four-week
   offline-first scope, monetization, privacy, and policy risks.
 - Compare and recommend; do not decide for the owner. The owner may choose,
-  combine, or refine an option. Do not create an app repository or write app
-  code until the owner explicitly selects a researched direction.
+  combine, or refine an option. Do not bootstrap the connected repository
+  or write app code until the owner explicitly selects a researched
+  direction.
 - After the owner selects an app direction, research its 2–3 closest Google
   Play comparables in the India storefront, cite listings/search phrase/date/
   evidence limits, and recommend a free app from its official listing for the
@@ -73,7 +74,8 @@ multiple ad-driven or paid mechanics.
 
 Full policy: [PLAN.md](PLAN.md) §3. Three classes:
 
-- **GATE — always ask, never act without an explicit yes:** repo creation,
+- **GATE — always ask, never act without an explicit yes:** confirming the
+  connected repo as the product repo,
   app name + package ID, git author identity, license if unfixed, PR / merge /
   `main` push / release / publish / deploy / Play submission, money, legal or
   tax actions, waiving a law above, changing a recorded decision. One Summary

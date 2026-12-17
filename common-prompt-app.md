@@ -16,11 +16,19 @@ Before pasting:
 3. Replace `[AREA, IF ANY]` with a domain (e.g. "mess bills, hostels,
    students") — or delete that sentence to let research roam free.
 
-After the exit gate is answered, the app gets its own repo with `rule.md`,
-`prompt.md`, and `docs/` — and **never needs this file again**. Every later
-chat starts from that repo's own `prompt.md`.
+After the exit gate is answered, the plan docs and bootstrap land in the
+**Arena-connected repository** (`rule.md`, `prompt.md`, `docs/`) — no
+repository is ever created mid-flow — and **never needs this file again**.
+Every later chat starts from that repo's own `prompt.md`.
 
 ```text
+Model request: I want a thinking (reasoning) model for this chat.
+NOTICE (model): If this chat shows no thinking/reasoning model option, the
+request above was placed in the prompt instead. Prompt requests are
+best-effort, not guaranteed. If planning output seems shallow, stop, start a
+fresh chat with the thinking option enabled, and re-paste — never continue a
+weak plan chat and treat its output as final.
+
 Plan-only session — creates NO repository, branch, commit, or app code.
 Everything happens in chat and as plan files in this workspace. Never paste
 secrets, account IDs, tester contacts, or real ad IDs.
@@ -32,6 +40,7 @@ templates/native-android/README.md, knowledge/native-android.md,
 knowledge/niche-method.md, knowledge/reuse-first.md,
 knowledge/open-source-references.md, knowledge/app-engineering.md,
 knowledge/ui-reference-site.md, knowledge/pre-launch-security-audit.md,
+knowledge/owner-design-inputs.md,
 and knowledge/web-ui-references.md — and follow PLAN.md stage 1 exactly. That
 commit is the pinned playbook for this app.
 
@@ -90,7 +99,9 @@ reachable:
      everything from scratch;
    - docs/UI-REFERENCE.md — from templates/docs-system/UI_REFERENCE.md:
      the chosen UI reference stack (knowledge/web-ui-references.md §7,
-     default A; DECIDE-ONCE with the design direction), every screen +
+     default A; DECIDE-ONCE with the design direction; apply any owner
+     design inputs — captured good-CSS sites, owner-generated mockup
+     images — per knowledge/owner-design-inputs.md), every screen +
      state listed, token placeholders, empty mapping table. Do NOT build
      the site in this plan chat — Phase 0 builds it, I approve it in chat,
      and tokens freeze before any app UI code (knowledge/ui-reference-site.md);
@@ -114,9 +125,10 @@ reachable:
    the roadmap and final Play checklist.
 Sketch screens and the asset/data schema inside phase records — never as code.
 
-5. Exit gate — ONE Summary batch and nothing else, then STOP (no repo, no
-code until I answer): plan approve / revise / hold? · authorize creating the
-app repository (public or private · MIT or GPL-3.0)? · which git author
-identity is designated for the new repo? · working name + package ID
+5. Exit gate — ONE Summary batch and nothing else, then STOP (no bootstrap,
+no code until I answer): plan approve / revise / hold? · confirm the
+Arena-connected repository as this app's product repo (license MIT or
+GPL-3.0 if not yet set — no repository is ever created here)? · which git
+author identity is designated for this repo? · working name + package ID
 (package ID is permanent once published)?
 ```

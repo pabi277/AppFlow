@@ -58,10 +58,11 @@ Canonical sources (read them; this skill only orchestrates):
    `prompt.md`, `README.md` — all from `templates/`. Sketch screens and
    schemas inside phase records, never as code.
 7. **Exit gate — batch (B), one Summary, then STOP:** plan
-   approve/revise/hold? · authorize creating the app repository
-   (public/private · MIT/GPL-3.0)? · which git author identity for the new
-   repo? · working name + package ID (permanent once published)? No repo and
-   no code exist until the owner answers.
+   approve/revise/hold? · confirm the Arena-connected repository as the
+   app's product repo (license MIT/GPL-3.0 if not set — no repository is
+   ever created here)? · which git author identity for this
+   repo? · working name + package ID (permanent once published)? No
+   bootstrap and no code exist until the owner answers.
 
 ## Stop conditions
 

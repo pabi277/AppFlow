@@ -29,7 +29,7 @@
 ## 3. Questions — ask less, gate always
 
 **GATE — always ask; never act without an explicit yes:**
-repo creation · app name + package ID (permanent once published) ·
+confirming the connected repo as the product repo · app name + package ID (permanent once published) ·
 git author identity · license if unfixed · PR · merge · `main` push ·
 release · publish · deploy · Play submission · money in any form ·
 legal/tax/store-account actions · tester personal data · waiving a law of

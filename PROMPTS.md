@@ -11,6 +11,13 @@ or recorded once and never re-asked.
 ## P0 — plan-only first chat (research + plan docs)
 
 ```text
+Model request: I want a thinking (reasoning) model for this chat.
+NOTICE (model): If this chat shows no thinking/reasoning model option, the
+request above was placed in the prompt instead. Prompt requests are
+best-effort, not guaranteed. If planning output seems shallow, stop, start a
+fresh chat with the thinking option enabled, and re-paste — never continue a
+weak plan chat and treat its output as final.
+
 Plan-only session (PLAN.md stage 1): do NOT create any repository, branch,
 commit, or app code. Follow AppFlow's PLAN.md §2 (docs system), §3 (question
 policy) and §4 (exit gate). Do not paste secrets, account IDs, tester
@@ -56,7 +63,9 @@ candidate with licence + activity checked today and a DEPEND/ADAPT/STUDY/
 BUILD/REJECT verdict; price the roadmap on reuse),
 docs/UI-REFERENCE.md from templates/docs-system/UI_REFERENCE.md (chosen
 reference stack — knowledge/web-ui-references.md §7, default A, a
-DECIDE-ONCE with the design direction; every screen+state listed; do NOT
+DECIDE-ONCE with the design direction; apply any owner design inputs —
+captured good-CSS sites and owner-generated mockup images — per
+knowledge/owner-design-inputs.md; every screen+state listed; do NOT
 build the site in this plan chat — Phase 0 builds it, I approve it in
 chat, tokens freeze before any app UI code,
 knowledge/ui-reference-site.md), docs/ROADMAP.md
@@ -77,9 +86,10 @@ workspace, gitignore `design/private-play-reference/` before copying and
 verify with `git check-ignore`. Ensure rule.md and roadmap capture the
 pre-launch security-review rules.
 4. Batch (B), the exit Summary and nothing else (PLAN.md §4): plan
-approve/revise/hold · authorize repo creation (public/private, MIT/GPL-3.0) ·
-git author identity · working name + package ID. Then stop. No repo and no
-code until I answer.
+approve/revise/hold · confirm the Arena-connected repo as the app's product
+repo (license MIT/GPL-3.0 if unfixed — no repository is ever created here) ·
+git author identity · working name + package ID. Then stop. No bootstrap and
+no code until I answer.
 ```
 
 ## P1 — research app options
@@ -117,12 +127,12 @@ plausible monetization (without revenue promises), and a measurable kill test.
 
 Rank the options in a comparison table and recommend the strongest one or two
 with evidence. Do not choose for the owner: invite them to select, combine, or
-refine an option, then stop. Do not create an app repository or write app code
+refine an option, then stop. Do not bootstrap the connected repo or write app code
 until the owner explicitly chooses a researched direction. If evidence is too
 thin, say what to inspect next instead of inventing demand.
 ```
 
-## P2 — repo initialization
+## P2 — bootstrap the connected repo
 
 ```text
 Change-control: use only the assigned session branch. Never create/switch
@@ -142,10 +152,11 @@ Do not merge, release, publish, deploy, or dispatch an expensive/destructive
 workflow without explicit authorization for that action. A code request,
 branch push, or green CI is not authorization; stop at the approval gate.
 Proceed only after the owner explicitly selects one of the researched app
-options. If no option has been selected, stop before creating a repo or code.
+options. If no option has been selected, stop before bootstrapping.
 Before app code, read https://github.com/pabi277/AppFlow at pinned commit
-[PLAYBOOK_SHA] and follow its START.md. Copy templates/ and knowledge/ into
-this new repo as frozen files, add the provenance line to README.md, and commit
+[PLAYBOOK_SHA] and follow its START.md. In the Arena-connected repository,
+copy templates/ and knowledge/ as frozen files, add the provenance line to
+README.md, and commit
 that snapshot first. Then commit the plan chat's docs/ files (RESEARCH, ROADMAP,
 DECISIONS, from templates/docs-system/) as "Plan docs" before any app code.
 Then fill templates/readme-app.md as README.md, choose
