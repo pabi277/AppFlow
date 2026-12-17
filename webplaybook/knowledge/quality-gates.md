@@ -5,7 +5,8 @@
 > the owner's eyes — a *look*, not a test the phase waits for. The final
 > hands-on pass happens once, at the launch gate. Defaults below run in
 > `templates/deploy-pages.yml`; each is replaceable but the **coverage**
-> is not. Checked 2026-12-08.
+> is not. Checked 2026-12-08. One gate is agent-run rather than CI —
+> the Visual Pass (§6) — because CI cannot judge how something looks.
 
 ## 1. The gate table (every push)
 
@@ -90,6 +91,41 @@ otherwise, these are the vetted substitutes (all active, licence noted):
 - 0 broken internal links · 0 serious/critical axe violations ·
   Lighthouse ≥ 90 performance on key pages · budgets green ·
   HTTPS-only · mobile-usable at 360 px.
-- "Delight" is not a gate; correctness, speed, access, and honesty are.
+- **Visual Pass green (§6) on every UI phase** — the phase's UI scored
+  ≥7 on each dimension and ≥40/50 overall against the approved design.
+- "Delight" beyond the approved design is not a gate; correctness, speed,
+  access, honesty, and **craft against the approved design** are.
 - Anything not provable in this file is either a launch-gate look or a
   recorded non-goal — never a silent gap.
+
+## 6. Visual-quality gate — the Visual Pass (agent-run, every UI phase)
+
+CI proves correctness; it cannot see what a human feels (§3). But
+"delight is not a gate" left a real hole: a consistently ugly site passed
+every check above. The Visual Pass closes it **without** pretending CI
+can judge beauty — it is deliberately agent-run, not a CI row.
+
+- **When:** every phase that ships UI, before its "Done means" may be
+  claimed — alongside green CI, never replacing it.
+- **Yardstick:** the phase's approved design target — the frozen tokens,
+  the reference site, and any owner mockups
+  (`knowledge/owner-design-inputs.md`). Scoring is against **this
+  project's approved design**, not generic taste.
+- **Score five dimensions 1–10:** spacing & alignment · colour/token
+  adherence (zero off-palette values) · typography hierarchy · component
+  consistency (one visual language; no unstyled/default-looking
+  elements) · state completeness & finish (loading/empty/error/
+  dark/large-font styled, not bare).
+- **Pass:** every dimension ≥ 7 **and** total ≥ 40/50. Fail → the phase
+  is not done: fix, re-score. Scores plus the top findings go in
+  `docs/phases/NN-<slug>.md` — auditable numbers, not vibes.
+- **Engine:** the bundled `pbakaus/impeccable` critique skill
+  (playbook `plugins/registry.md`) when the plugin set is loaded; the
+  rubric above is the standard either way. Where a browser or screenshot
+  tool exists, score the **rendered** page; otherwise score the built
+  output and code against the design spec — never the author's
+  intentions.
+- **Owner override:** taste disputes are the owner's call; an override is
+  recorded in `docs/DECISIONS.md`, never silent.
+- Established 2026-12-17 as an agent decision (reversible on owner
+  objection).

@@ -193,7 +193,11 @@ Each phase chat ends with **all** of:
 
 1. every part of the phase implemented; its "Done means" cell in `ROADMAP.md`
    is the acceptance test, and no feature outside this phase may be added;
-2. CI green, and the run's **`app-progress-apk` artifact downloadable** — the
+2. CI green, the **Visual Pass** scored for this phase's UI (five
+   dimensions ≥7 each, ≥40/50 against the frozen reference —
+   `knowledge/fast-quality-no-device.md` §1; fail → fix, re-score; scores
+   in the phase record), and the run's **`app-progress-apk` artifact
+   downloadable** — the
    owner can sideload it and see this phase's increment (it is progress, not a
    release);
 3. `docs/phases/NN-<slug>.md` written (including a line on **what the APK

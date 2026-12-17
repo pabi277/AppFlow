@@ -174,8 +174,11 @@ Each phase chat ends with **all** of:
 7. and a stop at the merge gate.
 
 Quality is proven without a human clicking around: the phase's **checks
-gate** (`knowledge/quality-gates.md` — links, HTML validity, budgets) is
-part of "Done means". The owner's look at the preview URL is a look, not
+gate** (`knowledge/quality-gates.md` — links, HTML validity, budgets) and
+the **Visual Pass** (same file §6 — this phase's UI scored ≥7 on each of
+five dimensions and ≥40/50 overall against the approved design; scores in
+the phase record; fail → fix, re-score) are part of "Done means". The
+owner's look at the preview URL is a look, not
 a test the phase waits for; the final hands-on pass happens once, at the
 launch gate.
 

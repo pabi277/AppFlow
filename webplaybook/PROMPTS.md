@@ -109,10 +109,14 @@ phase record with its "Reused" verdicts; log newly shipped licences in
 DECISIONS.md.
 Update docs with the code: phase status in ROADMAP.md, write
 docs/phases/NN-<slug>.md from templates/docs-system/PHASE_RECORD.md
-(including what the preview URL shows), log decisions, and update
+(including what the preview URL shows and this phase's Visual Pass scores),
+log decisions, and update
 site-prompt.md in the same commit. Commit and push the session branch,
-get CI green (knowledge/quality-gates.md — links, validity, budgets; no
-human device test gates a phase), and confirm the preview deployment for
+get CI green and the Visual Pass (knowledge/quality-gates.md — links,
+validity, budgets; plus §6: score this phase's UI against the approved
+design, five dimensions ≥7 each and ≥40/50, scores in the phase record;
+fail → fix, re-score; no human device test gates a phase), and confirm the
+preview deployment for
 this branch is live with the new content. Then report run id, tip sha,
 preview URL, and what is now visible — then PRINT THE NEXT-CHAT PROMPT IN
 THIS CHAT as one fully-filled copyable block (next phase, its parts and
