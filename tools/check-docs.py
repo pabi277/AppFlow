@@ -10,6 +10,8 @@ Checks the invariants the playbook's own laws rely on:
   3b. continuation prompts (next-chat block, prompt.md, site-prompt.md)
       open with the model-request notice;
   4. no stale "create a new repository" gate wording survives;
+  4b. the law-15 45-minute watchdog names its address at every chat
+      entry point (launchers, continuation prompts, rules, connections);
   5. canonical knowledge files exist.
 
 Run: python3 tools/check-docs.py   (exit 0 = clean, 1 = findings)
@@ -122,6 +124,31 @@ for md in sorted(ROOT.rglob("*.md")):
     for phrase in STALE:
         if phrase in text:
             fail(f"stale wording {phrase!r} in {rel}")
+
+# 4b. the 45-minute watchdog (law 15) names its address where chats start
+WATCHDOG_ADDR = "chakraborttypabi2772006@gmail.com"
+WATCHDOG_FILES = [
+    "RULES.md",
+    "webplaybook/RULES.md",
+    "PROMPTS.md",
+    "common-prompt-app.md",
+    "common-prompt-web.md",
+    "common-prompt-web-to-app.md",
+    "webplaybook/PROMPTS.md",
+    "webplaybook/common-prompt.md",
+    "templates/next-chat-prompt.md",
+    "templates/prompt-app.md",
+    "templates/rule-app.md",
+    "webplaybook/templates/site-prompt.md",
+    "webplaybook/templates/site-rule.md",
+    "CONNECTIONS.md",
+]
+for path in WATCHDOG_FILES:
+    text = (ROOT / path).read_text(encoding="utf-8", errors="replace")
+    if WATCHDOG_ADDR not in text:
+        fail(f"missing watchdog address: {path}")
+    if "45 min" not in text:
+        fail(f"missing 45-minute watchdog wording: {path}")
 
 # 5. canonical knowledge files exist
 for canonical in ("knowledge/visual-pass.md", "knowledge/owner-design-inputs.md"):

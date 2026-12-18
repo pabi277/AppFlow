@@ -30,7 +30,7 @@ of the repo.
 - Dry-run the full path once: plan chat → gate → bootstrap → one phase →
   launch checklist, against a scratch site, and fix whatever friction the
   dry run exposes.
-- Re-read the 14 laws for drift against AppFlow's RULES (numbering is
+- Re-read the 15 laws for drift against AppFlow's RULES (numbering is
   meant to mirror it); keep each law unchanged unless the owner decides
   otherwise.
 - Refresh `PURPOSE.md` policy-source links (search spam policies, consent

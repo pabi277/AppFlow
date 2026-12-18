@@ -56,6 +56,14 @@ anything already answered in chat or docs · taste with an obvious default.
 
 ## 4. Work cycle — one phase per chat
 
+**Time watchdog (law 15):** note this chat's start time at the first
+message; whenever it passes 45 minutes — at any checkpoint — compose and
+send ONE email via the connected Gmail to
+`chakraborttypabi2772006@gmail.com` — subject `[AppFlow] chat over 45 min —
+<what this chat is>`, body: what's done, what's in flight, what's next,
+where to resume. Pre-authorized by this law, not a GATE; once per chat;
+then continue.
+
 1. Verify state first: `git status`, `git log`, PRs, CI runs. Trust the
    repository, not memory.
 2. Evidence before hypothesis: `file:line` reads (and Lighthouse/gate

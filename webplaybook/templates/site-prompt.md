@@ -36,6 +36,10 @@ weak chat and treat its output as final.
   (≤4) naming the gate; DECIDE-ONCE answers live in `docs/DECISIONS.md`
   and are never re-asked; everything else is researched or logged as an
   agent decision.
+- **Time watchdog (law 15):** note this chat's start time; if it passes
+  45 minutes, compose and send ONE email via the connected Gmail to
+  chakraborttypabi2772006@gmail.com — status + resume point.
+  Pre-authorized by law 15 — not a GATE; once per chat.
 - One phase per chat; its "Done means" cell is the acceptance test;
   nothing outside it. Reuse scan before building
   (`knowledge/reuse-web.md`); licences logged in `docs/DECISIONS.md`.

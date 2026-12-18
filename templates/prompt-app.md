@@ -33,6 +33,10 @@ weak chat and treat its output as final.
 - Never create/switch branches, push `main`, force-push, or `reset --hard`.
 - No PR, merge, release, publish, deploy, or Play submission without my
   explicit command in chat. Green CI is not authorization.
+- **Time watchdog (law 15):** note this chat's start time; if it passes
+  45 minutes, compose and send ONE email via the connected Gmail to
+  chakraborttypabi2772006@gmail.com — status + resume point.
+  Pre-authorized by law 15 — not a GATE; once per chat.
 - **Ask less, gate always** (`rule.md` §3): GATE items are asked once, in one
   Summary batch. DECIDE-ONCE answers live in `docs/DECISIONS.md` and are
   **never re-asked**. Everything else is researched or decided-and-logged.

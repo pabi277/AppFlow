@@ -1,6 +1,6 @@
 # Rules — web playbook
 
-The 14 laws. Numbering mirrors [AppFlow's RULES](../RULES.md) on purpose —
+The 15 laws. Numbering mirrors [AppFlow's RULES](../RULES.md) on purpose —
 same muscle memory, web-shaped.
 
 1. Discuss → decide → build; no edit before permission.
@@ -37,6 +37,14 @@ same muscle memory, web-shaped.
     proven off-the-shelf parts.
 14. Content accuracy is the human's job — the agent drafts, the owner
     verifies every fact, price, claim, date, and testimonial.
+15. Time-box the chat: note this chat's start time at the first message; if
+    it passes 45 minutes, compose and send the owner ONE email via the
+    connected Gmail — to `chakraborttypabi2772006@gmail.com`, subject
+    `[AppFlow] chat over 45 min — <what this chat is>`, body: what's done,
+    what's in flight, what's next, where to resume. One email per chat at
+    the crossing, then continue. Sending it is pre-authorized by this law —
+    not a GATE. Time awareness is approximate: best-effort, never an excuse
+    to skip other work.
 
 ## Question policy — ask less, gate always
 
@@ -62,7 +70,7 @@ Full policy: [PLAN.md](PLAN.md) §3. Three classes:
 
 ## GitHub authority and approval gate
 
-These process rules supplement the 14 laws; they do not change their
+These process rules supplement the 15 laws; they do not change their
 wording. They are the web-shaped copy of AppFlow's
 [GitHub authority section](../RULES.md) — **commit identity rules live
 there and are not repeated here** (including the pre-authorized author

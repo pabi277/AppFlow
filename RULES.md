@@ -22,6 +22,14 @@
 12. Docs ride with code: every app repo keeps a short DECISIONS log.
 13. No backend unless the niche proves it; offline-first default.
 14. Content accuracy is the human's job (agent accelerates, owner verifies).
+15. Time-box the chat: note this chat's start time at the first message; if
+    it passes 45 minutes, compose and send the owner ONE email via the
+    connected Gmail — to `chakraborttypabi2772006@gmail.com`, subject
+    `[AppFlow] chat over 45 min — <what this chat is>`, body: what's done,
+    what's in flight, what's next, where to resume. One email per chat at
+    the crossing, then continue. Sending it is pre-authorized by this law —
+    not a GATE. Time awareness is approximate: best-effort, never an excuse
+    to skip other work.
 
 ## Policy checkpoint
 
@@ -91,7 +99,7 @@ Full policy: [PLAN.md](PLAN.md) §3. Three classes:
 
 ## GitHub authority and approval gate
 
-These process rules supplement the 14 laws above; they do not change their
+These process rules supplement the 15 laws above; they do not change their
 wording. They adapt the owner-approval rules in CodeC's [`rule.md` §§2–4](https://github.com/pabi277/CodeC/blob/5cbc1c0a394b810e22928d247649ee2c2cb1bba3/rule.md)
 and its [README contributor guidance](https://github.com/pabi277/CodeC/blob/5cbc1c0a394b810e22928d247649ee2c2cb1bba3/README.md),
 checked on 2026-10-10 at CodeC main commit
