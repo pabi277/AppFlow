@@ -14,7 +14,7 @@ reachable.
 ## Read in this order
 
 1. [PURPOSE.md](PURPOSE.md) — mission, constraints, anti-goals, money rules
-2. [RULES.md](RULES.md) — the 14 laws, GitHub authority, approval gates
+2. [RULES.md](RULES.md) — the 15 laws, GitHub authority, approval gates
 3. [PLAN.md](PLAN.md) — the two-stage law, docs system, question policy,
    phase chats (plan-only first chat; one phase per chat; every phase ends
    with a deployed preview URL)

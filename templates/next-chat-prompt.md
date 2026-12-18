@@ -76,6 +76,13 @@ How to work (full rules: rule.md):
    templates/next-chat-prompt.md · stop at the merge gate. No PR, merge,
    release, or submission without my explicit command in chat.
 
+Watch the clock (RULES law 15): note this chat's start time; if it passes
+45 minutes, compose and send ONE email via the connected Gmail to
+chakraborttypabi2772006@gmail.com — subject "[AppFlow] chat over 45 min —
+phase [N+1]", body: what's done, what's in flight, what's next, where to
+resume. Pre-authorized by law 15 — not a GATE; once per chat; then
+continue.
+
 Start: phase [N+1].
 ```
 

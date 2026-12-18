@@ -33,6 +33,13 @@ best-effort, not guaranteed. If planning output seems shallow, stop, start a
 fresh chat with the thinking option enabled, and re-paste — never continue a
 weak plan chat and treat its output as final.
 
+Time watchdog (RULES law 15): note this chat's start time now; if it
+passes 45 minutes, compose and send ONE email via the connected Gmail to
+chakraborttypabi2772006@gmail.com — subject "[AppFlow] chat over 45 min —
+<topic>", body: what's done, what's in flight, what's next, where to
+resume. Pre-authorized by law 15 — not a GATE; once per chat; then
+continue.
+
 Plan-only session — creates NO repository, branch, commit, or site code.
 Everything happens in chat and as plan files in this workspace. Never paste
 secrets, registrar logins, DNS API tokens, or private analytics IDs.

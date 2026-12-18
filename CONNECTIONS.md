@@ -24,7 +24,8 @@ bootstrap (it lives next to PLAN.md / RULES.md, not in `knowledge/` or
 2. **Connectors are tools, not permission.** PR/merge/push to main/release/
    deploy production/submit to Play/mail the owner/share externally — all
    remain GATE actions in [PLAN.md](PLAN.md) §3. An app being connected does
-   not make its actions allowed.
+   not make its actions allowed. The one named exception: the law-15
+   **45-minute chat watchdog** email (below) is pre-authorized.
 3. **Phase reports never invent facts.** Facts (CI run ids, APK/preview URLs,
    deploy ids, versions) are read from the service or the repo by the change
    that needs them — never guessed, never carried over from memory.
@@ -182,6 +183,7 @@ from memory.
 | | Vercel (web track) | A branch/PR preview URL per phase — the owner opens it instead of waiting for the merge | Deploy of `main` stays GATE; branch previews are the phase artifact |
 | | Google Sheets | Phase/roadmap progress mirror (mirror of the roadmap row status) | Owner-approved; mirror only |
 | **PHASE end** | Gmail | Drafted phase-end/launch notification (owner sends — we never send mail unasked) | Owner sends or the draft is discarded |
+| **Any stage (chat watchdog)** | Gmail | Law 15: when any chat passes 45 minutes, ONE status email to `chakraborttypabi2772006@gmail.com` (done / in flight / next / resume point) | Pre-authorized by law 15 — the one mail sent without asking |
 | | Google Docs | Owner-facing phase summary (mirror of the phase record) | Owner-approved; mirror only |
 | | Google Sheets | Approved register row (mirror of `APP_LIST.md`) and/or metrics row | Owner-approved; mirror only |
 | | Slides / Notion / Linear | Milestone demo / cross-app triage (optional, only when the owner wants them) | Owner-approved create/share; never auto-shared |
@@ -211,7 +213,10 @@ from memory.
   but the frozen tokens live in GitHub (`docs/UI-REFERENCE.md`), never in
   Figma, and design exports never enter GitHub as screenshots.
 - **Gmail** — owner-facing notifications (phase-end, launch, release
-  readiness) as **drafts the owner sends**. Never send mail unasked.
+  readiness) as **drafts the owner sends**. Never send mail unasked —
+  except the one law-15 **45-minute chat watchdog** email, which is
+  pre-authorized (compose and send to the owner, status + resume point,
+  once per chat).
 - **Google Docs** — owner-facing briefs: the plan brief, phase summaries,
   launch briefs. Mirrors of the repo's docs; not trackers.
 - **Google Sheets** — glanceable mirrors of the register (`APP_LIST.md`)
