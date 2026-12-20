@@ -28,6 +28,13 @@ app templates or an app repository.
   stars/forks alone (popularity can be inflated; licence and recent activity
   decide). Re-check the watch list (e.g. agent-driven reverse-engineering
   tools) before promoting anything from it.
+- Re-check `knowledge/free-tier-service-discovery.md`: use the pinned
+  community index only for leads, and confirm provider terms from official
+  sources before refreshing any AppFlow recommendation.
+- Review the native and web motion rubrics
+  (`knowledge/motion-alive.md` and
+  `webplaybook/knowledge/motion-alive.md`) against current accessibility,
+  platform, and browser behavior; keep their thresholds and references aligned.
 - Verify every internal link and confirm the required files still exist.
 - Update `website/pages.json` for any added, renamed, or retitled document,
   and preview the site locally (`python3 -m http.server` from the repo root,

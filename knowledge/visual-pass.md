@@ -19,15 +19,23 @@
   the reference site, and any owner mockups
   (`knowledge/owner-design-inputs.md`). Scoring is against **this
   project's approved design**, not generic taste.
-- **Score five dimensions 1–10:**
+- **Score six dimensions 1–10:**
   1. **Spacing & alignment** — consistent scale, no arbitrary values;
   2. **Colour/token adherence** — zero off-palette values;
   3. **Typography hierarchy** — roles used correctly, scale respected;
   4. **Component consistency** — one visual language; no unstyled or
      default-looking elements;
   5. **State completeness & finish** — loading/empty/error/dark/
-     large-font styled, not bare.
-- **Pass:** every dimension ≥ 7 **and** total ≥ 40/50.
+     large-font styled, not bare;
+  6. **Motion & aliveness** — use the track-specific
+     `knowledge/motion-alive.md`: for web, ambient loops above the fold
+     (≥4 distinct), every overlay exits, ≥6 loop types, one narrative
+     entrance, feedback on every interactive element, and reduced-motion
+     honored; for Android, purposeful state/touch feedback, entry/exit
+     choreography, and platform animation-scale/reduced-motion behavior.
+     Score against the recorded motion personality (calm is not accidentally
+     still; web loop counts are not imposed on native UI).
+- **Pass:** every dimension ≥ 7 **and** total ≥ 48/60.
 - **Fail → the phase is not done:** fix, re-score. Scores plus the top
   findings go in `docs/phases/NN-<slug>.md` — auditable numbers, not
   vibes.
@@ -44,7 +52,7 @@
 
 ## Where it is recorded
 
-- Phase record (`docs/phases/NN-<slug>.md`): the five scores, the total,
+- Phase record (`docs/phases/NN-<slug>.md`): the six scores, the total,
   and what was fixed or waived.
 - Definition of done: `webplaybook/knowledge/quality-gates.md` §5 (web),
   `knowledge/fast-quality-no-device.md` §4 (app).

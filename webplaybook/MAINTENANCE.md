@@ -11,7 +11,9 @@ of the repo.
 - Re-check every dated claim in `knowledge/`: hosting free-tier terms and
   limits, deploy workflow action versions, Lighthouse/validator tooling
   names, SEO/consent guidance links. Update the claim **and** its check
-  date and source — never just the wording.
+  date and source — never just the wording. The
+  `ripienaar/free-for-dev` link in `hosting-deploy.md` is a discovery lead,
+  not a provider fact; verify current terms with official sources.
 - Open every link in `webplaybook/` (knowledge, templates, prompts);
   confirm internal targets still exist (`templates/docs-system/` included).
 - Re-verify `knowledge/reuse-web.md` candidates the way AppFlow's

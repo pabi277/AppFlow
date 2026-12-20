@@ -9,6 +9,39 @@ their own pin in the app's README provenance line; this table is the
 playbook-side ledger. Tag names (when the owner creates releases) follow
 `bootstrap-YYYY-MM-DD`.
 
+## v1.8 — 2026-12-20
+
+- **Motion & aliveness gate — sites must now *feel* alive**
+  (new `webplaybook/knowledge/motion-alive.md`): a measured audit
+  (five live sites vs playbook outputs) showed gate-perfect sites that
+  read as dead — 0 exits, 0 glow, one-shot reveals — because no gate
+  asked for motion. The file defines the motion contract
+  (transform/opacity, one easing, reduced-motion shutdown) plus eight
+  aliveness rules: ≥4 ambient loops above the fold, exits on every
+  overlay, ≥6 distinct loop types, one narrative entrance, feedback on
+  every control, static glow tokens, optional CSS-3D depth, motion
+  personality as DECIDE-ONCE.
+- **Visual Pass dimension 6 = Motion & aliveness**; thresholds move to
+  six dimensions — pass = each ≥7 **and** total ≥48/60
+  (`knowledge/visual-pass.md`, `webplaybook/knowledge/quality-gates.md`
+  §5–§6). The Android snapshot has a native motion rubric in
+  `knowledge/motion-alive.md`; the web snapshot applies its CSS-specific
+  companion. §5's "delight is not a gate" amended: aliveness is craft.
+- **Free-tier service discovery** (`knowledge/free-tier-service-discovery.md`):
+  `ripienaar/free-for-dev` is now treated as a community lead index only,
+  with official-provider verification and spend/privacy checks; no upstream
+  service descriptions are copied (no root licence was present at the
+  reviewed snapshot).
+- Templates wired additively: `site-rule.md` motion invariant ·
+  `site-prompt.md` digest line · `starter-index.html` ships alive
+  (reveal + IntersectionObserver + reduced-motion + noscript) ·
+  `launch-checklist.md` motion pass · `PLAN.md` motion direction in the
+  design benchmark · `common-prompt-app.md` reads the native motion guide,
+  the paired web launchers read the web contract · `owner-design-inputs.md`
+  Channel C (motion personality).
+- Record this release's full SHA in the registry after the commit is
+  pushed (existing pin flow unchanged).
+
 ## v1.7 — 2026-12-08
 
 - **Productized into three entry paths, three separate common prompts**

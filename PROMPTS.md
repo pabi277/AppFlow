@@ -400,8 +400,9 @@ update the repo's prompt.md (templates/prompt-app.md) in the same commit.
 Commit and push the session branch, get CI green (including the no-device
 quality gate in the frozen knowledge/fast-quality-no-device.md §1 — unit +
 screenshot + lint; no physical-device test gates a phase) and the Visual
-Pass (score this phase's UI against the frozen reference: five dimensions,
-≥7 each, ≥40/50 — knowledge/visual-pass.md; fail → fix, re-score), and
+Pass (score this phase's UI against the frozen reference: six dimensions,
+≥7 each, ≥48/60 — knowledge/visual-pass.md; dimension 6 = motion &
+aliveness per knowledge/motion-alive.md; fail → fix, re-score), and
 confirm the
 run's app-progress-apk artifact is uploaded (I must be able to download and
 sideload it to see this phase's progress). Then report the run id, tip sha,

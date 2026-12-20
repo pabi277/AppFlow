@@ -42,6 +42,11 @@ ads/billing), then once per phase for that phase's capability only.
 Time-box: ~30 minutes of searching per capability. If the scan is not done,
 the phase is not ready to code.
 
+A hosted service is not a source-code reuse candidate: when the capability
+needs a provider, use [`free-tier-service-discovery.md`](free-tier-service-discovery.md)
+for leads and the provider's own terms for facts. A free-tier listing never
+replaces the licence/activity scorecard for code or dependencies.
+
 1. **Name the capability in one sentence.** "Offline list→detail with
    search", not "the app". One sentence per search — vague searches return
    vague repos.

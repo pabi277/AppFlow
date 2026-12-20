@@ -18,6 +18,10 @@ deploy or DNS change without the owner's explicit command). Mark
 - [ ] Mobile look at 360 px on a real phone: no horizontal scroll, taps
       reachable, text readable without zoom.
 - [ ] HTTPS works, no mixed content, no console errors on key pages.
+- [ ] Motion pass (`knowledge/motion-alive.md`): ambient loops run on a
+      real phone, every overlay exits, ≥6 loop types, one narrative
+      entrance; with the OS reduce-motion ON the page still reads
+      fully — dated in the phase record.
 
 ## Content and honesty (owner)
 

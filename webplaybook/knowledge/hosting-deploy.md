@@ -4,7 +4,9 @@
 > Everything here assumes **zero spend** — any payment, domain purchase,
 > or plan upgrade is a money GATE, asked explicitly, never assumed.
 > Host terms change; verify at selection time and record the choice with
-> its date in `docs/DECISIONS.md`. Checked 2026-12-08.
+> its date in `docs/DECISIONS.md`. The hosting survey below was checked
+> 2026-12-17; the free-for.dev snapshot referenced here was reviewed
+> 2026-12-20.
 
 ## The default path (Tier 1–3, no backend)
 
@@ -85,6 +87,19 @@ hosting](https://fastero.com/blog/free-database-hosting) ·
 limits](https://socketjournal.com/render-free-tier-deploy/) ·
 [free backend hosting
 2026](https://snapdeploy.dev/blog/free-backend-hosting-2026-apis-servers).
+
+### Wider free-tier discovery — leads, never facts
+
+The community index [ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev/tree/05dd12875e34a3fe64a9811849bfe3e8f6801e3a)
+can surface candidates beyond this shortlist across hosting, APIs, CI,
+managed data, identity, monitoring, and other developer services. AppFlow
+reviewed that snapshot on 2026-12-20; it is a discovery pointer, not a
+provider's terms, a security review, or proof that an offer is still free.
+Use the relevant category to find leads, then verify pricing, limits,
+overages, region, commercial-use rights, privacy, and account/card
+requirements on the provider's own current pages. Record those sources and
+the check date in `docs/RESEARCH.md` and `docs/DECISIONS.md`. Never add a
+backend just because a free tier exists; cost exposure stays an owner GATE.
 
 ## Deploys and previews
 

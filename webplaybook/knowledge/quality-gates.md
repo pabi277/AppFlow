@@ -50,6 +50,9 @@ a real phone:
 - Forms (if any): submit, error, success — and the privacy promise
   matches reality.
 - Share a link: the card looks right (`discoverability.md`).
+- Motion on a real phone (`knowledge/motion-alive.md`): ambient loops
+  visibly run, every overlay exits, and with the OS reduce-motion
+  setting ON the page still reads completely — dated with the pass.
 
 Record the date and who did it in the launch phase record. One pass —
 not a device-lab; this playbook never claims devices are unnecessary,
@@ -92,9 +95,11 @@ otherwise, these are the vetted substitutes (all active, licence noted):
   Lighthouse ≥ 90 performance on key pages · budgets green ·
   HTTPS-only · mobile-usable at 360 px.
 - **Visual Pass green (§6) on every UI phase** — the phase's UI scored
-  ≥7 on each dimension and ≥40/50 overall against the approved design.
-- "Delight" beyond the approved design is not a gate; correctness, speed,
-  access, honesty, and **craft against the approved design** are.
+  ≥7 on each of six dimensions and ≥48/60 overall against the approved
+  design (dimension 6 = motion & aliveness, `knowledge/motion-alive.md`).
+- "Delight" beyond the approved design is not a gate — but **aliveness
+  is craft**: correctness, speed, access, honesty, motion, and **craft
+  against the approved design** are.
 - Anything not provable in this file is either a launch-gate look or a
   recorded non-goal — never a silent gap.
 
@@ -107,9 +112,10 @@ can judge beauty — it is deliberately agent-run, not a CI row.
 
 The canonical rubric lives in AppFlow's root `knowledge/visual-pass.md`
 (frozen into site repos at `knowledge/visual-pass.md` by the START.md
-snapshot): five dimensions scored 1–10 against the phase's approved
-design (frozen tokens, reference site, owner mockups) — **pass = every
-dimension ≥ 7 and total ≥ 40/50**; fail → the phase is not done, fix and
+snapshot): six dimensions scored 1–10 against the phase's approved
+design (frozen tokens, reference site, owner mockups; dimension 6 =
+motion & aliveness per `knowledge/motion-alive.md`) — **pass = every
+dimension ≥ 7 and total ≥ 48/60**; fail → the phase is not done, fix and
 re-score; scores plus top findings go in `docs/phases/NN-<slug>.md`.
 Run it before every UI phase's "Done means" may be claimed, alongside
 green CI; the bundled `pbakaus/impeccable` critique skill is the engine

@@ -123,7 +123,8 @@ site-prompt.md in the same commit. Commit and push the session branch,
 get CI green and the Visual Pass (knowledge/quality-gates.md — links,
 validity, budgets; plus knowledge/visual-pass.md: score this phase's UI
 against the approved
-design, five dimensions ≥7 each and ≥40/50, scores in the phase record;
+design, six dimensions ≥7 each and ≥48/60 (dimension 6 = motion &
+aliveness, knowledge/motion-alive.md), scores in the phase record;
 fail → fix, re-score; no human device test gates a phase), and confirm the
 preview deployment for
 this branch is live with the new content. Then report run id, tip sha,

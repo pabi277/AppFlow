@@ -113,6 +113,12 @@ then continue.
   verdict.
 - Kill fast: the pre-written kill test in `docs/RESEARCH.md` decides
   ship-next vs iterate vs retire; never rewrite it after seeing results.
+- Motion follows `knowledge/motion-alive.md`: transform/opacity only,
+  one easing, reduced-motion shutdown — plus the aliveness rules
+  (ambient loops above the fold, exits on every overlay, ≥6 loop types,
+  one narrative entrance, feedback on every control). The motion
+  personality (soft/calm ↔ cyber/loud) is a DECIDE-ONCE recorded in
+  `docs/DECISIONS.md`.
 - [site-specific invariants appended here as decided]
 
 ## 6. Definition of done (any change)

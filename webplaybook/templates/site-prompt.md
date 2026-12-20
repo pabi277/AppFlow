@@ -46,6 +46,9 @@ weak chat and treat its output as final.
 - Quality gate every push (`knowledge/quality-gates.md`): links,
   validity, budgets — no human device test gates a phase; the preview
   URL shows progress, it is not the test.
+- Motion/aliveness gate every UI phase (`knowledge/motion-alive.md`,
+  Visual Pass dimension 6): ambient loops alive above the fold, exits
+  on every overlay, ≥6 loop types, reduced-motion honored.
 - Content: I verify every fact, price, claim, and date before launch.
   Nothing invented ships.
 

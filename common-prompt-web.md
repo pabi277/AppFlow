@@ -48,6 +48,7 @@ webplaybook/knowledge/stack-choice.md,
 webplaybook/knowledge/reuse-web.md,
 webplaybook/knowledge/hosting-deploy.md,
 webplaybook/knowledge/quality-gates.md,
+webplaybook/knowledge/motion-alive.md,
 webplaybook/knowledge/discoverability.md,
 webplaybook/knowledge/security-privacy.md,
 webplaybook/knowledge/content-structure.md,
@@ -99,7 +100,9 @@ repo reachable:
      map, the design direction (reference sites + seed tokens, applying
      any owner design inputs — captured good-CSS sites and
      owner-generated mockup images — per knowledge/owner-design-inputs.md),
-     and the pre-written kill test;
+     a hosted-service review only where an observed need exists (provider
+     terms/limits/overage verified per hosting-deploy.md), and the
+     pre-written kill test;
    - docs/ROADMAP.md — numbered PHASES (2–4 parts each; count follows my
      time budget — short budget → fewer, bigger; default 9–12; very big
      projects more;

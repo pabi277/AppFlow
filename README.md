@@ -1,7 +1,7 @@
 # Phone-First Indie Playbook
 
 [![License: MIT + CC BY 4.0](https://img.shields.io/badge/license-MIT%20%2B%20CC%20BY%204.0-2ea44f)](LICENSE)
-[![Playbook](https://img.shields.io/badge/playbook-v1.7-0b6bcb)](CHANGELOG.md)
+[![Playbook](https://img.shields.io/badge/playbook-v1.8-0b6bcb)](CHANGELOG.md)
 [![GitHub Pages](https://img.shields.io/badge/site-GitHub%20Pages-brightgreen)](https://pabi277.github.io/AppFlow/website/)
 
 > **One source of truth for shipping Android apps and websites from a phone.**
@@ -109,6 +109,10 @@ To use a plugin:
   [knowledge/reuse-first.md](knowledge/reuse-first.md) with the verified
   catalogue in [knowledge/open-source-references.md](knowledge/open-source-references.md)
   and the build reference [knowledge/app-engineering.md](knowledge/app-engineering.md).
+- **Free-tier services:** [knowledge/free-tier-service-discovery.md](knowledge/free-tier-service-discovery.md)
+  uses free-for.dev as a lead index only; current provider terms decide.
+- **Web motion:** [webplaybook/knowledge/motion-alive.md](webplaybook/knowledge/motion-alive.md)
+  adds the motion contract and aliveness rubric to the web Visual Pass.
 - **Quality without device farms:** [knowledge/fast-quality-no-device.md](knowledge/fast-quality-no-device.md)
   — unit + screenshot + lint gates in CI, the next-chat prompt printed at
   every phase end.
@@ -122,9 +126,9 @@ To use a plugin:
 
 ## Verification
 
-112 markdown files with **zero broken links** · manifest matches disk
-exactly · site-snapshot simulations clean · all pages fetch and render
-live · workflows tested against the starter page · no secrets in content.
+121 markdown files with **zero broken links** · every website manifest path
+exists · site-snapshot simulations clean · all pages fetch and render live ·
+workflows tested against the starter page · no secrets in content.
 
 ## Contributing · Security · Maintenance
 

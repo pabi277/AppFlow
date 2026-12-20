@@ -44,8 +44,9 @@ Before anything else, read the public playbook
 https://github.com/pabi277/AppFlow at commit <SHA> — PLAN.md, START.md,
 RULES.md, PROMPTS.md (P0), templates/rule-app.md, templates/prompt-app.md,
 templates/native-android/README.md, knowledge/native-android.md,
-knowledge/niche-method.md, knowledge/reuse-first.md,
-knowledge/open-source-references.md, knowledge/app-engineering.md,
+knowledge/motion-alive.md, knowledge/niche-method.md, knowledge/reuse-first.md,
+knowledge/free-tier-service-discovery.md, knowledge/open-source-references.md,
+knowledge/app-engineering.md,
 knowledge/ui-reference-site.md, knowledge/pre-launch-security-audit.md,
 knowledge/owner-design-inputs.md,
 and knowledge/web-ui-references.md — and follow PLAN.md stage 1 exactly. That
@@ -102,8 +103,10 @@ reachable:
      base, ONE UI base sample, data/offline, ads/billing — per capability a
      verified candidate with licence + activity checked today, and a
      DEPEND / ADAPT / STUDY / BUILD / REJECT verdict; rejected candidates
-     stay listed with reasons). Price the roadmap on reuse, not on writing
-     everything from scratch;
+     stay listed with reasons); plus the hosted-service review only if an
+     observed need exists (`knowledge/free-tier-service-discovery.md`),
+     with current provider terms, limits, overage, and privacy evidence.
+     Price the roadmap on reuse, not on writing everything from scratch;
    - docs/UI-REFERENCE.md — from templates/docs-system/UI_REFERENCE.md:
      the chosen UI reference stack (knowledge/web-ui-references.md §7,
      default A; DECIDE-ONCE with the design direction; apply any owner

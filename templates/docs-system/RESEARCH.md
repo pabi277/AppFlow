@@ -39,6 +39,17 @@ screen composition.
 [Studied clean-room (reuse-first §4A): app/repo + date — behaviour taken,
 no code/assets copied. Rejected libraries stay listed here with reasons.]
 
+## Hosted service review (only when the product has an observed need)
+
+| Capability + evidence | Candidate | Official pricing/terms (checked UTC) | Free-tier limits, overage, card | Privacy/security/region | Verdict, reason, fallback |
+|---|---|---|---|---|---|
+| [Need, or "none"] | | | | | |
+
+Community indexes are discovery leads only; verify the selected provider's
+current terms, quotas, privacy/security details, and overage behavior from
+official sources. Record uncertainty honestly. A required card, paid upgrade,
+or billable overage is an owner money gate, not an implied default.
+
 ## Chosen direction
 
 [The owner's pick or refinement, with date. Chosen at the plan-chat gate — do
