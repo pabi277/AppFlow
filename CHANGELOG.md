@@ -183,3 +183,4 @@ Full 40-character SHAs, safe to pin in a new app's bootstrap.
 | 2026-12-08 | `d9908335bfae0e7d469f19368b8060194f276a60` | v1.5: web → app ladder + PWA/TWA templates |
 | 2026-12-08 | `47b948d174a4f87af69b4e8d91f8167e0fa7218e` | v1.6: native Android starter + toolchain knowledge |
 | 2026-12-08 | `f3c2d1c3addbf07fc0632b7384a63f078a59e602` | v1.7: three product paths + three common prompts |
+| 2026-12-20 | `87d1ba2259e7f554efb2045817e03a3f06f3522f` | v1.8: motion & aliveness + free-tier service discovery |
