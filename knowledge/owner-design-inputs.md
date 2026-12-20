@@ -112,3 +112,23 @@ the exact failure this file exists to prevent.
   reaches the gate, not whether the gate exists.
 - No new question batches: these channels are answers the owner chooses
   to give, exercised under the ask-less, gate-always policy (PLAN.md §3).
+
+## 5. Channel C — motion personality (aliveness)
+
+**Flow:** with a capture or mockups, the owner also says how the site
+should *feel* when it moves — a personality ("soft and calm" ↔ "loud and
+cyber") and optionally 1–2 animated reference sites whose motion
+character they like. Same ask-less policy: this is an answer the owner
+chooses to give, not a new question batch.
+
+**Agent procedure:**
+
+1. Record the personality verbatim, with date, as a DECIDE-ONCE in
+   `docs/DECISIONS.md` — it scopes `webplaybook/knowledge/motion-alive.md`
+   rule R8 and what Visual Pass dimension 6 scores against.
+2. From animated reference sites, extract clean-room motion notes only —
+   loop types, durations, where motion lives (environment vs component),
+   exit choreography — never code (Channel A steps 5–6 hygiene applies).
+3. A calm personality is not a low score: "soft/calm" sites still must
+   *move* (loops, exits, feedback) — stillness is the failure, not
+   volume. Score against the recorded personality, not generic taste.

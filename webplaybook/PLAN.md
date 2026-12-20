@@ -35,7 +35,11 @@
 - Design is benchmarked first: the owner approves a design direction
   (reference sites + tokens) **before** build phases, recorded in
   `docs/RESEARCH.md` — the web analog of AppFlow's UI-reference gate,
-  kept lighter because a static site has fewer screens.
+  kept lighter because a static site has fewer screens. The approved
+  direction also records a **motion direction**: the reference sites'
+  motion character and this site's motion personality (soft/calm ↔
+  cyber/loud), per `knowledge/motion-alive.md` — scored as Visual Pass
+  dimension 6.
 - The reference step also freezes **`docs/WEBSITE.md`** — the
   page-by-page spec: every page of the site described (purpose, content,
   key elements, SEO/AI notes). Every site built from this playbook ships
@@ -59,7 +63,7 @@ bootstrap):
 | `README.md` | what the site is (from `templates/site-readme.md`, provenance line kept) |
 | `site-rule.md` (repo root) | **the site's operating manual** — laws, merge gate, question policy, invariants, definition of done (self-contained; `templates/site-rule.md`) |
 | `site-prompt.md` (repo root) | **the self-contained continuation prompt** — pasted into the next chat, updated at every phase end (§6; `templates/site-prompt.md`) |
-| `docs/RESEARCH.md` | options + evidence with check dates, rejected options + reasons, the 2–3 comparable sites, the reuse map, the design direction/tokens, the pre-written kill test |
+| `docs/RESEARCH.md` | options + evidence with check dates, rejected options + reasons, the 2–3 comparable sites, the reuse map, hosted-service review if needed, the design direction/tokens + motion direction, the pre-written kill test |
 | `docs/ROADMAP.md` | numbered **phases** in execution order; one phase = one chat; status 📋 · 🚧 · ✅ · ❌ (keep the row) |
 | `docs/DECISIONS.md` | the dated decision log — the anti-re-ask register: owner decisions, law waivers, agent decisions, shipped licences |
 | `docs/WEBSITE.md` | the **page-by-page spec** — every page of the site, described (purpose, content, key elements, SEO/AI notes); required at the reference step |
@@ -181,8 +185,10 @@ Quality is proven without a human clicking around: the phase's **checks
 gate** (`knowledge/quality-gates.md` — links, HTML validity, budgets) and
 the **Visual Pass** (`knowledge/visual-pass.md` — this phase's UI scored
 ≥7 on each of
-five dimensions and ≥40/50 overall against the approved design; scores in
-the phase record; fail → fix, re-score) are part of "Done means". The
+six dimensions and ≥48/60 overall against the approved design —
+dimension 6 is motion & aliveness per `knowledge/motion-alive.md`;
+scores in the phase record; fail → fix, re-score) are part of "Done
+means". The
 owner's look at the preview URL is a look, not
 a test the phase waits for; the final hands-on pass happens once, at the
 launch gate.

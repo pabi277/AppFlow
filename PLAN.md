@@ -45,6 +45,8 @@
 - The plan chat also runs the **reuse scan** (`knowledge/reuse-first.md` §2)
   for the whole app — architecture base, ONE UI base sample, data, and
   ads/billing — so the roadmap is priced on reuse, not on writing everything.
+  If evidence justifies a hosted provider, record its offer and risks separately
+  using `knowledge/free-tier-service-discovery.md`; never infer free terms.
   Hand-building anything the scan has not covered is not planned work.
 - **UI is benchmarked, then designed on the web** (`knowledge/ui-reference-site.md`):
   after the app-direction pick, the owner receives 2–3 similar Play listings,
@@ -199,9 +201,10 @@ Each phase chat ends with **all** of:
 
 1. every part of the phase implemented; its "Done means" cell in `ROADMAP.md`
    is the acceptance test, and no feature outside this phase may be added;
-2. CI green, the **Visual Pass** scored for this phase's UI (five
-   dimensions ≥7 each, ≥40/50 against the frozen reference —
-   `knowledge/visual-pass.md`; fail → fix, re-score; scores
+2. CI green, the **Visual Pass** scored for this phase's UI (six
+   dimensions ≥7 each, ≥48/60 against the frozen reference —
+   `knowledge/visual-pass.md`; dimension 6 = motion & aliveness per
+   `knowledge/motion-alive.md`; fail → fix, re-score; scores
    in the phase record), and the run's **`app-progress-apk` artifact
    downloadable** — the
    owner can sideload it and see this phase's increment (it is progress, not a

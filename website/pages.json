@@ -114,8 +114,20 @@
   "nav": true
  },
  {
+  "path": "knowledge/free-tier-service-discovery.md",
+  "title": "Free-tier service discovery — a lead list is not proof",
+  "group": "Knowledge",
+  "nav": true
+ },
+ {
   "path": "knowledge/maintenance-cadence.md",
   "title": "Per-app maintenance cadence",
+  "group": "Knowledge",
+  "nav": true
+ },
+ {
+  "path": "knowledge/motion-alive.md",
+  "title": "Motion & aliveness — native Android track",
   "group": "Knowledge",
   "nav": true
  },
@@ -626,6 +638,12 @@
  {
   "path": "webplaybook/knowledge/hosting-deploy.md",
   "title": "Hosting and deploy — ₹0 by default, previews every phase",
+  "group": "Web playbook",
+  "nav": true
+ },
+ {
+  "path": "webplaybook/knowledge/motion-alive.md",
+  "title": "Motion & aliveness — the \"feel of alive\" contract (web track)",
   "group": "Web playbook",
   "nav": true
  },

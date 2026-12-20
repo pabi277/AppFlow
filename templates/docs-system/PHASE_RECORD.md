@@ -51,9 +51,9 @@ physical device never gates a phase; the one release-time device pass
 
 ## Visual Pass (UI phases only — knowledge/visual-pass.md)
 
-- Scores (each 1–10; pass = every ≥7 and total ≥40/50): spacing [ ] ·
+- Scores (each 1–10; pass = every ≥7 and total ≥48/60): spacing [ ] ·
   colour/tokens [ ] · typography [ ] · component consistency [ ] ·
-  state finish [ ] — **total [ ]/50**
+  state finish [ ] · motion & aliveness [ ] — **total [ ]/60**
 - Top findings fixed, or waived by owner override (recorded in
   docs/DECISIONS.md): [ ]
 

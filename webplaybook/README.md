@@ -30,6 +30,8 @@ reachable.
   fonts, and themes before writing anything
 - [hosting-deploy.md](knowledge/hosting-deploy.md) — free hosts, domains,
   DNS, HTTPS, previews, rollback (₹0 default; paid = money gate)
+- [motion-alive.md](knowledge/motion-alive.md) — safe motion contract and
+  the aliveness rules scored in Visual Pass dimension 6
 - [quality-gates.md](knowledge/quality-gates.md) — what CI must prove on
   every push: links, validity, performance and accessibility budgets
 - [discoverability.md](knowledge/discoverability.md) — SEO, sitemap, share
